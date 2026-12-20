@@ -1,0 +1,144 @@
+---
+import '../styles/global.css';
+import { SITE_CONFIG } from '../data/catalog';
+
+export interface BreadcrumbItem {
+  label: string;
+  href?: string;
+}
+
+interface Props {
+  title?: string;
+  description?: string;
+  canonicalPath?: string;
+  breadcrumbs?: BreadcrumbItem[];
+  ogType?: string;
+}
+
+const {
+  title = 'RTU Notes - Simplifying Engineering Education',
+  description = 'RTU Notes provides comprehensive, structured, GeeksforGeeks-style unit-wise notes and solved PYQs for RTU engineering students.',
+  canonicalPath = Astro.url.pathname,
+  breadcrumbs = [],
+  ogType = 'website',
+} = Astro.props;
+
+const canonicalUrl = `${SITE_CONFIG.url}${canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`}`;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <link rel="canonical" href={canonicalUrl} />
+    <meta name="description" content={description} />
+    <meta name="author" content="RTU Notes Team" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={`${SITE_CONFIG.url}/assets/rtunotes.png`} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:type" content={ogType} />
+    <link rel="icon" href="/assets/rtunotes.png" type="image/x-icon" />
+    <link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin />
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153"
+      crossorigin="anonymous"
+    ></script>
+    <slot name="head" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <a href="/" class="logo">RTU Notes</a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/notes/">Browse Notes</a></li>
+          <li><a href="/#syllabus">Syllabus</a></li>
+          <li>
+            <a href={SITE_CONFIG.googleFormUrl} target="_blank" rel="noopener noreferrer">
+              Request / Contribute
+            </a>
+          </li>
+          <li>
+            <a href={SITE_CONFIG.contactUrl} target="_blank" rel="noopener noreferrer">
+              Contact Me
+            </a>
+          </li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation menu">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+
+    {
+      breadcrumbs.length > 0 && (
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            {breadcrumbs.map((item, idx) => (
+              <>
+                {idx > 0 && (
+                  <span class="breadcrumb-sep" aria-hidden="true">
+                    &gt;
+                  </span>
+                )}
+                {item.href && idx < breadcrumbs.length - 1 ? (
+                  <a class="breadcrumb-item" href={item.href}>
+                    {item.label}
+                  </a>
+                ) : (
+                  <span class="breadcrumb-item active">{item.label}</span>
+                )}
+              </>
+            ))}
+          </nav>
+        </div>
+      )
+    }
+
+    <slot />
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="social-icons">
+          <a href="https://instagram.com/tech_soul_boy" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/yuvraj-pratap-singh-802773256" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+        </div>
+        <p>
+          &copy; <span id="dynamic-year">{new Date().getFullYear()}</span> All rights reserved to{' '}
+          <a href="https://dev.rtunotes.in/" target="_blank" rel="noopener noreferrer">
+            Yuvraj Pratap Singh
+          </a>.
+        </p>
+        <a href="/privacy-policy/" class="privacy-policy">Privacy Policy</a>
+      </div>
+    </footer>
+
+    <script is:inline>
+      (function () {
+        const toggle = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+        if (toggle && navLinks) {
+          toggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navLinks.classList.toggle('active');
+          });
+          document.addEventListener('click', (e) => {
+            if (!navLinks.contains(e.target) && !toggle.contains(e.target)) {
+              navLinks.classList.remove('active');
+            }
+          });
+        }
+        const yearEl = document.getElementById('dynamic-year');
+        if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+      })();
+    </script>
+  </body>
+</html>

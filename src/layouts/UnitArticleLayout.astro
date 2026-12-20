@@ -1,0 +1,248 @@
+---
+import 'katex/dist/katex.min.css';
+import BaseLayout, { type BreadcrumbItem } from './BaseLayout.astro';
+import { getFeedbackFormUrl, type SubjectInfo } from '../data/catalog';
+
+interface UnitNavItem {
+  slug: string;
+  title: string;
+  unitNumber: number;
+  href: string;
+  isActive: boolean;
+}
+
+interface HeadingItem {
+  depth: number;
+  slug: string;
+  text: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  subject: SubjectInfo;
+  unitNumber: number;
+  topics: string[];
+  status: 'published' | 'draft';
+  updatedAt?: string;
+  readingTimeMinutes: number;
+  headings: HeadingItem[];
+  unitNav: UnitNavItem[];
+  prevUnit?: { title: string; href: string } | null;
+  nextUnit?: { title: string; href: string } | null;
+  breadcrumbs: BreadcrumbItem[];
+  canonicalPath: string;
+}
+
+const {
+  title,
+  description,
+  subject,
+  topics,
+  status,
+  updatedAt,
+  readingTimeMinutes,
+  headings,
+  unitNav,
+  prevUnit,
+  nextUnit,
+  breadcrumbs,
+  canonicalPath,
+} = Astro.props;
+
+const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const reportUrl = getFeedbackFormUrl({
+  action: 'Report / Update Notes',
+  subject: subject.name,
+  unit: title,
+  semester: subject.semester,
+});
+const subjectHubHref = `/notes/sem-${subject.semester}/${subject.slug}/`;
+---
+
+<BaseLayout
+  title={`${title} - ${subject.name} | RTU Notes`}
+  description={description}
+  canonicalPath={canonicalPath}
+  breadcrumbs={breadcrumbs}
+  ogType="article"
+>
+  <main class="container">
+    <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button">
+      <span><i class="fas fa-list"></i> {subject.id} Units Menu</span>
+      <i class="fas fa-chevron-right"></i>
+    </button>
+
+    <div class="gfg-shell">
+      <!-- Left Sidebar: Subject Units -->
+      <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units">
+        <div class="sidebar-title">{subject.id} · Units</div>
+        <ul class="unit-nav-list">
+          {unitNav.map((u) => (
+            <li>
+              <a href={u.href} class={`unit-nav-link ${u.isActive ? 'active' : ''}`}>
+                {u.title}
+              </a>
+            </li>
+          ))}
+          <li>
+            <a href={`${subjectHubHref}#pyqs`} class="unit-nav-link">
+              <i class="fas fa-file-pdf"></i> Solved PYQs
+            </a>
+          </li>
+        </ul>
+      </aside>
+
+      <!-- Center Column: GfG-Style Article -->
+      <article class="gfg-article-card" data-pagefind-body>
+        <header class="article-header">
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;">
+            <span class="subject-card-code">{subject.id} · Sem {subject.semester}</span>
+            {status === 'published' ? (
+              <span class="badge-published">Complete Notes</span>
+            ) : (
+              <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span>
+            )}
+          </div>
+
+          <h1>{title}</h1>
+
+          <div class="article-meta-bar">
+            <div class="article-meta-items">
+              <span><i class="fas fa-clock"></i> {readingTimeMinutes} min read</span>
+              {updatedAt && <span>Updated: {updatedAt}</span>}
+            </div>
+            <div class="article-actions">
+              <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF">
+                <i class="fas fa-print"></i> Download PDF
+              </button>
+              <a href={reportUrl} target="_blank" rel="noopener noreferrer" class="btn-sm">
+                <i class="fas fa-flag"></i> Improve / Report
+              </a>
+            </div>
+          </div>
+
+          {topics.length > 0 && (
+            <div class="topics-chips" aria-label="Topics covered in this unit">
+              {topics.map((topic) => (
+                <span class="topic-chip">{topic}</span>
+              ))}
+            </div>
+          )}
+        </header>
+
+        <div class="prose" id="article-prose">
+          <slot />
+        </div>
+
+        {(prevUnit || nextUnit) && (
+          <nav class="unit-pager" aria-label="Unit pagination">
+            {prevUnit ? (
+              <a href={prevUnit.href} class="pager-card prev">
+                <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span>
+                <span class="pager-title">{prevUnit.title}</span>
+              </a>
+            ) : (
+              <div></div>
+            )}
+            {nextUnit ? (
+              <a href={nextUnit.href} class="pager-card next">
+                <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span>
+                <span class="pager-title">{nextUnit.title}</span>
+              </a>
+            ) : (
+              <div></div>
+            )}
+          </nav>
+        )}
+      </article>
+
+      <!-- Right Sidebar: On This Page TOC -->
+      <aside class="gfg-sidebar-right" aria-label="Table of contents">
+        <div class="sidebar-title">On This Page</div>
+        {tocHeadings.length > 0 ? (
+          <ul class="toc-list" id="toc-list">
+            {tocHeadings.map((h) => (
+              <li>
+                <a href={`#${h.slug}`} class={`toc-link depth-${h.depth}`} data-toc-slug={h.slug}>
+                  {h.text}
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Sections will appear here as content is added.</p>
+        )}
+      </aside>
+    </div>
+  </main>
+
+  <script is:inline>
+    (function () {
+      // Mobile unit drawer toggle
+      const mobileToggle = document.getElementById('mobile-unit-toggle');
+      const leftSidebar = document.getElementById('gfg-left-sidebar');
+      if (mobileToggle && leftSidebar) {
+        mobileToggle.addEventListener('click', () => {
+          leftSidebar.classList.toggle('open');
+        });
+      }
+
+      // Download PDF (Print-to-PDF)
+      const pdfBtn = document.getElementById('download-pdf-btn');
+      if (pdfBtn) {
+        pdfBtn.addEventListener('click', () => {
+          window.print();
+        });
+      }
+
+      // Add Copy button to code blocks
+      const prose = document.getElementById('article-prose');
+      if (prose) {
+        prose.querySelectorAll('pre').forEach((pre) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'code-copy-btn';
+          btn.textContent = 'Copy';
+          btn.addEventListener('click', async () => {
+            const code = pre.querySelector('code')?.innerText || pre.innerText;
+            try {
+              await navigator.clipboard.writeText(code);
+              btn.textContent = 'Copied!';
+              setTimeout(() => (btn.textContent = 'Copy'), 1600);
+            } catch {
+              btn.textContent = 'Error';
+            }
+          });
+          pre.appendChild(btn);
+        });
+      }
+
+      // Scroll-spy for right-side TOC
+      const tocLinks = Array.from(document.querySelectorAll('#toc-list .toc-link'));
+      if (tocLinks.length > 0 && 'IntersectionObserver' in window) {
+        const headingEls = tocLinks
+          .map((link) => document.getElementById(link.getAttribute('data-toc-slug')))
+          .filter(Boolean);
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                tocLinks.forEach((l) => l.classList.remove('active'));
+                const activeLink = tocLinks.find(
+                  (l) => l.getAttribute('data-toc-slug') === entry.target.id
+                );
+                if (activeLink) activeLink.classList.add('active');
+                break;
+              }
+            }
+          },
+          { rootMargin: '-80px 0px -65% 0px', threshold: 0.1 }
+        );
+
+        headingEls.forEach((el) => observer.observe(el));
+      }
+    })();
+  </script>
+</BaseLayout>

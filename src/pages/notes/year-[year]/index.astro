@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { YEARS, SEMESTERS, SYLLABUS_DATA, getYearInfo } from '../../../data/catalog';
+
+export function getStaticPaths() {
+  return YEARS.map((y) => ({
+    params: { year: String(y.id) },
+  }));
+}
+
+const yearId = Number(Astro.params.year);
+const yearInfo = getYearInfo(yearId)!;
+const semesters = SEMESTERS.filter((s) => s.year === yearId);
+const syllabi = SYLLABUS_DATA.filter((s) => s.year === yearId);
+---
+
+<BaseLayout
+  title={`${yearInfo.shortTitle} Semesters - RTU Notes`}
+  description={`Browse ${yearInfo.title} semesters and syllabus for RTU B.Tech.`}
+  breadcrumbs={[
+    { label: 'Home', href: '/' },
+    { label: 'Notes', href: '/notes/' },
+    { label: yearInfo.shortTitle },
+  ]}
+>
+  <main class="container section-block">
+    <div class="subject-header-card">
+      <span class="subject-card-code">{yearInfo.shortTitle}</span>
+      <h1>{yearInfo.title} Semesters</h1>
+      <p>Choose your semester to view subjects, unit-wise GfG-style notes, and solved PYQs.</p>
+    </div>
+
+    <h2 class="section-heading" style="text-align: left;">Semesters</h2>
+    <div class="category-grid" style="margin-bottom: 2.5rem;">
+      {semesters.map((sem) => (
+        <a href={`/notes/year-${yearId}/sem-${sem.id}/`} class="category-card">
+          <div>
+            <span class="subject-card-code">Semester {sem.id}</span>
+            <h3 style="margin-top: 0.65rem;">{sem.name}</h3>
+          </div>
+          <span class="card-subtitle">View Subjects &rarr;</span>
+        </a>
+      ))}
+    </div>
+
+    {syllabi.length > 0 && (
+      <>
+        <h2 class="section-heading" style="text-align: left;">Syllabus</h2>
+        <div class="category-grid">
+          {syllabi.map((syl) => (
+            <div class="category-card">
+              <h3>{syl.name}</h3>
+              {syl.status === 'coming_soon' ? (
+                <span class="badge-coming-soon"><i class="fas fa-clock"></i> Coming Soon</span>
+              ) : (
+                <a href={syl.link} target="_blank" rel="noopener noreferrer" class="custom-button">
+                  <i class="fas fa-file-pdf"></i> Download PDF
+                </a>
+              )}
+            </div>
+          ))}
+        </div>
+      </>
+    )}
+  </main>
+</BaseLayout>

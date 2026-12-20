@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Redirecting to RTU Notes...</title>
+  <script>
+    (function () {
+      var p = new URLSearchParams(window.location.search);
+      var sem = parseInt(p.get('semester') || '', 10);
+      var subj = (p.get('subject') || '').toLowerCase().replace(/_/g, '-');
+      if (sem >= 1 && sem <= 8 && subj) {
+        window.location.replace('/notes/sem-' + sem + '/' + encodeURIComponent(subj) + '/');
+      } else if (sem >= 1 && sem <= 8) {
+        var year = Math.ceil(sem / 2);
+        window.location.replace('/notes/year-' + year + '/sem-' + sem + '/');
+      } else {
+        window.location.replace('/notes/');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting to <a href="/notes/">RTU Notes</a>...</p>
+</body>
+</html>

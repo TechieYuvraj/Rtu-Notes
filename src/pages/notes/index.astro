@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { YEARS } from '../../data/catalog';
+---
+
+<BaseLayout
+  title="Engineering Years - RTU Notes"
+  description="Browse RTU engineering notes organized by Year, Semester, Subject, and Unit."
+  breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Notes' }]}
+>
+  <main class="container section-block">
+    <div class="subject-header-card">
+      <span class="subject-card-code">RTU B.Tech</span>
+      <h1>Select Your Engineering Year</h1>
+      <p>Follow the structured path: Year &rarr; Semester &rarr; Subject &rarr; Unit Article.</p>
+    </div>
+
+    <div class="category-grid">
+      {YEARS.map((y) => (
+        <a href={`/notes/year-${y.id}/`} class="category-card">
+          <div>
+            <span class="subject-card-code">Year {y.id}</span>
+            <h3 style="margin-top: 0.65rem;">{y.title}</h3>
+          </div>
+          <span class="card-subtitle">{y.desc} &rarr;</span>
+        </a>
+      ))}
+    </div>
+  </main>
+</BaseLayout>

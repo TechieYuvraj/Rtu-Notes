@@ -1,0 +1,205 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { YEARS, SUBJECTS } from '../data/catalog';
+
+const subjectSearchData = SUBJECTS.map((s) => ({
+  id: s.id,
+  name: s.name,
+  semester: s.semester,
+  year: s.year,
+  slug: s.slug,
+  comingSoon: s.status === 'coming_soon',
+}));
+---
+
+<BaseLayout title="RTU Notes - Simplifying Engineering Education">
+  <header class="hero">
+    <div class="container hero-content">
+      <h1>RTU Notes</h1>
+      <p>Structured, GeeksforGeeks-style Unit Notes &amp; Solved PYQs for RTU Students</p>
+
+      <div class="search-box-wrap" style="max-width: 640px; margin: 0 auto; position: relative;">
+        <div style="display: flex; align-items: center; background: #fff; border-radius: 12px; padding: 0.45rem 1rem; box-shadow: 0 8px 24px rgba(0,0,0,0.14);">
+          <i class="fas fa-search" style="color: var(--primary); margin-right: 0.75rem;"></i>
+          <input
+            type="text"
+            id="global-search-input"
+            placeholder="Search subjects, units, or topics (e.g. DBMS, Normalization, Stacks)..."
+            autocomplete="off"
+            aria-label="Search subjects, units, or topics"
+            style="width: 100%; border: none; outline: none; font-size: 1rem; color: #1f2328; padding: 0.45rem 0;"
+          />
+        </div>
+        <div
+          id="global-search-results"
+          style="display: none; position: absolute; left: 0; right: 0; top: calc(100% + 8px); background: #fff; color: #1f2328; border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,0.18); text-align: left; max-height: 380px; overflow-y: auto; z-index: 200; border: 1px solid #e2e8f0;"
+        ></div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="/notes/" class="custom-button">
+          <i class="fas fa-book-open"></i> Explore Notes by Year
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-block container">
+    <h2 class="section-heading">Browse by Engineering Year</h2>
+    <div class="category-grid">
+      {YEARS.map((y) => (
+        <a href={`/notes/year-${y.id}/`} class="category-card">
+          <div>
+            <span class="subject-card-code">Year {y.id}</span>
+            <h3 style="margin-top: 0.65rem;">{y.title}</h3>
+          </div>
+          <span class="card-subtitle">{y.desc} &rarr;</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="section-block container" id="syllabus">
+    <h2 class="section-heading">RTU CSE Syllabus</h2>
+    <div class="category-grid">
+      <div class="category-card">
+        <h3>Syllabus of 1st Year</h3>
+        <a href="/assets/syllabus/CSE-Sylabus-1st-Year.pdf" target="_blank" rel="noopener noreferrer" class="custom-button">
+          <i class="fas fa-file-pdf"></i> Download
+        </a>
+      </div>
+      <div class="category-card">
+        <h3>Syllabus of 3rd Sem</h3>
+        <a href="/assets/syllabus/CSE-Sylabus-3rd-Sem.pdf" target="_blank" rel="noopener noreferrer" class="custom-button">
+          <i class="fas fa-file-pdf"></i> Download
+        </a>
+      </div>
+      <div class="category-card">
+        <h3>Syllabus of 4th Sem</h3>
+        <a href="/assets/syllabus/CSE-Sylabus-4th-Sem.pdf" target="_blank" rel="noopener noreferrer" class="custom-button">
+          <i class="fas fa-file-pdf"></i> Download
+        </a>
+      </div>
+      <div class="category-card">
+        <h3>Syllabus of 3rd Year</h3>
+        <a href="/assets/syllabus/CSE-Sylabus-5th-6th-Sem.pdf" target="_blank" rel="noopener noreferrer" class="custom-button">
+          <i class="fas fa-file-pdf"></i> Download
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block container">
+    <h2 class="section-heading">Why Us?</h2>
+    <div class="category-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+      <div class="category-card" style="text-align: center; align-items: center;">
+        <video autoplay loop muted playsinline preload="auto" style="width: 110px; height: 110px;">
+          <source src="/assets/Community-Driven.webm" type="video/webm" />
+        </video>
+        <h3>Community Driven</h3>
+        <p class="card-subtitle">Built by students, for students, with real feedback.</p>
+      </div>
+      <div class="category-card" style="text-align: center; align-items: center;">
+        <video autoplay loop muted playsinline preload="metadata" style="width: 110px; height: 110px;">
+          <source src="/assets/Comprehensive-Coverage.webm" type="video/webm" />
+        </video>
+        <h3>Comprehensive Coverage</h3>
+        <p class="card-subtitle">Structured unit-by-unit articles across every semester.</p>
+      </div>
+      <div class="category-card" style="text-align: center; align-items: center;">
+        <video autoplay loop muted playsinline preload="metadata" style="width: 110px; height: 110px;">
+          <source src="/assets/Quality-Content.webm" type="video/webm" />
+        </video>
+        <h3>Exam-Focused Quality</h3>
+        <p class="card-subtitle">Clean definitions, code, formulas, and RTU PYQ alignment.</p>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline define:vars={{ subjectSearchData }}>
+    (function () {
+      const input = document.getElementById('global-search-input');
+      const resultsBox = document.getElementById('global-search-results');
+      if (!input || !resultsBox) return;
+
+      let pagefind = null;
+
+      async function loadPagefind() {
+        if (pagefind) return pagefind;
+        try {
+          pagefind = await import('/pagefind/pagefind.js');
+          await pagefind.init();
+          return pagefind;
+        } catch {
+          return null;
+        }
+      }
+
+      async function runSearch(rawQuery) {
+        const q = rawQuery.trim();
+        if (!q) {
+          resultsBox.style.display = 'none';
+          resultsBox.innerHTML = '';
+          return;
+        }
+
+        const lower = q.toLowerCase();
+        const subjectMatches = subjectSearchData
+          .filter((s) => s.id.toLowerCase().includes(lower) || s.name.toLowerCase().includes(lower))
+          .slice(0, 5);
+
+        let html = '';
+        if (subjectMatches.length > 0) {
+          html += `<div style="padding: 0.5rem 0.9rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #64748b; background: #f8fafc;">Subjects</div>`;
+          html += subjectMatches
+            .map((s) => {
+              const href = s.comingSoon
+                ? `/notes/year-${s.year}/sem-${s.semester}/`
+                : `/notes/sem-${s.semester}/${s.slug}/`;
+              return `<a href="${href}" style="display:flex; justify-content:space-between; align-items:center; padding:0.7rem 0.9rem; text-decoration:none; color:#1f2328; border-bottom:1px solid #f1f5f9;">
+                <span><strong>${s.name}</strong> <small style="color:#6d29d8;">(${s.id})</small></span>
+                <span style="font-size:0.78rem; background:#efeaff; color:#6d29d8; padding:0.15rem 0.5rem; border-radius:999px; font-weight:600;">Sem ${s.semester}</span>
+              </a>`;
+            })
+            .join('');
+        }
+
+        const pf = await loadPagefind();
+        if (pf) {
+          const res = await pf.search(q);
+          const topArticles = await Promise.all(res.results.slice(0, 5).map((r) => r.data()));
+          if (topArticles.length > 0) {
+            html += `<div style="padding: 0.5rem 0.9rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #64748b; background: #f8fafc;">Unit Articles</div>`;
+            html += topArticles
+              .map(
+                (a) => `<a href="${a.url}" style="display:block; padding:0.7rem 0.9rem; text-decoration:none; color:#1f2328; border-bottom:1px solid #f1f5f9;">
+                  <div style="font-weight:600; color:#6d29d8;">${a.meta?.title || a.url}</div>
+                  <div style="font-size:0.82rem; color:#57606a; margin-top:0.15rem;">${a.excerpt || ''}</div>
+                </a>`
+              )
+              .join('');
+          }
+        }
+
+        if (!html) {
+          html = `<div style="padding: 1rem; color: #57606a; font-size: 0.92rem;">No subjects or unit articles found matching "${q}".</div>`;
+        }
+
+        resultsBox.innerHTML = html;
+        resultsBox.style.display = 'block';
+      }
+
+      let timer = null;
+      input.addEventListener('input', (e) => {
+        clearTimeout(timer);
+        timer = setTimeout(() => runSearch(e.target.value), 120);
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!input.contains(e.target) && !resultsBox.contains(e.target)) {
+          resultsBox.style.display = 'none';
+        }
+      });
+    })();
+  </script>
+</BaseLayout>

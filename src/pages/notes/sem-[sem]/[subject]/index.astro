@@ -1,0 +1,112 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import {
+  SUBJECTS,
+  getYearInfo,
+  getFeedbackFormUrl,
+} from '../../../../data/catalog';
+import { PYQS_DATA } from '../../../../data/pyqs';
+
+export function getStaticPaths() {
+  return SUBJECTS.filter((s) => s.status !== 'coming_soon').map((s) => ({
+    params: { sem: String(s.semester), subject: s.slug },
+    props: { subjectInfo: s },
+  }));
+}
+
+const { subjectInfo } = Astro.props;
+const yearInfo = getYearInfo(subjectInfo.year)!;
+
+const allNotes = await getCollection('notes');
+const subjectUnits = allNotes
+  .filter((n) => n.data.subject.toUpperCase() === subjectInfo.id.toUpperCase())
+  .sort((a, b) => a.data.unitNumber - b.data.unitNumber);
+
+const pyqs = PYQS_DATA[subjectInfo.id] || [];
+const requestUrl = getFeedbackFormUrl({
+  action: 'Request / Contribute Notes',
+  subject: subjectInfo.name,
+  semester: subjectInfo.semester,
+});
+
+function unitUrl(entryId: string) {
+  const filePart = entryId.split('/').pop()?.replace(/\.md$/, '') || entryId;
+  return `/notes/sem-${subjectInfo.semester}/${subjectInfo.slug}/${filePart}/`;
+}
+---
+
+<BaseLayout
+  title={`${subjectInfo.name} (${subjectInfo.id}) - Units & PYQs | RTU Notes`}
+  description={`Unit-wise GeeksforGeeks-style notes and solved PYQs for ${subjectInfo.name} (RTU Semester ${subjectInfo.semester}).`}
+  breadcrumbs={[
+    { label: 'Home', href: '/' },
+    { label: 'Notes', href: '/notes/' },
+    { label: yearInfo.shortTitle, href: `/notes/year-${subjectInfo.year}/` },
+    { label: `Sem ${subjectInfo.semester}`, href: `/notes/year-${subjectInfo.year}/sem-${subjectInfo.semester}/` },
+    { label: subjectInfo.id },
+  ]}
+>
+  <main class="container section-block">
+    <div class="subject-header-card">
+      <span class="subject-card-code">{subjectInfo.id} · Semester {subjectInfo.semester}</span>
+      <h1>{subjectInfo.name}</h1>
+      <p>Read structured, exam-focused unit articles or practice with solved Previous Year Question papers.</p>
+    </div>
+
+    <h2 class="section-heading" style="text-align: left;">Units (Chapters)</h2>
+    {subjectUnits.length > 0 ? (
+      <div class="category-grid" style="margin-bottom: 3rem;">
+        {subjectUnits.map((unit) => (
+          <a href={unitUrl(unit.id)} class="category-card">
+            <div>
+              {unit.data.status === 'published' ? (
+                <span class="badge-published">Complete Notes</span>
+              ) : (
+                <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span>
+              )}
+              <h3 style="margin-top: 0.65rem;">{unit.data.title}</h3>
+              {unit.data.topics.length > 0 && (
+                <p class="card-subtitle" style="margin-top: 0.45rem;">
+                  {unit.data.topics.slice(0, 3).join(' · ')}
+                  {unit.data.topics.length > 3 ? ' …' : ''}
+                </p>
+              )}
+            </div>
+            <span class="badge-available">
+              Read Unit <i class="fas fa-arrow-right"></i>
+            </span>
+          </a>
+        ))}
+      </div>
+    ) : (
+      <div class="category-card" style="margin-bottom: 3rem;">
+        <p>Units for {subjectInfo.name} are being added soon.</p>
+        <a href={requestUrl} target="_blank" rel="noopener noreferrer" class="custom-button" style="align-self: flex-start;">
+          Request / Contribute Notes
+        </a>
+      </div>
+    )}
+
+    <h2 class="section-heading" id="pyqs" style="text-align: left;">Previous Year Questions (PYQs)</h2>
+    {pyqs.length > 0 ? (
+      <div class="category-grid">
+        {pyqs.map((pyq) => (
+          <div class="category-card">
+            <h3>{pyq.name}</h3>
+            <a href={pyq.pdf} target="_blank" rel="noopener noreferrer" class="custom-button" style="align-self: flex-start;">
+              <i class="fas fa-file-pdf"></i> View Solved PYQ
+            </a>
+          </div>
+        ))}
+      </div>
+    ) : (
+      <div class="category-card">
+        <p class="card-subtitle">Solved PYQs for {subjectInfo.name} are coming soon.</p>
+        <a href={requestUrl} target="_blank" rel="noopener noreferrer" class="custom-button secondary" style="align-self: flex-start;">
+          Request PYQs
+        </a>
+      </div>
+    )}
+  </main>
+</BaseLayout>

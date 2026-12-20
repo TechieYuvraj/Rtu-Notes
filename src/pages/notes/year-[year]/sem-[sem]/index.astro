@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import {
+  SEMESTERS,
+  getYearInfo,
+  getSubjectsBySemester,
+} from '../../../../data/catalog';
+
+export function getStaticPaths() {
+  return SEMESTERS.map((s) => ({
+    params: { year: String(s.year), sem: String(s.id) },
+  }));
+}
+
+const yearId = Number(Astro.params.year);
+const semId = Number(Astro.params.sem);
+const yearInfo = getYearInfo(yearId)!;
+const subjects = getSubjectsBySemester(semId);
+---
+
+<BaseLayout
+  title={`Semester ${semId} Subjects - RTU Notes`}
+  description={`Explore all RTU B.Tech Semester ${semId} subjects, unit-wise articles, and solved PYQs.`}
+  breadcrumbs={[
+    { label: 'Home', href: '/' },
+    { label: 'Notes', href: '/notes/' },
+    { label: yearInfo.shortTitle, href: `/notes/year-${yearId}/` },
+    { label: `Semester ${semId}` },
+  ]}
+>
+  <main class="container section-block">
+    <div class="subject-header-card">
+      <span class="subject-card-code">{yearInfo.shortTitle} · Semester {semId}</span>
+      <h1>Semester {semId} Subjects</h1>
+      <p>Select a subject to browse unit-wise articles and solved previous year papers.</p>
+    </div>
+
+    <div class="category-grid">
+      {subjects.map((sub) => {
+        const isComingSoon = sub.status === 'coming_soon';
+        if (isComingSoon) {
+          return (
+            <div class="category-card">
+              <div>
+                <span class="subject-card-code">{sub.id}</span>
+                <h3 style="margin-top: 0.65rem;">{sub.name}</h3>
+              </div>
+              <span class="badge-coming-soon"><i class="fas fa-clock"></i> Coming Soon</span>
+            </div>
+          );
+        }
+        return (
+          <a href={`/notes/sem-${semId}/${sub.slug}/`} class="category-card">
+            <div>
+              <span class="subject-card-code">{sub.id}</span>
+              <h3 style="margin-top: 0.65rem;">{sub.name}</h3>
+            </div>
+            <span class="badge-available">
+              Units &amp; PYQs <i class="fas fa-arrow-right"></i>
+            </span>
+          </a>
+        );
+      })}
+    </div>
+  </main>
+</BaseLayout>

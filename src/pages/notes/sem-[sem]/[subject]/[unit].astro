@@ -1,0 +1,81 @@
+---
+import { getCollection, render } from 'astro:content';
+import UnitArticleLayout from '../../../../layouts/UnitArticleLayout.astro';
+import { getSubjectById, getYearInfo } from '../../../../data/catalog';
+
+export async function getStaticPaths() {
+  const allNotes = await getCollection('notes');
+  return allNotes.map((entry) => {
+    const subjectInfo = getSubjectById(entry.data.subject);
+    const subjectSlug = subjectInfo?.slug || entry.data.subject.toLowerCase().replace(/_/g, '-');
+    const unitSlug = entry.id.split('/').pop()?.replace(/\.md$/, '') || entry.id;
+    return {
+      params: {
+        sem: String(entry.data.semester),
+        subject: subjectSlug,
+        unit: unitSlug,
+      },
+      props: { entry },
+    };
+  });
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+
+const subjectInfo = getSubjectById(entry.data.subject)!;
+const yearInfo = getYearInfo(subjectInfo.year)!;
+
+const allNotes = await getCollection('notes');
+const siblingUnits = allNotes
+  .filter((n) => n.data.subject.toUpperCase() === subjectInfo.id.toUpperCase())
+  .sort((a, b) => a.data.unitNumber - b.data.unitNumber);
+
+function getUnitHref(n: typeof entry) {
+  const unitSlug = n.id.split('/').pop()?.replace(/\.md$/, '') || n.id;
+  return `/notes/sem-${subjectInfo.semester}/${subjectInfo.slug}/${unitSlug}/`;
+}
+
+const currentIndex = siblingUnits.findIndex((n) => n.id === entry.id);
+const prevEntry = currentIndex > 0 ? siblingUnits[currentIndex - 1] : null;
+const nextEntry = currentIndex >= 0 && currentIndex < siblingUnits.length - 1 ? siblingUnits[currentIndex + 1] : null;
+
+const unitNav = siblingUnits.map((n) => ({
+  slug: n.id,
+  title: n.data.title,
+  unitNumber: n.data.unitNumber,
+  href: getUnitHref(n),
+  isActive: n.id === entry.id,
+}));
+
+const wordCount = (entry.body || '').split(/\s+/).filter(Boolean).length;
+const readingTimeMinutes = Math.max(1, Math.ceil(wordCount / 200));
+
+const breadcrumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Notes', href: '/notes/' },
+  { label: yearInfo.shortTitle, href: `/notes/year-${subjectInfo.year}/` },
+  { label: `Sem ${subjectInfo.semester}`, href: `/notes/year-${subjectInfo.year}/sem-${subjectInfo.semester}/` },
+  { label: subjectInfo.id, href: `/notes/sem-${subjectInfo.semester}/${subjectInfo.slug}/` },
+  { label: `Unit ${entry.data.unitNumber}` },
+];
+---
+
+<UnitArticleLayout
+  title={entry.data.title}
+  description={entry.data.description || `${entry.data.title} notes for ${subjectInfo.name} (RTU Sem ${subjectInfo.semester}).`}
+  subject={subjectInfo}
+  unitNumber={entry.data.unitNumber}
+  topics={entry.data.topics}
+  status={entry.data.status}
+  updatedAt={entry.data.updatedAt}
+  readingTimeMinutes={readingTimeMinutes}
+  headings={headings}
+  unitNav={unitNav}
+  prevUnit={prevEntry ? { title: prevEntry.data.title, href: getUnitHref(prevEntry) } : null}
+  nextUnit={nextEntry ? { title: nextEntry.data.title, href: getUnitHref(nextEntry) } : null}
+  breadcrumbs={breadcrumbs}
+  canonicalPath={getUnitHref(entry)}
+>
+  <Content />
+</UnitArticleLayout>
