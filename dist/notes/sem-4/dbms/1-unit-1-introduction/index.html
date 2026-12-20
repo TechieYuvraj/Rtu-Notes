@@ -1,0 +1,252 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 1: Introduction to Database Management System - Database Management System | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/dbms/1-unit-1-introduction/"><meta name="description" content="Complete RTU 4th Sem DBMS Unit 1 notes: File System vs DBMS, Three-Schema Architecture, Data Independence, Data Models, ER Diagrams, and Keys."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 1: Introduction to Database Management System - Database Management System | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem DBMS Unit 1 notes: File System vs DBMS, Three-Schema Architecture, Data Independence, Data Models, ER Diagrams, and Keys."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/dbms/1-unit-1-introduction/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+Request / Contribute
+</a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
+Contact Me
+</a> </li> </ul> <div class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation menu"> <i class="fas fa-bars"></i> </div> </div> </nav> <div class="container"> <nav class="breadcrumb" aria-label="Breadcrumb"> <a class="breadcrumb-item" href="/"> Home </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/"> Notes </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/year-2/"> 2nd Year </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/year-2/sem-4/"> Sem 4 </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/sem-4/dbms/"> DBMS </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><span class="breadcrumb-item active">Unit 1</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> DBMS Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">DBMS · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-4/dbms/1-unit-1-introduction/" class="unit-nav-link active"> Unit 1: Introduction to Database Management System </a> </li><li> <a href="/notes/sem-4/dbms/2-unit-2-relationship-algebra-and-calculus/" class="unit-nav-link "> Unit 2: Relationship Algebra and Calculus </a> </li><li> <a href="/notes/sem-4/dbms/3-unit-3-schema-refinement-and-normal-forms/" class="unit-nav-link "> Unit 3: Schema refinement and Normal forms </a> </li><li> <a href="/notes/sem-4/dbms/4-unit-4-transaction-processing/" class="unit-nav-link "> Unit 4: Transaction Processing </a> </li><li> <a href="/notes/sem-4/dbms/5-unit-5-concurrency-control/" class="unit-nav-link "> Unit 5: Concurrency Control </a> </li> <li> <a href="/notes/sem-4/dbms/#pyqs" class="unit-nav-link"> <i class="fas fa-file-pdf"></i> Solved PYQs
+</a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">DBMS · Sem 4</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 1: Introduction to Database Management System</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 5 min read</span> <span>Updated: 2026-12-21</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Database+Management+System&entry.1753262571=Unit+1%3A+Introduction+to+Database+Management+System&entry.616813986=2nd+Year+%28Semester+4%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">DBMS vs File System</span><span class="topic-chip">3-Schema Architecture</span><span class="topic-chip">Data Independence</span><span class="topic-chip">Data Models</span><span class="topic-chip">ER Model &amp; Keys</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-what-is-a-database--dbms">1. What is a Database &#x26; DBMS?</h2>
+<p>A <strong>Database</strong> is an organized collection of interrelated data stored electronically so that it can be easily accessed, managed, and updated.</p>
+<p>A <strong>Database Management System (DBMS)</strong> is software that acts as an interface between users/applications and the database. Examples include <strong>MySQL</strong>, <strong>PostgreSQL</strong>, <strong>Oracle</strong>, and <strong>MongoDB</strong>.</p>
+<h3 id="key-characteristics-of-dbms">Key Characteristics of DBMS</h3>
+<ul>
+<li><strong>Data Abstraction</strong>: Hides low-level storage details from users.</li>
+<li><strong>ACID Properties</strong>: Ensures reliable transactions (Atomicity, Consistency, Isolation, Durability).</li>
+<li><strong>Concurrent Access</strong>: Multiple users can read/write safely at the same time.</li>
+<li><strong>Security &#x26; Authorization</strong>: Role-based access control prevents unauthorized reads/writes.</li>
+</ul>
+<hr>
+<h2 id="2-file-system-vs-dbms">2. File System vs DBMS</h2>
+<p>Before DBMS, organizations stored data in flat OS files (<code>.txt</code>, <code>.csv</code>). Here is why DBMS replaced traditional file processing:</p>
+<table>
+<thead>
+<tr>
+<th align="left">Feature</th>
+<th align="left">Traditional File System</th>
+<th align="left">DBMS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Data Redundancy</strong></td>
+<td align="left">High (same data duplicated across files)</td>
+<td align="left">Controlled via normalization</td>
+</tr>
+<tr>
+<td align="left"><strong>Data Inconsistency</strong></td>
+<td align="left">Common when updates happen in one file only</td>
+<td align="left">Prevented by centralized constraints</td>
+</tr>
+<tr>
+<td align="left"><strong>Data Isolation</strong></td>
+<td align="left">Hard to combine data from multiple file formats</td>
+<td align="left">Unified query language (SQL)</td>
+</tr>
+<tr>
+<td align="left"><strong>Concurrency</strong></td>
+<td align="left">Poor; simultaneous writes corrupt files</td>
+<td align="left">Managed via locking &#x26; isolation levels</td>
+</tr>
+<tr>
+<td align="left"><strong>Security</strong></td>
+<td align="left">Basic OS file permissions</td>
+<td align="left">Granular row/column/user privileges</td>
+</tr>
+<tr>
+<td align="left"><strong>Crash Recovery</strong></td>
+<td align="left">Manual backup restore</td>
+<td align="left">Automatic via transaction logs</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="3-three-schema-architecture-ansi-sparc">3. Three-Schema Architecture (ANSI-SPARC)</h2>
+<p>The <strong>Three-Schema Architecture</strong> separates the user’s view of data from how it is physically stored on disk.</p>
+<ol>
+<li><strong>External Level (View Level)</strong>:
+<ul>
+<li>Highest level; describes only the part of the database relevant to a specific user group (e.g., a student sees grades, not faculty payroll).</li>
+</ul>
+</li>
+<li><strong>Conceptual Level (Logical Level)</strong>:
+<ul>
+<li>Describes <em>what</em> data is stored and the relationships among entities, constraints, and types—independent of physical storage.</li>
+</ul>
+</li>
+<li><strong>Internal Level (Physical Level)</strong>:
+<ul>
+<li>Lowest level; describes <em>how</em> data is stored on disk (B+ trees, hashing, file blocks, compression).</li>
+</ul>
+</li>
+</ol>
+<h3 id="data-independence">Data Independence</h3>
+<blockquote>
+<p><strong>RTU Exam Tip:</strong> Data Independence is one of the most frequently asked 4-mark / 8-mark questions in RTU Sem 4 exams.</p>
+</blockquote>
+<ul>
+<li><strong>Logical Data Independence</strong>: Ability to change the <strong>Conceptual Schema</strong> (e.g., adding a new column or splitting a table) without changing external views or application programs.</li>
+<li><strong>Physical Data Independence</strong>: Ability to change the <strong>Internal Schema</strong> (e.g., moving from SSD to HDD, adding an index) without changing the conceptual schema. <em>(Easier to achieve than logical independence.)</em></li>
+</ul>
+<hr>
+<h2 id="4-data-models">4. Data Models</h2>
+<p>A <strong>Data Model</strong> is a collection of conceptual tools for describing data, relationships, semantics, and consistency constraints.</p>
+<ul>
+<li><strong>Relational Model</strong>: Data stored in tables (<strong>relations</strong>) of rows (<strong>tuples</strong>) and columns (<strong>attributes</strong>).</li>
+<li><strong>Entity-Relationship (ER) Model</strong>: High-level conceptual model using <strong>Entities</strong>, <strong>Attributes</strong>, and <strong>Relationships</strong>—ideal for database design.</li>
+<li><strong>Object-Oriented Model</strong>: Combines database capabilities with OOP concepts (classes, inheritance, encapsulation).</li>
+<li><strong>Semi-Structured / NoSQL Models</strong>: Document (JSON/BSON), Key-Value, Column-family, and Graph models.</li>
+</ul>
+<hr>
+<h2 id="5-entity-relationship-er-model">5. Entity-Relationship (ER) Model</h2>
+<h3 id="core-building-blocks">Core Building Blocks</h3>
+<ul>
+<li><strong>Entity</strong>: A real-world object with independent existence (e.g., <code>Student</code>, <code>Course</code>). Represented by a <strong>Rectangle</strong>.
+<ul>
+<li><strong>Weak Entity</strong>: Cannot be uniquely identified by its own attributes alone (e.g., <code>Dependent</code> of an <code>Employee</code>). Represented by a <strong>Double Rectangle</strong>.</li>
+</ul>
+</li>
+<li><strong>Attribute</strong>: Property of an entity (e.g., <code>RollNo</code>, <code>Name</code>). Represented by an <strong>Oval</strong>.
+<ul>
+<li><em>Simple vs Composite</em> (e.g., <code>Name</code> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> <code>FirstName</code>, <code>LastName</code>)</li>
+<li><em>Single-valued vs Multi-valued</em> (e.g., <code>PhoneNumbers</code> — Double Oval)</li>
+<li><em>Derived Attribute</em> (e.g., <code>Age</code> derived from <code>DOB</code> — Dashed Oval)</li>
+</ul>
+</li>
+<li><strong>Relationship</strong>: Association among entities (e.g., <code>Enrolls</code>). Represented by a <strong>Diamond</strong>.</li>
+</ul>
+<h3 id="cardinality-ratios">Cardinality Ratios</h3>
+<ul>
+<li><strong>1:1 (One-to-One)</strong>: One department has one HOD.</li>
+<li><strong>1:N (One-to-Many)</strong>: One department has many students.</li>
+<li><strong>M:N (Many-to-Many)</strong>: Many students enroll in many courses.</li>
+</ul>
+<hr>
+<h2 id="6-keys-in-dbms">6. Keys in DBMS</h2>
+<p>Keys uniquely identify tuples (rows) and establish relationships between tables:</p>
+<ol>
+<li><strong>Super Key</strong>: Any set of attributes that uniquely identifies a row.</li>
+<li><strong>Candidate Key</strong>: A <em>minimal</em> super key (no redundant attribute). A table can have multiple candidate keys.</li>
+<li><strong>Primary Key</strong>: The chosen candidate key used as the main identifier (<code>NOT NULL</code> and <code>UNIQUE</code>).</li>
+<li><strong>Alternate Key</strong>: Candidate keys that were <em>not</em> chosen as the primary key.</li>
+<li><strong>Foreign Key</strong>: An attribute in one table that references the Primary Key of another table to enforce <strong>referential integrity</strong>.</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="sql"><code><span class="line"><span style="color:#F97583">CREATE</span><span style="color:#F97583"> TABLE</span><span style="color:#B392F0"> Department</span><span style="color:#E1E4E8"> (</span></span>
+<span class="line"><span style="color:#E1E4E8">  dept_id </span><span style="color:#F97583">INT</span><span style="color:#F97583"> PRIMARY KEY</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#E1E4E8">  dept_name </span><span style="color:#F97583">VARCHAR</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">100</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">NOT NULL</span><span style="color:#F97583"> UNIQUE</span></span>
+<span class="line"><span style="color:#E1E4E8">);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">CREATE</span><span style="color:#F97583"> TABLE</span><span style="color:#B392F0"> Student</span><span style="color:#E1E4E8"> (</span></span>
+<span class="line"><span style="color:#E1E4E8">  roll_no </span><span style="color:#F97583">VARCHAR</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">20</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">PRIMARY KEY</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#F97583">  name</span><span style="color:#F97583"> VARCHAR</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">100</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">NOT NULL</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#E1E4E8">  dept_id </span><span style="color:#F97583">INT</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#F97583">  FOREIGN KEY</span><span style="color:#E1E4E8"> (dept_id) </span><span style="color:#F97583">REFERENCES</span><span style="color:#E1E4E8"> Department(dept_id)</span></span>
+<span class="line"><span style="color:#E1E4E8">);</span></span></code></pre>
+<hr>
+<h2 id="7-rtu-exam-important-questions-unit-1">7. RTU Exam Important Questions (Unit 1)</h2>
+<ol>
+<li>Compare <strong>Traditional File System</strong> and <strong>DBMS</strong> with suitable examples.</li>
+<li>Explain the <strong>Three-Schema Architecture</strong> of DBMS with a neat diagram. Define <strong>Logical</strong> and <strong>Physical Data Independence</strong>.</li>
+<li>Differentiate between <strong>Strong Entity</strong> and <strong>Weak Entity</strong> sets.</li>
+<li>Define <strong>Super Key, Candidate Key, Primary Key, and Foreign Key</strong> with an SQL example.</li>
+<li>Draw an <strong>ER Diagram</strong> for a University / Library Management System showing cardinality and participation constraints.</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <div></div> <a href="/notes/sem-4/dbms/2-unit-2-relationship-algebra-and-calculus/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 2: Relationship Algebra and Calculus</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-what-is-a-database--dbms" class="toc-link depth-2" data-toc-slug="1-what-is-a-database--dbms"> 1. What is a Database &amp; DBMS? </a> </li><li> <a href="#key-characteristics-of-dbms" class="toc-link depth-3" data-toc-slug="key-characteristics-of-dbms"> Key Characteristics of DBMS </a> </li><li> <a href="#2-file-system-vs-dbms" class="toc-link depth-2" data-toc-slug="2-file-system-vs-dbms"> 2. File System vs DBMS </a> </li><li> <a href="#3-three-schema-architecture-ansi-sparc" class="toc-link depth-2" data-toc-slug="3-three-schema-architecture-ansi-sparc"> 3. Three-Schema Architecture (ANSI-SPARC) </a> </li><li> <a href="#data-independence" class="toc-link depth-3" data-toc-slug="data-independence"> Data Independence </a> </li><li> <a href="#4-data-models" class="toc-link depth-2" data-toc-slug="4-data-models"> 4. Data Models </a> </li><li> <a href="#5-entity-relationship-er-model" class="toc-link depth-2" data-toc-slug="5-entity-relationship-er-model"> 5. Entity-Relationship (ER) Model </a> </li><li> <a href="#core-building-blocks" class="toc-link depth-3" data-toc-slug="core-building-blocks"> Core Building Blocks </a> </li><li> <a href="#cardinality-ratios" class="toc-link depth-3" data-toc-slug="cardinality-ratios"> Cardinality Ratios </a> </li><li> <a href="#6-keys-in-dbms" class="toc-link depth-2" data-toc-slug="6-keys-in-dbms"> 6. Keys in DBMS </a> </li><li> <a href="#7-rtu-exam-important-questions-unit-1" class="toc-link depth-2" data-toc-slug="7-rtu-exam-important-questions-unit-1"> 7. RTU Exam Important Questions (Unit 1) </a> </li> </ul> </aside> </div> </main> <script>
+    (function () {
+      // Mobile unit drawer toggle
+      const mobileToggle = document.getElementById('mobile-unit-toggle');
+      const leftSidebar = document.getElementById('gfg-left-sidebar');
+      if (mobileToggle && leftSidebar) {
+        mobileToggle.addEventListener('click', () => {
+          leftSidebar.classList.toggle('open');
+        });
+      }
+
+      // Download PDF (Print-to-PDF)
+      const pdfBtn = document.getElementById('download-pdf-btn');
+      if (pdfBtn) {
+        pdfBtn.addEventListener('click', () => {
+          window.print();
+        });
+      }
+
+      // Add Copy button to code blocks
+      const prose = document.getElementById('article-prose');
+      if (prose) {
+        prose.querySelectorAll('pre').forEach((pre) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'code-copy-btn';
+          btn.textContent = 'Copy';
+          btn.addEventListener('click', async () => {
+            const code = pre.querySelector('code')?.innerText || pre.innerText;
+            try {
+              await navigator.clipboard.writeText(code);
+              btn.textContent = 'Copied!';
+              setTimeout(() => (btn.textContent = 'Copy'), 1600);
+            } catch {
+              btn.textContent = 'Error';
+            }
+          });
+          pre.appendChild(btn);
+        });
+      }
+
+      // Scroll-spy for right-side TOC
+      const tocLinks = Array.from(document.querySelectorAll('#toc-list .toc-link'));
+      if (tocLinks.length > 0 && 'IntersectionObserver' in window) {
+        const headingEls = tocLinks
+          .map((link) => document.getElementById(link.getAttribute('data-toc-slug')))
+          .filter(Boolean);
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                tocLinks.forEach((l) => l.classList.remove('active'));
+                const activeLink = tocLinks.find(
+                  (l) => l.getAttribute('data-toc-slug') === entry.target.id
+                );
+                if (activeLink) activeLink.classList.add('active');
+                break;
+              }
+            }
+          },
+          { rootMargin: '-80px 0px -65% 0px', threshold: 0.1 }
+        );
+
+        headingEls.forEach((el) => observer.observe(el));
+      }
+    })();
+  </script>  <footer class="footer"> <div class="container footer-content"> <div class="social-icons"> <a href="https://instagram.com/tech_soul_boy" aria-label="Instagram" target="_blank" rel="noopener noreferrer"> <i class="fab fa-instagram"></i> </a> <a href="https://www.linkedin.com/in/yuvraj-pratap-singh-802773256" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"> <i class="fab fa-linkedin-in"></i> </a> </div> <p>
+&copy; <span id="dynamic-year">2026</span> All rights reserved to  <a href="https://dev.rtunotes.in/" target="_blank" rel="noopener noreferrer">
+Yuvraj Pratap Singh
+</a>.
+</p> <a href="/privacy-policy/" class="privacy-policy">Privacy Policy</a> </div> </footer> <script>
+      (function () {
+        const toggle = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+        if (toggle && navLinks) {
+          toggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navLinks.classList.toggle('active');
+          });
+          document.addEventListener('click', (e) => {
+            if (!navLinks.contains(e.target) && !toggle.contains(e.target)) {
+              navLinks.classList.remove('active');
+            }
+          });
+        }
+        const yearEl = document.getElementById('dynamic-year');
+        if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+      })();
+    </script> </body> </html>

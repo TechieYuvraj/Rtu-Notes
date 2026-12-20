@@ -39,6 +39,10 @@ RewriteRule ^(.*)$ https://rtunotes.in/$1 [L,R=301]
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://rtunotes.in/$1 [L,R=301]
 
+# Serve built Astro site from dist/ transparently
+RewriteCond %{REQUEST_URI} !^/dist/
+RewriteRule ^(.*)$ /dist/$1 [L]
+
 # Direct redirects from old URLs to final URLs (optimized to avoid chains)
 Redirect 301 /managerial-economics-and-financial-accounting-mefa/ https://rtunotes.in/units-pyqs.html?semester=3&subject=MEFA
 Redirect 301 /computer-architecture-and-organization-cao/ https://rtunotes.in/units-pyqs.html?semester=6&subject=CAO
