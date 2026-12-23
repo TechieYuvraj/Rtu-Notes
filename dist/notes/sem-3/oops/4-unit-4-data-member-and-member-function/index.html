@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 4: Data Member and Member Function - Object Oriented Programming | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/oops/4-unit-4-data-member-and-member-function/"><meta name="description" content="Comprehensive RTU notes for Unit 4: Data Member and Member Function (Object Oriented Programming)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 4: Data Member and Member Function - Object Oriented Programming | RTU Notes"><meta property="og:description" content="Comprehensive RTU notes for Unit 4: Data Member and Member Function (Object Oriented Programming)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/oops/4-unit-4-data-member-and-member-function/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 4: Const, Static, Polymorphism &amp; Virtual Functions - Object Oriented Programming | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/oops/4-unit-4-data-member-and-member-function/"><meta name="description" content="Complete RTU 3rd Sem (3CS4-06) OOPs Unit 4 notes: Constant Data Members &#38; Member Functions, Static Data Members &#38; Functions, Polymorphism, Operator Overloading (Unary, Binary &#38; Stream Operators), Dynamic Binding, and Virtual Functions (vtable &#38; vptr)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 4: Const, Static, Polymorphism &#38; Virtual Functions - Object Oriented Programming | RTU Notes"><meta property="og:description" content="Complete RTU 3rd Sem (3CS4-06) OOPs Unit 4 notes: Constant Data Members &#38; Member Functions, Static Data Members &#38; Functions, Polymorphism, Operator Overloading (Unary, Binary &#38; Stream Operators), Dynamic Binding, and Virtual Functions (vtable &#38; vptr)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/oops/4-unit-4-data-member-and-member-function/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
 <link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
@@ -13,13 +13,135 @@ Contact Me
 &gt;
 </span><a class="breadcrumb-item" href="/notes/sem-3/oops/"> OOPs </a><span class="breadcrumb-sep" aria-hidden="true">
 &gt;
-</span><span class="breadcrumb-item active">Unit 4</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> OOPs Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">OOPs · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-3/oops/1-unit-1-introduction/" class="unit-nav-link "> Unit 1: Introduction </a> </li><li> <a href="/notes/sem-3/oops/2-unit-2-concept-of-reference/" class="unit-nav-link "> Unit 2: Concept of reference </a> </li><li> <a href="/notes/sem-3/oops/3-unit-3-inheritance/" class="unit-nav-link "> Unit 3: Inheritance </a> </li><li> <a href="/notes/sem-3/oops/4-unit-4-data-member-and-member-function/" class="unit-nav-link active"> Unit 4: Data Member and Member Function </a> </li><li> <a href="/notes/sem-3/oops/5-unit-5-handling/" class="unit-nav-link "> Unit 5: handling </a> </li><li> <a href="/notes/sem-3/oops/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">OOPs · Sem 3</span> <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span> </div> <h1>Unit 4: Data Member and Member Function</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 1 min read</span> <span>Updated: 2026-12-21</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
-</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Object+Oriented+Programming&entry.1753262571=Unit+4%3A+Data+Member+and+Member+Function&entry.616813986=2nd+Year+%28Semester+3%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
-</a> </div> </div>  </header> <div class="prose" id="article-prose">  <h2 id="overview">Overview</h2>
-<p>Detailed GeeksforGeeks-style notes for <strong>Unit 4: Data Member and Member Function</strong> in <strong>Object Oriented Programming</strong> are being prepared and organized topic-by-topic.</p>
-<blockquote>
-<p><strong>Want to contribute or request this unit first?</strong> Use the <strong>Request / Contribute</strong> link in the top bar or footer to let us know!</p>
-</blockquote>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-3/oops/3-unit-3-inheritance/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 3: Inheritance</span> </a> <a href="/notes/sem-3/oops/5-unit-5-handling/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 5: handling</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#overview" class="toc-link depth-2" data-toc-slug="overview"> Overview </a> </li> </ul> </aside> </div> </main> <script>
+</span><span class="breadcrumb-item active">Unit 4</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> OOPs Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">OOPs · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-3/oops/1-unit-1-introduction/" class="unit-nav-link "> Unit 1: Introduction to OOP &amp; Classes </a> </li><li> <a href="/notes/sem-3/oops/2-unit-2-concept-of-reference/" class="unit-nav-link "> Unit 2: References, Memory, Functions &amp; Constructors </a> </li><li> <a href="/notes/sem-3/oops/3-unit-3-inheritance/" class="unit-nav-link "> Unit 3: Inheritance, Virtual Base Class &amp; Abstract Classes </a> </li><li> <a href="/notes/sem-3/oops/4-unit-4-data-member-and-member-function/" class="unit-nav-link active"> Unit 4: Const, Static, Polymorphism &amp; Virtual Functions </a> </li><li> <a href="/notes/sem-3/oops/5-unit-5-handling/" class="unit-nav-link "> Unit 5: Exception Handling, Templates, Streams &amp; File Handling </a> </li><li> <a href="/notes/sem-3/oops/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">OOPs · Sem 3</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 4: Const, Static, Polymorphism &amp; Virtual Functions</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 4 min read</span> <span>Updated: 2026-12-23</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Object+Oriented+Programming&entry.1753262571=Unit+4%3A+Const%2C+Static%2C+Polymorphism+%26+Virtual+Functions&entry.616813986=2nd+Year+%28Semester+3%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">Constant Data Members &amp; Functions</span><span class="topic-chip">Static Data Members &amp; Functions</span><span class="topic-chip">Polymorphism &amp; Operator Overloading</span><span class="topic-chip">Dynamic Binding &amp; Virtual Functions</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-constant-data-members--member-functions">1. Constant Data Members &#x26; Member Functions</h2>
+<ul>
+<li><strong>Constant Data Member (<code>const</code>)</strong>: Its value cannot be changed after initialization. It <strong>must</strong> be initialized using a <strong>constructor member initializer list</strong>:
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#F97583">class</span><span style="color:#B392F0"> Circle</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#F97583">    const</span><span style="color:#F97583"> double</span><span style="color:#E1E4E8"> PI;</span></span>
+<span class="line"><span style="color:#F97583">    double</span><span style="color:#E1E4E8"> r;</span></span>
+<span class="line"><span style="color:#F97583">public:</span></span>
+<span class="line"><span style="color:#B392F0">    Circle</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">double</span><span style="color:#FFAB70"> radius</span><span style="color:#E1E4E8">) : </span><span style="color:#B392F0">PI</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">3.14159</span><span style="color:#E1E4E8">), </span><span style="color:#B392F0">r</span><span style="color:#E1E4E8">(radius) {}</span></span>
+<span class="line"><span style="color:#E1E4E8">};</span></span></code></pre>
+</li>
+<li><strong>Constant Member Function</strong>: Declared with <code>const</code> after the parameter list (<code>double area() const { return PI * r * r; }</code>).
+<ul>
+<li>Promises <strong>not to modify</strong> any non-<code>mutable</code> data member of the object.</li>
+<li><strong><code>const</code> objects</strong> can <strong>only</strong> invoke <code>const</code> member functions.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="2-static-data-members--static-member-functions">2. Static Data Members &#x26; Static Member Functions</h2>
+<ul>
+<li><strong>Static Data Member</strong>: Shared by <strong>all objects</strong> of a class (only one copy exists in static memory, regardless of how many objects are created). Must be <strong>defined outside</strong> the class using <code>::</code>:
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#F97583">class</span><span style="color:#B392F0"> Counter</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#F97583">    static</span><span style="color:#F97583"> int</span><span style="color:#E1E4E8"> count;</span><span style="color:#6A737D"> // Declaration inside class</span></span>
+<span class="line"><span style="color:#F97583">public:</span></span>
+<span class="line"><span style="color:#B392F0">    Counter</span><span style="color:#E1E4E8">() { count</span><span style="color:#F97583">++</span><span style="color:#E1E4E8">; }</span></span>
+<span class="line"><span style="color:#F97583">    static</span><span style="color:#F97583"> int</span><span style="color:#B392F0"> getCount</span><span style="color:#E1E4E8">() { </span><span style="color:#F97583">return</span><span style="color:#E1E4E8"> count; }</span><span style="color:#6A737D"> // Static member function</span></span>
+<span class="line"><span style="color:#E1E4E8">};</span></span>
+<span class="line"><span style="color:#F97583">int</span><span style="color:#B392F0"> Counter</span><span style="color:#E1E4E8">::count </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> 0</span><span style="color:#E1E4E8">;</span><span style="color:#6A737D"> // Definition &#x26; initialization outside class</span></span></code></pre>
+</li>
+<li><strong>Static Member Function</strong>:
+<ul>
+<li>Invoked using <code>ClassName::func()</code> (no object required).</li>
+<li>Has <strong>no <code>this</code> pointer</strong> and can directly access <strong>only <code>static</code> data members</strong> and other <code>static</code> functions.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="3-polymorphism--operator-overloading">3. Polymorphism &#x26; Operator Overloading</h2>
+<p><strong>Polymorphism</strong> (<em>“many forms”</em>) allows the same interface (function or operator) to operate on different types.</p>
+<ul>
+<li><strong>Compile-Time (Static) Polymorphism</strong>: Function Overloading, Operator Overloading, Templates.</li>
+<li><strong>Run-Time (Dynamic) Polymorphism</strong>: Virtual Functions + Function Overriding.</li>
+</ul>
+<h3 id="operator-overloading">Operator Overloading</h3>
+<p>Gives special meaning to existing C++ operators for user-defined types using the <strong><code>operator</code></strong> keyword.</p>
+<p><strong>Rules &#x26; Restrictions</strong>:</p>
+<ol>
+<li>Cannot invent new operator tokens (e.g., <code>**</code>).</li>
+<li>Cannot change operator <strong>precedence, associativity, or arity</strong> (unary/binary).</li>
+<li><strong>5 Non-Overloadable Operators</strong>: <code>.</code> (dot), <code>.*</code> (pointer-to-member), <code>::</code> (scope resolution), <code>?:</code> (ternary), and <code>sizeof</code> (plus <code>typeid</code>).</li>
+</ol>
+<h3 id="unary--binary-operator-overloading">Unary &#x26; Binary Operator Overloading</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#F97583">class</span><span style="color:#B392F0"> Complex</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#F97583">    double</span><span style="color:#E1E4E8"> real, imag;</span></span>
+<span class="line"><span style="color:#F97583">public:</span></span>
+<span class="line"><span style="color:#B392F0">    Complex</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">double</span><span style="color:#FFAB70"> r</span><span style="color:#F97583"> =</span><span style="color:#79B8FF"> 0</span><span style="color:#E1E4E8">, </span><span style="color:#F97583">double</span><span style="color:#FFAB70"> i</span><span style="color:#F97583"> =</span><span style="color:#79B8FF"> 0</span><span style="color:#E1E4E8">) : </span><span style="color:#B392F0">real</span><span style="color:#E1E4E8">(r), </span><span style="color:#B392F0">imag</span><span style="color:#E1E4E8">(i) {}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D">    // Binary '+' as member function</span></span>
+<span class="line"><span style="color:#B392F0">    Complex</span><span style="color:#F97583"> operator</span><span style="color:#B392F0">+</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">const</span><span style="color:#B392F0"> Complex</span><span style="color:#F97583"> &#x26;</span><span style="color:#FFAB70">c</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">const</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#B392F0"> Complex</span><span style="color:#E1E4E8">(real </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> c.real, imag </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> c.imag);</span></span>
+<span class="line"><span style="color:#E1E4E8">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D">    // Unary prefix '++' vs postfix '++' (dummy int distinguishes postfix)</span></span>
+<span class="line"><span style="color:#B392F0">    Complex</span><span style="color:#F97583">&#x26;</span><span style="color:#F97583"> operator</span><span style="color:#B392F0">++</span><span style="color:#E1E4E8">() { </span><span style="color:#F97583">++</span><span style="color:#E1E4E8">real; </span><span style="color:#F97583">++</span><span style="color:#E1E4E8">imag; </span><span style="color:#F97583">return</span><span style="color:#F97583"> *</span><span style="color:#79B8FF">this</span><span style="color:#E1E4E8">; }</span></span>
+<span class="line"><span style="color:#B392F0">    Complex</span><span style="color:#F97583"> operator</span><span style="color:#B392F0">++</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">int</span><span style="color:#E1E4E8">) { Complex temp </span><span style="color:#F97583">=</span><span style="color:#F97583"> *</span><span style="color:#79B8FF">this</span><span style="color:#E1E4E8">; </span><span style="color:#F97583">++</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">*</span><span style="color:#79B8FF">this</span><span style="color:#E1E4E8">); </span><span style="color:#F97583">return</span><span style="color:#E1E4E8"> temp; }</span></span>
+<span class="line"><span style="color:#E1E4E8">};</span></span></code></pre>
+<p><em>(<strong>Stream Operators <code>&#x3C;&#x3C;</code> and <code>>></code></strong> must be overloaded as <strong><code>friend</code> (non-member)</strong> functions because their left-hand operand is <code>ostream</code> / <code>istream</code>, not the user class.)</em></p>
+<hr>
+<h2 id="4-dynamic-binding--virtual-functions">4. Dynamic Binding &#x26; Virtual Functions</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Feature</th>
+<th align="left">Static (Early) Binding</th>
+<th align="left">Dynamic (Late) Binding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Resolution Time</strong></td>
+<td align="left">Compile time</td>
+<td align="left"><strong>Runtime</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Mechanism</strong></td>
+<td align="left">Normal / overloaded functions</td>
+<td align="left"><strong><code>virtual</code> functions</strong> via base pointer/reference</td>
+</tr>
+<tr>
+<td align="left"><strong>Overhead</strong></td>
+<td align="left">Zero runtime overhead</td>
+<td align="left">Slight (<code>vtable</code> lookup)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="virtual-function-virtual">Virtual Function (<code>virtual</code>)</h3>
+<p>When a base class declares a function <strong><code>virtual</code></strong> and a derived class overrides it, calling it through a <strong>base class pointer or reference</strong> invokes the <strong>derived class version</strong> based on the <strong>actual object type</strong> at runtime:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#F97583">class</span><span style="color:#B392F0"> Base</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#F97583">public:</span></span>
+<span class="line"><span style="color:#F97583">    virtual</span><span style="color:#F97583"> void</span><span style="color:#B392F0"> show</span><span style="color:#E1E4E8">() { cout </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#9ECBFF"> "Base</span><span style="color:#79B8FF">\n</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">; }</span></span>
+<span class="line"><span style="color:#F97583">    virtual</span><span style="color:#B392F0"> ~Base</span><span style="color:#E1E4E8">() {}</span><span style="color:#6A737D"> // Virtual destructor prevents memory leaks</span></span>
+<span class="line"><span style="color:#E1E4E8">};</span></span>
+<span class="line"><span style="color:#F97583">class</span><span style="color:#B392F0"> Derived</span><span style="color:#E1E4E8"> : </span><span style="color:#F97583">public</span><span style="color:#B392F0"> Base</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#F97583">public:</span></span>
+<span class="line"><span style="color:#F97583">    void</span><span style="color:#B392F0"> show</span><span style="color:#E1E4E8">() </span><span style="color:#F97583">override</span><span style="color:#E1E4E8"> { cout </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#9ECBFF"> "Derived</span><span style="color:#79B8FF">\n</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">; }</span></span>
+<span class="line"><span style="color:#E1E4E8">};</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">int</span><span style="color:#B392F0"> main</span><span style="color:#E1E4E8">() {</span></span>
+<span class="line"><span style="color:#E1E4E8">    Base </span><span style="color:#F97583">*</span><span style="color:#E1E4E8">ptr </span><span style="color:#F97583">=</span><span style="color:#F97583"> new</span><span style="color:#B392F0"> Derived</span><span style="color:#E1E4E8">();</span></span>
+<span class="line"><span style="color:#E1E4E8">    ptr-></span><span style="color:#B392F0">show</span><span style="color:#E1E4E8">();</span><span style="color:#6A737D"> // Output: "Derived" (Dynamic Binding)</span></span>
+<span class="line"><span style="color:#F97583">    delete</span><span style="color:#E1E4E8"> ptr;</span><span style="color:#6A737D">  // Safely calls ~Derived() then ~Base()</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<h3 id="how-vtable-and-vptr-work">How <code>vtable</code> and <code>vptr</code> Work</h3>
+<ul>
+<li><strong><code>vtable</code> (Virtual Table)</strong>: For every class with virtual functions, the compiler creates a static table of function pointers to its virtual methods.</li>
+<li><strong><code>vptr</code> (Virtual Pointer)</strong>: Each object stores a hidden pointer (<code>vptr</code>) pointing to its class’s <code>vtable</code>. At runtime, <code>ptr->show()</code> follows <code>ptr->vptr</code> to the <code>vtable</code> and calls the right function.</li>
+</ul>
+<hr>
+<h2 id="important-rtu-exam-questions">Important RTU Exam Questions</h2>
+<ol>
+<li>Explain <strong><code>const</code> data members</strong> and <strong><code>const</code> member functions</strong> with an example. Why must <code>const</code> data members be initialized in a constructor initializer list?</li>
+<li>Explain <strong><code>static</code> data members</strong> and <strong><code>static</code> member functions</strong>. Why can a static function not access non-static members?</li>
+<li>What is <strong>Operator Overloading</strong>? List the operators that <strong>cannot</strong> be overloaded in C++, and write a program to overload <code>+</code> and <code>&#x3C;&#x3C;</code> for a <code>Complex</code> class.</li>
+<li>Differentiate between <strong>Prefix (<code>++obj</code>) and Postfix (<code>obj++</code>)</strong> operator overloading.</li>
+<li>Explain <strong>Static vs. Dynamic Binding</strong> and how <strong>Virtual Functions</strong> achieve runtime polymorphism using <strong><code>vtable</code> and <code>vptr</code></strong>.</li>
+<li>Why is a <strong>Virtual Destructor</strong> needed in a polymorphic base class?</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-3/oops/3-unit-3-inheritance/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 3: Inheritance, Virtual Base Class &amp; Abstract Classes</span> </a> <a href="/notes/sem-3/oops/5-unit-5-handling/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 5: Exception Handling, Templates, Streams &amp; File Handling</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-constant-data-members--member-functions" class="toc-link depth-2" data-toc-slug="1-constant-data-members--member-functions"> 1. Constant Data Members &amp; Member Functions </a> </li><li> <a href="#2-static-data-members--static-member-functions" class="toc-link depth-2" data-toc-slug="2-static-data-members--static-member-functions"> 2. Static Data Members &amp; Static Member Functions </a> </li><li> <a href="#3-polymorphism--operator-overloading" class="toc-link depth-2" data-toc-slug="3-polymorphism--operator-overloading"> 3. Polymorphism &amp; Operator Overloading </a> </li><li> <a href="#operator-overloading" class="toc-link depth-3" data-toc-slug="operator-overloading"> Operator Overloading </a> </li><li> <a href="#unary--binary-operator-overloading" class="toc-link depth-3" data-toc-slug="unary--binary-operator-overloading"> Unary &amp; Binary Operator Overloading </a> </li><li> <a href="#4-dynamic-binding--virtual-functions" class="toc-link depth-2" data-toc-slug="4-dynamic-binding--virtual-functions"> 4. Dynamic Binding &amp; Virtual Functions </a> </li><li> <a href="#virtual-function-virtual" class="toc-link depth-3" data-toc-slug="virtual-function-virtual"> Virtual Function (virtual) </a> </li><li> <a href="#how-vtable-and-vptr-work" class="toc-link depth-3" data-toc-slug="how-vtable-and-vptr-work"> How vtable and vptr Work </a> </li><li> <a href="#important-rtu-exam-questions" class="toc-link depth-2" data-toc-slug="important-rtu-exam-questions"> Important RTU Exam Questions </a> </li> </ul> </aside> </div> </main> <script>
     (function () {
       // Mobile unit drawer toggle
       const mobileToggle = document.getElementById('mobile-unit-toggle');
