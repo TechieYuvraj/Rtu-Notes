@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 5: Object-Oriented Analysis, Design &amp; UML - Software Engineering | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/se/5-unit-5-object-oriented-analysis/"><meta name="description" content="Complete RTU 3rd Sem (3CS4-07) SE Unit 5 notes: Object-Oriented Analysis (OOA Modeling, CRC Cards, Data Modeling), Object-Oriented Design (OOD Concepts, Class &#38; Object Relationships, Object Modularization), and Introduction to Unified Modeling Language (UML Structural &#38; Behavioral Diagrams)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 5: Object-Oriented Analysis, Design &#38; UML - Software Engineering | RTU Notes"><meta property="og:description" content="Complete RTU 3rd Sem (3CS4-07) SE Unit 5 notes: Object-Oriented Analysis (OOA Modeling, CRC Cards, Data Modeling), Object-Oriented Design (OOD Concepts, Class &#38; Object Relationships, Object Modularization), and Introduction to Unified Modeling Language (UML Structural &#38; Behavioral Diagrams)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/se/5-unit-5-object-oriented-analysis/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
-<link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
 Contact Me
@@ -29,7 +29,7 @@ Contact Me
 <li><strong>Cardinality</strong>: <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>:</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1:1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>:</mo><mi>N</mi></mrow><annotation encoding="application/x-tex">1:N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>:</mo><mi>N</mi></mrow><annotation encoding="application/x-tex">M:N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span> (e.g., <em>One Customer places Many Orders</em>).</li>
 <li><strong>Modality</strong>: Optional (<code>0</code>) vs. Mandatory (<code>1</code>) participation.</li>
 </ul>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Aspect</th>
@@ -54,12 +54,12 @@ Contact Me
 <td align="left">Localized inside classes (<strong>Encapsulation</strong>)</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr>
 <h2 id="2-object-oriented-design-ood--relationships">2. Object-Oriented Design (OOD) &#x26; Relationships</h2>
 <p><strong>OOD</strong> transforms the OOA model into an implementable software architecture across four design layers: <em>Subsystem Layer <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> Class &#x26; Object Layer <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> Message Layer <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> Responsibilities Layer</em>.</p>
 <h3 id="class--object-relationships">Class &#x26; Object Relationships</h3>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Relationship</th>
@@ -106,7 +106,7 @@ Contact Me
 <td align="left"><code>Circle - - -▷ Shape</code></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h3 id="object-modularization">Object Modularization</h3>
 <p>Organizes a large set of classes into cohesive <strong>Packages / Subsystems</strong>:</p>
 <ul>

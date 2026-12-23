@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 4: 8085 Peripheral Interfacing (8255, 8254, 8279) - Microprocessor &amp; Interfaces (CSE) | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/mpi-cse/4-unit-4-8085-microprocessor-interfacing/"><meta name="description" content="Complete RTU 4th Sem (4CS3-04) MPI Unit 4 notes: I/O Interfacing (I/O-Mapped vs Memory-Mapped), 8255 Programmable Peripheral Interface (PPI), 8254 Programmable Interval Timer (6 Modes), and 8279 Keyboard/Display Interface."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 4: 8085 Peripheral Interfacing (8255, 8254, 8279) - Microprocessor &#38; Interfaces (CSE) | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem (4CS3-04) MPI Unit 4 notes: I/O Interfacing (I/O-Mapped vs Memory-Mapped), 8255 Programmable Peripheral Interface (PPI), 8254 Programmable Interval Timer (6 Modes), and 8279 Keyboard/Display Interface."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/mpi-cse/4-unit-4-8085-microprocessor-interfacing/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
-<link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
 Contact Me
@@ -17,7 +17,7 @@ Contact Me
 </button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Microprocessor+%26+Interfaces+%28CSE%29&entry.1753262571=Unit+4%3A+8085+Peripheral+Interfacing+%288255%2C+8254%2C+8279%29&entry.616813986=2nd+Year+%28Semester+4%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
 </a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">I/O Interfacing (Isolated vs Memory-Mapped)</span><span class="topic-chip">8255 PPI Architecture &amp; Modes</span><span class="topic-chip">8254 PIT &amp; Operating Modes</span><span class="topic-chip">8279 Keyboard &amp; Display Interface</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-interfacing-of-inputoutput-devices">1. Interfacing of Input/Output Devices</h2>
 <p>An 8085 communicates with I/O devices using either <strong>I/O-Mapped I/O</strong> or <strong>Memory-Mapped I/O</strong>:</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Feature</th>
@@ -47,7 +47,7 @@ Contact Me
 <td align="left">Larger (16 address lines)</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <ul>
 <li><strong>Data Transfer Schemes</strong>: <em>Programmed I/O</em> (CPU polls status), <em>Interrupt-Driven I/O</em> (peripheral interrupts CPU when ready), and <em>DMA</em> (peripheral transfers blocks directly to/from RAM via <code>HOLD</code>/<code>HLDA</code>).</li>
 </ul>
@@ -55,7 +55,7 @@ Contact Me
 <h2 id="2-8255-programmable-peripheral-interface-ppi">2. 8255 Programmable Peripheral Interface (PPI)</h2>
 <p>The <strong>Intel 8255A</strong> is a general-purpose parallel I/O IC providing <strong>24 programmable I/O pins</strong> organized into three 8-bit ports: <strong>Port A (<code>PA7–PA0</code>)</strong>, <strong>Port B (<code>PB7–PB0</code>)</strong>, and <strong>Port C (<code>PC7–PC0</code>, split into <code>PC_upper</code> and <code>PC_lower</code>)</strong>.</p>
 <h3 id="port-addressing-a1-a0">Port Addressing (<code>A1, A0</code>)</h3>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="center"><code>A1</code></th>
@@ -85,7 +85,7 @@ Contact Me
 <td align="left"><strong>Control Word Register (CWR)</strong></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h3 id="operating-modes-of-8255">Operating Modes of 8255</h3>
 <ol>
 <li><strong>BSR Mode (Bit Set/Reset, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>7</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D_7 = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">7</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span>)</strong>: Used only for <strong>Port C</strong> to set or reset individual bits (<code>PC0–PC7</code>) without disturbing other bits (useful for control/handshake signals).</li>

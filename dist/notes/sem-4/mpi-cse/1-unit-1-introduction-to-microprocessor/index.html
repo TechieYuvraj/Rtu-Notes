@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 1: 8085 Microprocessor Architecture, Buses &amp; Memory - Microprocessor &amp; Interfaces (CSE) | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/mpi-cse/1-unit-1-introduction-to-microprocessor/"><meta name="description" content="Complete RTU 4th Sem (4CS3-04) Microprocessor &#38; Interfaces Unit 1 notes: Microprocessor vs Microcontroller, 8085 Architecture, Pin Description, Bus Organization, Multiplexing &#38; De-multiplexing (ALE + 74LS373), Static vs Dynamic RAM, Types of ROM, and Memory Map."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 1: 8085 Microprocessor Architecture, Buses &#38; Memory - Microprocessor &#38; Interfaces (CSE) | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem (4CS3-04) Microprocessor &#38; Interfaces Unit 1 notes: Microprocessor vs Microcontroller, 8085 Architecture, Pin Description, Bus Organization, Multiplexing &#38; De-multiplexing (ALE + 74LS373), Static vs Dynamic RAM, Types of ROM, and Memory Map."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/mpi-cse/1-unit-1-introduction-to-microprocessor/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
-<link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
 Contact Me
@@ -20,7 +20,7 @@ Contact Me
 <li><strong>Microprocessor (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi></mrow><annotation encoding="application/x-tex">\mu</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">μ</span></span></span></span>P)</strong>: A programmable, clock-driven VLSI silicon chip containing the <strong>CPU</strong> (ALU, registers, control unit). It requires external RAM, ROM, and I/O interfaces to form a working computer (e.g., <strong>Intel 8085</strong>, 8086, x86).</li>
 <li><strong>Microcontroller (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi></mrow><annotation encoding="application/x-tex">\mu</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">μ</span></span></span></span>C)</strong>: A complete single-chip embedded system integrating CPU + RAM + ROM/Flash + Timers + I/O ports on one IC (e.g., <strong>8051</strong>, AVR, ARM Cortex-M).</li>
 </ul>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Feature</th>
@@ -50,7 +50,7 @@ Contact Me
 <td align="left">Lower (supports sleep modes)</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr>
 <h2 id="2-8085-microprocessor-architecture">2. 8085 Microprocessor Architecture</h2>
 <p>The <strong>Intel 8085</strong> is an <strong>8-bit</strong> NMOS microprocessor (<code>8</code> = 8-bit data bus, <code>5</code> = single <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>+</mo><mn>5</mn><mtext> V</mtext></mrow><annotation encoding="application/x-tex">+5\text{ V}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord">+</span><span class="mord">5</span><span class="mord text"><span class="mord"> V</span></span></span></span></span> power supply) housed in a <strong>40-pin DIP</strong> package with a <strong>16-bit address bus</strong> (addressing <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>16</mn></msup><mo>=</mo><mrow><mn mathvariant="bold">64</mn><mtext> KB</mtext></mrow></mrow><annotation encoding="application/x-tex">2^{16} = \mathbf{64\text{ KB}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">16</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathbf">64</span><span class="mord text"><span class="mord"> KB</span></span></span></span></span></span> of memory) and ~<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mtext> MHz</mtext></mrow><annotation encoding="application/x-tex">3\text{ MHz}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">3</span><span class="mord text"><span class="mord"> MHz</span></span></span></span></span> clock.</p>
@@ -140,7 +140,7 @@ Contact Me
 <hr>
 <h2 id="5-static-vs-dynamic-ram-types-of-rom--memory-map">5. Static vs. Dynamic RAM, Types of ROM &#x26; Memory Map</h2>
 <h3 id="static-ram-sram-vs-dynamic-ram-dram">Static RAM (SRAM) vs. Dynamic RAM (DRAM)</h3>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Feature</th>
@@ -170,7 +170,7 @@ Contact Me
 <td align="left">Main System Memory (RAM)</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h3 id="types-of-rom-non-volatile">Types of ROM (Non-Volatile)</h3>
 <ol>
 <li><strong>Mask ROM</strong>: Programmed permanently at the factory during IC fabrication.</li>

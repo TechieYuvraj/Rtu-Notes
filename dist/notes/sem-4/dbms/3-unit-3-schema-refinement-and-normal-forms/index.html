@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 3: Schema Refinement &amp; Normal Forms - Database Management System | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/dbms/3-unit-3-schema-refinement-and-normal-forms/"><meta name="description" content="Complete RTU 4th Sem (4CS4-05) DBMS Unit 3 notes: Schema Refinement, Redundancy &#38; Anomalies, Functional Dependencies, Armstrong's Axioms, Attribute Closure, Canonical Cover, 1NF, 2NF, 3NF, BCNF, Lossless &#38; Dependency-Preserving Decomposition into BCNF and 3NF."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 3: Schema Refinement &#38; Normal Forms - Database Management System | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem (4CS4-05) DBMS Unit 3 notes: Schema Refinement, Redundancy &#38; Anomalies, Functional Dependencies, Armstrong's Axioms, Attribute Closure, Canonical Cover, 1NF, 2NF, 3NF, BCNF, Lossless &#38; Dependency-Preserving Decomposition into BCNF and 3NF."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/dbms/3-unit-3-schema-refinement-and-normal-forms/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
-<link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
 Contact Me
@@ -19,7 +19,7 @@ Contact Me
 <p><strong>Schema Refinement</strong> is the process of analyzing a relational schema to identify <strong>data redundancies</strong> and <strong>anomalies</strong>, and systematically decomposing large tables into smaller, well-structured relations (<strong>Normalization</strong>).</p>
 <h3 id="problems-caused-by-redundancy-anomalies">Problems Caused by Redundancy (Anomalies)</h3>
 <p>Consider an unnormalized table <code>StudentDept(sid, sname, dept_id, dept_name, hod)</code>:</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left"><code>sid</code></th>
@@ -45,7 +45,7 @@ Contact Me
 <td align="left">Dr. Rao</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <ol>
 <li><strong>Insertion Anomaly</strong>: We cannot insert a new department (<code>D2</code>, <code>ECE</code>, <code>Dr. Mehta</code>) until at least one student enrolls in it (because <code>sid</code> is the Primary Key and cannot be <code>NULL</code>).</li>
 <li><strong>Update Anomaly</strong>: If the HOD of <code>CSE</code> changes, we must update <em>every</em> row of <code>D1</code>. Updating only one row causes <strong>data inconsistency</strong>.</li>
@@ -116,7 +116,7 @@ Contact Me
 <blockquote>
 <p><strong>RTU Exam Tip:</strong> Every relation in <strong>BCNF is automatically in 3NF</strong>, but a relation in <strong>3NF is not necessarily in BCNF</strong> (specifically when a prime attribute depends on a non-super-key).</p>
 </blockquote>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Feature</th>
@@ -146,7 +146,7 @@ Contact Me
 <td align="left"><strong>Not always achievable</strong></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr>
 <h2 id="4-properties-of-decomposition">4. Properties of Decomposition</h2>
 <p>When decomposing relation <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> into <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>1</mn></msub><mo separator="true">,</mo><msub><mi>R</mi><mn>2</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><msub><mi>R</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">R_1, R_2, \dots, R_k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>, two properties must be checked:</p>

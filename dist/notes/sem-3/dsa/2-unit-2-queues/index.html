@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 2: Queues &amp; Linked Lists - Data Structures and Algorithm | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/dsa/2-unit-2-queues/"><meta name="description" content="Complete RTU 3rd Sem (3CS4-05) DSA Unit 2 notes: Queue Operations &#38; Array Representation, Queue using Stacks, Round Robin Scheduling, Circular Queue, DeQueue, Priority Queue, Singly Linked List Operations &#38; Reversal, Circular, Doubly &#38; Header Linked Lists."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 2: Queues &#38; Linked Lists - Data Structures and Algorithm | RTU Notes"><meta property="og:description" content="Complete RTU 3rd Sem (3CS4-05) DSA Unit 2 notes: Queue Operations &#38; Array Representation, Queue using Stacks, Round Robin Scheduling, Circular Queue, DeQueue, Priority Queue, Singly Linked List Operations &#38; Reversal, Circular, Doubly &#38; Header Linked Lists."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/dsa/2-unit-2-queues/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
-<link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
 Contact Me
@@ -68,7 +68,7 @@ Contact Me
 <h2 id="4-linked-lists-introduction--singly-linked-list-sll">4. Linked Lists: Introduction &#x26; Singly Linked List (SLL)</h2>
 <p>A <strong>Linked List</strong> is a dynamic linear data structure of <strong>nodes</strong> stored at non-contiguous memory locations. Each node in a <strong>Singly Linked List</strong> contains <code>data</code> and a <code>next</code> pointer to the next node (<code>NULL</code> at the last node).</p>
 <h3 id="operations-on-a-singly-linked-list">Operations on a Singly Linked List</h3>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Operation</th>
@@ -108,7 +108,7 @@ Contact Me
 <td align="center"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h3 id="reversing-a-singly-linked-list-iterative-3-pointer-method">Reversing a Singly Linked List (Iterative 3-Pointer Method)</h3>
 <pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="c"><code><span class="line"><span style="color:#F97583">struct</span><span style="color:#E1E4E8"> Node</span><span style="color:#F97583">*</span><span style="color:#B392F0"> reverseList</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">struct</span><span style="color:#E1E4E8"> Node</span><span style="color:#F97583">*</span><span style="color:#FFAB70"> head</span><span style="color:#E1E4E8">) {</span></span>
 <span class="line"><span style="color:#F97583">    struct</span><span style="color:#E1E4E8"> Node </span><span style="color:#F97583">*</span><span style="color:#E1E4E8">prev </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> NULL</span><span style="color:#E1E4E8">, </span><span style="color:#F97583">*</span><span style="color:#E1E4E8">curr </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> head, </span><span style="color:#F97583">*</span><span style="color:#E1E4E8">next </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> NULL</span><span style="color:#E1E4E8">;</span></span>
@@ -127,7 +127,7 @@ Contact Me
 </ul>
 <hr>
 <h2 id="5-circular-doubly--header-linked-lists">5. Circular, Doubly &#x26; Header Linked Lists</h2>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Variant</th>
@@ -152,7 +152,7 @@ Contact Me
 <td align="left">Eliminates <code>head == NULL</code> edge cases; <strong>Grounded</strong> (ends with <code>NULL</code>) or <strong>Circular</strong> (ends at <code>header</code>)</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr>
 <h2 id="important-rtu-exam-questions">Important RTU Exam Questions</h2>
 <ol>

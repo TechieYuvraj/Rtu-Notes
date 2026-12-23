@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 3: Advanced Assembly, Interrupts, Stack &amp; Memory Interfacing - Microprocessor &amp; Interfaces (CSE) | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/mpi-cse/3-unit-3-assembly-language-programming/"><meta name="description" content="Complete RTU 4th Sem (4CS3-04) MPI Unit 3 notes: Counters &#38; Time Delays, 8085 Interrupts &#38; RST Instructions, SIM/RIM, 8259 Programmable Interrupt Controller (PIC), Stack &#38; Subroutines, Macros vs Subroutines, and Memory Interfacing."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 3: Advanced Assembly, Interrupts, Stack &#38; Memory Interfacing - Microprocessor &#38; Interfaces (CSE) | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem (4CS3-04) MPI Unit 3 notes: Counters &#38; Time Delays, 8085 Interrupts &#38; RST Instructions, SIM/RIM, 8259 Programmable Interrupt Controller (PIC), Stack &#38; Subroutines, Macros vs Subroutines, and Memory Interfacing."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/mpi-cse/3-unit-3-assembly-language-programming/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
-<link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
 Contact Me
@@ -32,7 +32,7 @@ Contact Me
 <h2 id="2-8085-interrupts--rst-instructions">2. 8085 Interrupts &#x26; RST Instructions</h2>
 <p>An <strong>Interrupt</strong> is a signal that temporarily suspends the main program so the <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi></mrow><annotation encoding="application/x-tex">\mu</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">μ</span></span></span></span>P can execute an <strong>Interrupt Service Routine (ISR)</strong>, then resume the main program.</p>
 <h3 id="hardware-interrupts-in-8085">Hardware Interrupts in 8085</h3>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Interrupt</th>
@@ -79,7 +79,7 @@ Contact Me
 <td align="left">5 (Lowest)</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h3 id="software-interrupts-rst-0--rst-7">Software Interrupts (<code>RST 0</code> – <code>RST 7</code>)</h3>
 <ul>
 <li><strong><code>RST n</code></strong> (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> to <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn></mrow><annotation encoding="application/x-tex">7</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">7</span></span></span></span>) are <strong>1-byte</strong> software interrupt instructions that push <code>PC</code> onto the stack and jump to vector address <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>×</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">n \times 8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span></strong>:
@@ -132,7 +132,7 @@ Contact Me
 <span class="line"><span style="color:#F97583">       JNZ</span><span style="color:#F97583"> WAIT</span></span>
 <span class="line"><span style="color:#F97583">       RET</span><span style="color:#6A737D">             ; Pops return address into PC</span></span></code></pre>
 <h3 id="macros-vs-subroutines">Macros vs. Subroutines</h3>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Feature</th>
@@ -162,7 +162,7 @@ Contact Me
 <td align="left"><strong>Yes</strong></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr>
 <h2 id="5-memory-interfacing">5. Memory Interfacing</h2>
 <p>To interface a memory chip (RAM or EPROM) of size <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">2^k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8491em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span></span></span></span></span></span></span></span> bytes with the 8085:</p>

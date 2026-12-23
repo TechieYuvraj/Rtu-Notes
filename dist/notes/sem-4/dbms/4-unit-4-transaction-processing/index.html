@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 4: Transaction Processing - Database Management System | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/dbms/4-unit-4-transaction-processing/"><meta name="description" content="Complete RTU 4th Sem (4CS4-05) DBMS Unit 4 notes: Transaction States, ACID Properties, Concurrent Executions, Need for Serializability, Conflict vs View Serializability, Precedence Graph Testing, Recoverable &#38; Cascadeless Schedules."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 4: Transaction Processing - Database Management System | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem (4CS4-05) DBMS Unit 4 notes: Transaction States, ACID Properties, Concurrent Executions, Need for Serializability, Conflict vs View Serializability, Precedence Graph Testing, Recoverable &#38; Cascadeless Schedules."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/dbms/4-unit-4-transaction-processing/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
-<link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
 Contact Me
@@ -44,7 +44,7 @@ Contact Me
 <hr>
 <h2 id="2-transaction-properties-acid-properties">2. Transaction Properties (ACID Properties)</h2>
 <p>To guarantee database reliability despite concurrent users and system crashes, every transaction must satisfy four <strong>ACID</strong> properties:</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Property</th>
@@ -74,7 +74,7 @@ Contact Me
 <td align="left">Recovery Manager (via Logs)</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr>
 <h2 id="3-concurrent-executions">3. Concurrent Executions</h2>
 <p>A <strong>Schedule</strong> is a chronological sequence of operations (<code>READ</code>, <code>WRITE</code>, <code>COMMIT</code>, <code>ABORT</code>) from a set of concurrent transactions.</p>
@@ -128,7 +128,7 @@ Contact Me
 <blockquote>
 <p><strong>RTU Exam Tip:</strong> Every <strong>Conflict Serializable</strong> schedule is <strong>View Serializable</strong>, but the converse is <strong>not</strong> true. A schedule that is View Serializable <em>without</em> being Conflict Serializable always contains a <strong>Blind Write</strong> (a transaction writes <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span> without reading <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span> first).</p>
 </blockquote>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Feature</th>
@@ -153,7 +153,7 @@ Contact Me
 <td align="left">Superset (allows some schedules with blind writes)</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr>
 <h2 id="6-testing-for-serializability-precedence-graph">6. Testing for Serializability (Precedence Graph)</h2>
 <p>To test if a schedule <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span></span></span></span> is <strong>Conflict Serializable</strong>, construct a directed <strong>Precedence (Serialization) Graph</strong> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><mo stretchy="false">(</mo><mi>V</mi><mo separator="true">,</mo><mi>E</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">G = (V, E)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mclose">)</span></span></span></span>:</p>
