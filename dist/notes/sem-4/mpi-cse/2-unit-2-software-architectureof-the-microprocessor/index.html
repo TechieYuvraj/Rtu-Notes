@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 2: Software Architectureof the Microprocessor - Microprocessor &amp; Interfaces (CSE) | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/mpi-cse/2-unit-2-software-architectureof-the-microprocessor/"><meta name="description" content="Comprehensive RTU notes for Unit 2: Software Architectureof the Microprocessor (Microprocessor &#38; Interfaces (CSE))."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 2: Software Architectureof the Microprocessor - Microprocessor &#38; Interfaces (CSE) | RTU Notes"><meta property="og:description" content="Comprehensive RTU notes for Unit 2: Software Architectureof the Microprocessor (Microprocessor &#38; Interfaces (CSE))."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/mpi-cse/2-unit-2-software-architectureof-the-microprocessor/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 2: 8085 Instruction Set, Addressing Modes &amp; Timing - Microprocessor &amp; Interfaces (CSE) | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/mpi-cse/2-unit-2-software-architectureof-the-microprocessor/"><meta name="description" content="Complete RTU 4th Sem (4CS3-04) MPI Unit 2 notes: 8085 Software Architecture, Classification of Instructions, Instruction Set, Instruction Formats (1/2/3-byte), Addressing Modes, Assembly Language Programming &#38; Debugging, and Instruction Timing Diagrams."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 2: 8085 Instruction Set, Addressing Modes &#38; Timing - Microprocessor &#38; Interfaces (CSE) | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem (4CS3-04) MPI Unit 2 notes: 8085 Software Architecture, Classification of Instructions, Instruction Set, Instruction Formats (1/2/3-byte), Addressing Modes, Assembly Language Programming &#38; Debugging, and Instruction Timing Diagrams."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/mpi-cse/2-unit-2-software-architectureof-the-microprocessor/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
 <link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
@@ -13,13 +13,176 @@ Contact Me
 &gt;
 </span><a class="breadcrumb-item" href="/notes/sem-4/mpi-cse/"> MPI_CSE </a><span class="breadcrumb-sep" aria-hidden="true">
 &gt;
-</span><span class="breadcrumb-item active">Unit 2</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> MPI_CSE Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">MPI_CSE · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-4/mpi-cse/1-unit-1-introduction-to-microprocessor/" class="unit-nav-link "> Unit 1: 8085 Microprocessor Architecture, Buses &amp; Memory </a> </li><li> <a href="/notes/sem-4/mpi-cse/2-unit-2-software-architectureof-the-microprocessor/" class="unit-nav-link active"> Unit 2: Software Architectureof the Microprocessor </a> </li><li> <a href="/notes/sem-4/mpi-cse/3-unit-3-assembly-language-programming/" class="unit-nav-link "> Unit 3: Assembly Language Programming </a> </li><li> <a href="/notes/sem-4/mpi-cse/4-unit-4-8085-microprocessor-interfacing/" class="unit-nav-link "> Unit 4: 8085 Microprocessor Interfacing </a> </li><li> <a href="/notes/sem-4/mpi-cse/5-unit-5-microprocessor-application/" class="unit-nav-link "> Unit 5: Microprocessor Application </a> </li><li> <a href="/notes/sem-4/mpi-cse/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">MPI_CSE · Sem 4</span> <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span> </div> <h1>Unit 2: Software Architectureof the Microprocessor</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 1 min read</span> <span>Updated: 2026-12-21</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
-</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Microprocessor+%26+Interfaces+%28CSE%29&entry.1753262571=Unit+2%3A+Software+Architectureof+the+Microprocessor&entry.616813986=2nd+Year+%28Semester+4%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
-</a> </div> </div>  </header> <div class="prose" id="article-prose">  <h2 id="overview">Overview</h2>
-<p>Detailed GeeksforGeeks-style notes for <strong>Unit 2: Software Architectureof the Microprocessor</strong> in <strong>Microprocessor &#x26; Interfaces (CSE)</strong> are being prepared and organized topic-by-topic.</p>
-<blockquote>
-<p><strong>Want to contribute or request this unit first?</strong> Use the <strong>Request / Contribute</strong> link in the top bar or footer to let us know!</p>
-</blockquote>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-4/mpi-cse/1-unit-1-introduction-to-microprocessor/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 1: 8085 Microprocessor Architecture, Buses &amp; Memory</span> </a> <a href="/notes/sem-4/mpi-cse/3-unit-3-assembly-language-programming/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 3: Assembly Language Programming</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#overview" class="toc-link depth-2" data-toc-slug="overview"> Overview </a> </li> </ul> </aside> </div> </main> <script>
+</span><span class="breadcrumb-item active">Unit 2</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> MPI_CSE Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">MPI_CSE · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-4/mpi-cse/1-unit-1-introduction-to-microprocessor/" class="unit-nav-link "> Unit 1: 8085 Microprocessor Architecture, Buses &amp; Memory </a> </li><li> <a href="/notes/sem-4/mpi-cse/2-unit-2-software-architectureof-the-microprocessor/" class="unit-nav-link active"> Unit 2: 8085 Instruction Set, Addressing Modes &amp; Timing </a> </li><li> <a href="/notes/sem-4/mpi-cse/3-unit-3-assembly-language-programming/" class="unit-nav-link "> Unit 3: Assembly Language Programming </a> </li><li> <a href="/notes/sem-4/mpi-cse/4-unit-4-8085-microprocessor-interfacing/" class="unit-nav-link "> Unit 4: 8085 Microprocessor Interfacing </a> </li><li> <a href="/notes/sem-4/mpi-cse/5-unit-5-microprocessor-application/" class="unit-nav-link "> Unit 5: Microprocessor Application </a> </li><li> <a href="/notes/sem-4/mpi-cse/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">MPI_CSE · Sem 4</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 2: 8085 Instruction Set, Addressing Modes &amp; Timing</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 5 min read</span> <span>Updated: 2026-12-23</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Microprocessor+%26+Interfaces+%28CSE%29&entry.1753262571=Unit+2%3A+8085+Instruction+Set%2C+Addressing+Modes+%26+Timing&entry.616813986=2nd+Year+%28Semester+4%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">Software Architecture &amp; Signals</span><span class="topic-chip">Classification &amp; Instruction Set</span><span class="topic-chip">Instruction Formats (1/2/3-Byte)</span><span class="topic-chip">Addressing Modes</span><span class="topic-chip">Assembly Programming &amp; Debugging</span><span class="topic-chip">Machine Cycles &amp; Timing Diagrams</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-software-architecture-registers--signals">1. Software Architecture: Registers &#x26; Signals</h2>
+<p>The <strong>Software Architecture (Programmer’s Model)</strong> consists of the registers and flags directly accessible to assembly programmers:</p>
+<ul>
+<li><strong>Accumulator (<code>A</code>, 8-bit)</strong> &#x26; <strong>Flag Register (<code>F</code>, 8-bit)</strong>: <code>S, Z, AC, P, CY</code>.</li>
+<li><strong>Six General-Purpose Registers</strong>: <code>B, C, D, E, H, L</code> (8-bit) or 16-bit pairs <code>BC</code>, <code>DE</code>, <code>HL</code> (<code>M</code> denotes memory addressed by <code>HL</code>).</li>
+<li><strong>16-bit Special Registers</strong>: <strong>Program Counter (<code>PC</code>)</strong> and <strong>Stack Pointer (<code>SP</code>)</strong>.</li>
+</ul>
+<h3 id="signals-used-during-instruction-execution">Signals Used During Instruction Execution</h3>
+<ul>
+<li><strong><code>IO/</code><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mtext>M</mtext><mo stretchy="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\overline{\text{M}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8833em;"></span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">M</span></span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span></strong>, <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>1</mn></msub><mo separator="true">,</mo><msub><mi>S</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">S_1, S_0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></strong>: Identify the current machine cycle (<code>1,1</code> Opcode Fetch, <code>1,0</code> Read, <code>0,1</code> Write).</li>
+<li><strong><code>ALE</code></strong>: Latches lower address <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>7</mn></msub><mtext>–</mtext><msub><mi>A</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">A_7–A_0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">7</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">–</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> during <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">T_1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>.</li>
+<li><strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mtext>RD</mtext><mo stretchy="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\overline{\text{RD}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8833em;"></span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">RD</span></span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span> / <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mtext>WR</mtext><mo stretchy="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\overline{\text{WR}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8833em;"></span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">WR</span></span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span></strong>: Active-low read/write strobes during <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>2</mn></msub><mtext>–</mtext><msub><mi>T</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">T_2–T_3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">–</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>.</li>
+</ul>
+<hr>
+<h2 id="2-classification-of-8085-instruction-set">2. Classification of 8085 Instruction Set</h2>
+<p>8085 has 74 opcodes (246 instructions) grouped into <strong>five functional categories</strong>:</p>
+<ol>
+<li><strong>Data Transfer Group</strong> <em>(No flags affected)</em>:
+<ul>
+<li><code>MOV Rd, Rs</code> / <code>MOV Rd, M</code> / <code>MVI R, 8-bit</code></li>
+<li><code>LXI Rp, 16-bit</code> (load register pair), <code>LDA addr</code>, <code>STA addr</code>, <code>LHLD addr</code>, <code>SHLD addr</code>, <code>LDAX Rp</code>, <code>STAX Rp</code>, <code>XCHG</code> (swap <code>HL</code> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>↔</mo></mrow><annotation encoding="application/x-tex">\leftrightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">↔</span></span></span></span> <code>DE</code>).</li>
+</ul>
+</li>
+<li><strong>Arithmetic Group</strong>:
+<ul>
+<li><code>ADD R/M</code>, <code>ADI 8-bit</code>, <code>ADC R/M</code>, <code>SUB R/M</code>, <code>SUI 8-bit</code>, <code>SBB R/M</code></li>
+<li><code>INR R/M</code>, <code>DCR R/M</code> <em>(affect all flags <strong>except <code>CY</code></strong>)</em></li>
+<li><code>INX Rp</code>, <code>DCX Rp</code> <em>(affect <strong>no flags</strong>)</em>, <code>DAD Rp</code> (16-bit add to <code>HL</code>, affects <code>CY</code> only), <code>DAA</code> (Decimal Adjust Accumulator for BCD).</li>
+</ul>
+</li>
+<li><strong>Logical &#x26; Rotate Group</strong>:
+<ul>
+<li><code>ANA R/M</code>, <code>ANI</code>, <code>ORA R/M</code>, <code>ORI</code>, <code>XRA R/M</code>, <code>XRI</code></li>
+<li><code>CMP R/M</code>, <code>CPI 8-bit</code> (compares with <code>A</code> via <code>A - operand</code>, sets <code>Z</code>/<code>CY</code> without modifying <code>A</code>)</li>
+<li><code>CMA</code> (complement <code>A</code>), <code>CMC</code>, <code>STC</code>, <code>RLC</code>, <code>RRC</code>, <code>RAL</code>, <code>RAR</code>.</li>
+</ul>
+</li>
+<li><strong>Branching Group</strong>:
+<ul>
+<li>Unconditional: <code>JMP addr</code>, <code>CALL addr</code>, <code>RET</code>, <code>PCHL</code></li>
+<li>Conditional: <code>JC, JNC, JZ, JNZ, JP, JM, JPE, JPO</code> (and <code>CC/CNC/CZ...</code>, <code>RC/RNC/RZ...</code>)</li>
+<li>Restart: <code>RST 0</code> to <code>RST 7</code> (1-byte software interrupts jumping to <code>0000H</code>–<code>0038H</code>).</li>
+</ul>
+</li>
+<li><strong>Stack, I/O &#x26; Machine Control Group</strong>:
+<ul>
+<li><code>PUSH Rp/PSW</code>, <code>POP Rp/PSW</code>, <code>XTHL</code>, <code>SPHL</code></li>
+<li><code>IN 8-bit port</code>, <code>OUT 8-bit port</code></li>
+<li><code>EI</code>, <code>DI</code>, <code>SIM</code>, <code>RIM</code>, <code>NOP</code>, <code>HLT</code>.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="3-instruction-formats-1-byte-2-byte-3-byte">3. Instruction Formats (1-Byte, 2-Byte, 3-Byte)</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Format</th>
+<th align="left">Length</th>
+<th align="left">Structure</th>
+<th align="left">Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>1-Byte</strong></td>
+<td align="left">1 Byte</td>
+<td align="left"><code>[Opcode]</code> (register operands encoded inside opcode)</td>
+<td align="left"><code>MOV A, B</code>, <code>ADD C</code>, <code>CMA</code>, <code>HLT</code></td>
+</tr>
+<tr>
+<td align="left"><strong>2-Byte</strong></td>
+<td align="left">2 Bytes</td>
+<td align="left"><code>[Opcode]</code> + <code>[8-bit Data/Port]</code></td>
+<td align="left"><code>MVI A, 32H</code>, <code>ADI 05H</code>, <code>IN 80H</code></td>
+</tr>
+<tr>
+<td align="left"><strong>3-Byte</strong></td>
+<td align="left">3 Bytes</td>
+<td align="left"><code>[Opcode]</code> + <code>[Low Byte]</code> + <code>[High Byte]</code> <em>(little-endian)</em></td>
+<td align="left"><code>LXI H, 2050H</code>, <code>JMP 3000H</code>, <code>LDA 2500H</code></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="4-addressing-modes-of-8085">4. Addressing Modes of 8085</h2>
+<p>The <strong>Addressing Mode</strong> specifies how the operand’s location is indicated in the instruction:</p>
+<ol>
+<li><strong>Immediate Addressing</strong>: The 8-bit or 16-bit operand is given directly inside the instruction.
+<ul>
+<li><em>Examples</em>: <code>MVI A, 45H</code>, <code>LXI H, 2050H</code>, <code>ADI 10H</code>.</li>
+</ul>
+</li>
+<li><strong>Register Addressing</strong>: Operands are in general-purpose registers.
+<ul>
+<li><em>Examples</em>: <code>MOV A, B</code>, <code>ADD C</code>, <code>SUB D</code>.</li>
+</ul>
+</li>
+<li><strong>Direct Addressing</strong>: The 16-bit memory address (or 8-bit I/O port) is explicitly specified in the instruction.
+<ul>
+<li><em>Examples</em>: <code>LDA 2500H</code>, <code>STA 3000H</code>, <code>IN 01H</code>, <code>OUT 02H</code>.</li>
+</ul>
+</li>
+<li><strong>Register Indirect Addressing</strong>: The memory address of the operand is held in a <strong>register pair</strong> (<code>HL</code>, <code>BC</code>, or <code>DE</code>).
+<ul>
+<li><em>Examples</em>: <code>MOV A, M</code> (reads from <code>[HL]</code>), <code>LDAX B</code> (reads from <code>[BC]</code>), <code>STAX D</code> (writes to <code>[DE]</code>).</li>
+</ul>
+</li>
+<li><strong>Implied / Implicit Addressing</strong>: The operand is fixed/implied by the opcode itself (usually Accumulator).
+<ul>
+<li><em>Examples</em>: <code>CMA</code>, <code>RAL</code>, <code>STC</code>, <code>DAA</code>, <code>HLT</code>.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="5-assembly-language-programming--debugging">5. Assembly Language Programming &#x26; Debugging</h2>
+<h3 id="programming-techniques">Programming Techniques</h3>
+<ul>
+<li><strong>Looping &#x26; Counting</strong>: Load a count into <code>C</code> or <code>B</code>, perform the operation, decrement with <code>DCR C</code>, and loop back with <code>JNZ LOOP</code>.</li>
+<li><strong>Indexing</strong>: Point <code>HL</code> to the start of an array (<code>LXI H, 2000H</code>) and advance with <code>INX H</code>.</li>
+</ul>
+<h3 id="worked-example-find-the-largest-number-in-an-array">Worked Example: Find the Largest Number in an Array</h3>
+<p><em>(Array size at <code>2000H</code>, elements starting at <code>2001H</code>, store max at <code>2100H</code>.)</em></p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="asm"><code><span class="line"><span style="color:#E1E4E8">      LXI H, </span><span style="color:#79B8FF">2000H</span><span style="color:#6A737D">   ; HL points to count</span></span>
+<span class="line"><span style="color:#F97583">      MOV</span><span style="color:#E1E4E8"> C, M       </span><span style="color:#6A737D">; C = count of elements</span></span>
+<span class="line"><span style="color:#E1E4E8">      INX H          </span><span style="color:#6A737D">; HL points to first element</span></span>
+<span class="line"><span style="color:#F97583">      MOV</span><span style="color:#E1E4E8"> A, M       </span><span style="color:#6A737D">; A = current max</span></span>
+<span class="line"><span style="color:#E1E4E8">      DCR C          </span><span style="color:#6A737D">; Remaining elements = count - 1</span></span>
+<span class="line"><span style="color:#F97583">LOOP</span><span style="color:#E1E4E8">: INX H          </span><span style="color:#6A737D">; Next element</span></span>
+<span class="line"><span style="color:#F97583">      CMP</span><span style="color:#E1E4E8"> M          </span><span style="color:#6A737D">; Compare A with M (A - M)</span></span>
+<span class="line"><span style="color:#F97583">      JNC</span><span style="color:#E1E4E8"> SKIP       </span><span style="color:#6A737D">; If A >= M (CY = 0), keep A</span></span>
+<span class="line"><span style="color:#F97583">      MOV</span><span style="color:#E1E4E8"> A, M       </span><span style="color:#6A737D">; Else update max A = M</span></span>
+<span class="line"><span style="color:#B392F0">SKIP:</span><span style="color:#E1E4E8"> DCR C</span></span>
+<span class="line"><span style="color:#F97583">      JNZ</span><span style="color:#F97583"> LOOP</span></span>
+<span class="line"><span style="color:#E1E4E8">      STA </span><span style="color:#79B8FF">2100H</span><span style="color:#6A737D">      ; Store largest number</span></span>
+<span class="line"><span style="color:#F97583">      HLT</span></span></code></pre>
+<h3 id="debugging-techniques">Debugging Techniques</h3>
+<ul>
+<li><strong>Static Debugging</strong>: Desk-checking the assembly code, verifying hex opcodes, jump addresses, and flag behavior before execution.</li>
+<li><strong>Dynamic Debugging</strong>: Using <strong>Single-Step</strong> (execute 1 instruction at a time), <strong>Breakpoints</strong> (stop at a target address), and <strong>Register/Memory Inspect</strong> to locate logic errors.</li>
+</ul>
+<hr>
+<h2 id="6-instruction-format--timing-diagrams">6. Instruction Format &#x26; Timing Diagrams</h2>
+<ul>
+<li><strong>T-State</strong>: One clock period (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi mathvariant="normal">/</mi><msub><mi>f</mi><mtext>clk</mtext></msub></mrow><annotation encoding="application/x-tex">1 / f_{\text{clk}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1/</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1076em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">clk</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>, e.g., <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.33</mn><mtext>  </mtext><mi>μ</mi><mtext>s</mtext></mrow><annotation encoding="application/x-tex">0.33\;\mu\text{s}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0.33</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal">μ</span><span class="mord text"><span class="mord">s</span></span></span></span></span> at <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mtext> MHz</mtext></mrow><annotation encoding="application/x-tex">3\text{ MHz}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">3</span><span class="mord text"><span class="mord"> MHz</span></span></span></span></span>).</li>
+<li><strong>Machine Cycle</strong>: Time required to complete one memory or I/O access:
+<ul>
+<li><strong>Opcode Fetch (OF)</strong>: <strong>4 T-states</strong> (or 6T for <code>CALL</code>, <code>PUSH</code>, <code>INX</code>, etc.)</li>
+<li><strong>Memory Read (MR)</strong> / <strong>Memory Write (MW)</strong>: <strong>3 T-states</strong> each</li>
+<li><strong>I/O Read (IOR)</strong> / <strong>I/O Write (IOW)</strong>: <strong>3 T-states</strong> each</li>
+</ul>
+</li>
+<li><strong>Instruction Cycle</strong>: Total time to fetch, decode, and execute one complete instruction.</li>
+</ul>
+<h3 id="timing-examples">Timing Examples</h3>
+<ul>
+<li><strong><code>MVI A, 32H</code></strong> (2-byte): Opcode Fetch (4T) + Memory Read (3T) = <strong>7 T-states</strong>.</li>
+<li><strong><code>LDA 2050H</code></strong> (3-byte): Opcode Fetch (4T) + Memory Read for <code>50H</code> (3T) + Memory Read for <code>20H</code> (3T) + Memory Read from <code>2050H</code> (3T) = <strong>13 T-states</strong>.</li>
+</ul>
+<hr>
+<h2 id="7-rtu-exam-important-questions-unit-2">7. RTU Exam Important Questions (Unit 2)</h2>
+<ol>
+<li>Classify the <strong>8085 Instruction Set</strong> into 5 groups with examples and explain which flags each group affects.</li>
+<li>Explain all <strong>5 Addressing Modes</strong> of 8085 with two examples each.</li>
+<li>Explain <strong>1-byte, 2-byte, and 3-byte</strong> instruction formats with examples.</li>
+<li>Write an 8085 assembly program to <strong>find the largest/smallest number</strong> in an array (or sort an array).</li>
+<li>Define <strong>T-State, Machine Cycle, and Instruction Cycle</strong>. Draw the <strong>Timing Diagram</strong> for <code>MVI A, 32H</code> or <code>STA 2050H</code>.</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-4/mpi-cse/1-unit-1-introduction-to-microprocessor/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 1: 8085 Microprocessor Architecture, Buses &amp; Memory</span> </a> <a href="/notes/sem-4/mpi-cse/3-unit-3-assembly-language-programming/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 3: Assembly Language Programming</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-software-architecture-registers--signals" class="toc-link depth-2" data-toc-slug="1-software-architecture-registers--signals"> 1. Software Architecture: Registers &amp; Signals </a> </li><li> <a href="#signals-used-during-instruction-execution" class="toc-link depth-3" data-toc-slug="signals-used-during-instruction-execution"> Signals Used During Instruction Execution </a> </li><li> <a href="#2-classification-of-8085-instruction-set" class="toc-link depth-2" data-toc-slug="2-classification-of-8085-instruction-set"> 2. Classification of 8085 Instruction Set </a> </li><li> <a href="#3-instruction-formats-1-byte-2-byte-3-byte" class="toc-link depth-2" data-toc-slug="3-instruction-formats-1-byte-2-byte-3-byte"> 3. Instruction Formats (1-Byte, 2-Byte, 3-Byte) </a> </li><li> <a href="#4-addressing-modes-of-8085" class="toc-link depth-2" data-toc-slug="4-addressing-modes-of-8085"> 4. Addressing Modes of 8085 </a> </li><li> <a href="#5-assembly-language-programming--debugging" class="toc-link depth-2" data-toc-slug="5-assembly-language-programming--debugging"> 5. Assembly Language Programming &amp; Debugging </a> </li><li> <a href="#programming-techniques" class="toc-link depth-3" data-toc-slug="programming-techniques"> Programming Techniques </a> </li><li> <a href="#worked-example-find-the-largest-number-in-an-array" class="toc-link depth-3" data-toc-slug="worked-example-find-the-largest-number-in-an-array"> Worked Example: Find the Largest Number in an Array </a> </li><li> <a href="#debugging-techniques" class="toc-link depth-3" data-toc-slug="debugging-techniques"> Debugging Techniques </a> </li><li> <a href="#6-instruction-format--timing-diagrams" class="toc-link depth-2" data-toc-slug="6-instruction-format--timing-diagrams"> 6. Instruction Format &amp; Timing Diagrams </a> </li><li> <a href="#timing-examples" class="toc-link depth-3" data-toc-slug="timing-examples"> Timing Examples </a> </li><li> <a href="#7-rtu-exam-important-questions-unit-2" class="toc-link depth-2" data-toc-slug="7-rtu-exam-important-questions-unit-2"> 7. RTU Exam Important Questions (Unit 2) </a> </li> </ul> </aside> </div> </main> <script>
     (function () {
       // Mobile unit drawer toggle
       const mobileToggle = document.getElementById('mobile-unit-toggle');
