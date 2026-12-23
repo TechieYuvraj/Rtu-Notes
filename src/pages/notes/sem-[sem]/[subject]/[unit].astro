@@ -57,7 +57,7 @@ const breadcrumbs = [
   { label: yearInfo.shortTitle, href: `/notes/year-${subjectInfo.year}/` },
   { label: `Sem ${subjectInfo.semester}`, href: `/notes/year-${subjectInfo.year}/sem-${subjectInfo.semester}/` },
   { label: subjectInfo.id, href: `/notes/sem-${subjectInfo.semester}/${subjectInfo.slug}/` },
-  { label: `Unit ${entry.data.unitNumber}` },
+  { label: entry.data.unitNumber === 99 ? 'Solved PYQs' : `Unit ${entry.data.unitNumber}` },
 ];
 ---
 
