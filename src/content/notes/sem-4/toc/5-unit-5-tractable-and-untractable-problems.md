@@ -1,9 +1,9 @@
 ---
-title: "Unit 6: Tractable and Untractable Problems"
+title: "Unit 5: Tractable and Untractable Problems"
 subject: "TOC"
 semester: 4
 year: 2
-unitNumber: 6
+unitNumber: 5
 description: "Comprehensive RTU notes for Unit 6: Tractable and Untractable Problems (Theory Of Computation)."
 topics: []
 status: "draft"

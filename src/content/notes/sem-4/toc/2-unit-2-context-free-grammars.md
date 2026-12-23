@@ -1,9 +1,9 @@
 ---
-title: "Unit 3: Context Free Grammars"
+title: "Unit 2: Context Free Grammars"
 subject: "TOC"
 semester: 4
 year: 2
-unitNumber: 3
+unitNumber: 2
 description: "Comprehensive RTU notes for Unit 3: Context Free Grammars (Theory Of Computation)."
 topics: []
 status: "draft"

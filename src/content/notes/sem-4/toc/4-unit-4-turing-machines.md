@@ -1,9 +1,9 @@
 ---
-title: "Unit 5: Turing Machines"
+title: "Unit 4: Turing Machines"
 subject: "TOC"
 semester: 4
 year: 2
-unitNumber: 5
+unitNumber: 4
 description: "Comprehensive RTU notes for Unit 5: Turing Machines (Theory Of Computation)."
 topics: []
 status: "draft"

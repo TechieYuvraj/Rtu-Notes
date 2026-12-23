@@ -1,9 +1,9 @@
 ---
-title: "Unit 4: NPDA and PDA"
+title: "Unit 3: Pushdown Automata (PDA & NPDA)"
 subject: "TOC"
 semester: 4
 year: 2
-unitNumber: 4
+unitNumber: 3
 description: "Comprehensive RTU notes for Unit 4: NPDA and PDA (Theory Of Computation)."
 topics: []
 status: "draft"
