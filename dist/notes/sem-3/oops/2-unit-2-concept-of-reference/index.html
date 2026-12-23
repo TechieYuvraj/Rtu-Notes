@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 2: References, Memory, Functions &amp; Constructors - Object Oriented Programming | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/oops/2-unit-2-concept-of-reference/"><meta name="description" content="Complete RTU 3rd Sem (3CS4-06) OOPs Unit 2 notes: Concept of Reference, Dynamic Memory Allocation (new &#38; delete vs malloc/free), Inline Functions, Function Overloading, Default Arguments, Constructors &#38; Destructors, Friend Functions &#38; Classes, and the this Pointer."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 2: References, Memory, Functions &#38; Constructors - Object Oriented Programming | RTU Notes"><meta property="og:description" content="Complete RTU 3rd Sem (3CS4-06) OOPs Unit 2 notes: Concept of Reference, Dynamic Memory Allocation (new &#38; delete vs malloc/free), Inline Functions, Function Overloading, Default Arguments, Constructors &#38; Destructors, Friend Functions &#38; Classes, and the this Pointer."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/oops/2-unit-2-concept-of-reference/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
-<link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
 Contact Me
@@ -20,7 +20,7 @@ Contact Me
 <pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#F97583">int</span><span style="color:#E1E4E8"> x </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> 10</span><span style="color:#E1E4E8">;</span></span>
 <span class="line"><span style="color:#F97583">int</span><span style="color:#F97583"> &#x26;</span><span style="color:#E1E4E8">ref </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> x;</span><span style="color:#6A737D"> // ref refers to the same memory as x</span></span>
 <span class="line"><span style="color:#E1E4E8">ref </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> 20</span><span style="color:#E1E4E8">;</span><span style="color:#6A737D">     // x becomes 20</span></span></code></pre>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Feature</th>
@@ -45,7 +45,7 @@ Contact Me
 <td align="left">Requires <code>*p</code> to access value</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <ul>
 <li><strong>Call by Reference</strong>: <code>void swap(int &#x26;a, int &#x26;b)</code> modifies caller’s variables directly without pointer syntax or copying overhead.</li>
 </ul>
@@ -56,7 +56,7 @@ Contact Me
 <span class="line"><span style="color:#F97583">int</span><span style="color:#F97583"> *</span><span style="color:#E1E4E8">arr </span><span style="color:#F97583">=</span><span style="color:#F97583"> new</span><span style="color:#F97583"> int</span><span style="color:#E1E4E8">[</span><span style="color:#79B8FF">5</span><span style="color:#E1E4E8">];</span><span style="color:#6A737D">      // Array of 5 ints</span></span>
 <span class="line"><span style="color:#F97583">delete</span><span style="color:#E1E4E8"> p;</span><span style="color:#6A737D">                   // Free single object</span></span>
 <span class="line"><span style="color:#F97583">delete[]</span><span style="color:#E1E4E8"> arr;</span><span style="color:#6A737D">               // Free array</span></span></code></pre>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Feature</th>
@@ -86,7 +86,7 @@ Contact Me
 <td align="left">Returns <code>NULL</code></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr>
 <h2 id="3-inline-functions-function-overloading--default-arguments">3. Inline Functions, Function Overloading &#x26; Default Arguments</h2>
 <h3 id="inline-functions">Inline Functions</h3>

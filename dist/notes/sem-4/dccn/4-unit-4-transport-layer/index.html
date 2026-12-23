@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 4: Transport Layer - Data Communication and Computer Networks | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/dccn/4-unit-4-transport-layer/"><meta name="description" content="Complete RTU 4th Sem (4CS4-07) DCCN Unit 4 notes: Transport Service, Elements of Transport Protocols, UDP, TCP (Header, 3-Way Handshake, Flow &#38; Congestion Control), Quality of Service (QoS), Leaky Bucket, and Token Bucket Algorithms."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 4: Transport Layer - Data Communication and Computer Networks | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem (4CS4-07) DCCN Unit 4 notes: Transport Service, Elements of Transport Protocols, UDP, TCP (Header, 3-Way Handshake, Flow &#38; Congestion Control), Quality of Service (QoS), Leaky Bucket, and Token Bucket Algorithms."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/dccn/4-unit-4-transport-layer/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
-<link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
 Contact Me
@@ -56,7 +56,7 @@ Contact Me
 <h2 id="3-user-datagram-protocol-udp">3. User Datagram Protocol (UDP)</h2>
 <p><strong>UDP</strong> is a <strong>connectionless, unreliable, lightweight</strong> transport protocol offering minimal overhead over IP.</p>
 <h3 id="udp-header-format-fixed-8-bytes">UDP Header Format (Fixed 8 Bytes)</h3>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -86,7 +86,7 @@ Contact Me
 <td align="left">Optional (IPv4) / Mandatory (IPv6) error check including IP pseudo-header</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <ul>
 <li><strong>Use Cases</strong>: Real-time audio/video streaming, <strong>VoIP</strong>, <strong>DNS</strong>, <strong>DHCP</strong>, <strong>SNMP</strong>, and online gaming—where low latency matters more than retransmitting lost packets.</li>
 </ul>
@@ -115,7 +115,7 @@ Contact Me
 </li>
 </ul>
 <h3 id="comparison-tcp-vs-udp">Comparison: TCP vs. UDP</h3>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Feature</th>
@@ -155,7 +155,7 @@ Contact Me
 <td align="left">DNS, DHCP, VoIP, Video Streaming</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr>
 <h2 id="5-quality-of-service-qos-leaky-bucket--token-bucket">5. Quality of Service (QoS), Leaky Bucket &#x26; Token Bucket</h2>
 <p><strong>Quality of Service (QoS)</strong> measures a network’s ability to guarantee <strong>Bandwidth</strong>, <strong>Delay</strong>, <strong>Jitter</strong>, and <strong>Reliability</strong> for multimedia and real-time flows.</p>
@@ -174,7 +174,7 @@ Contact Me
 <li>To transmit a packet of size <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi></mrow><annotation encoding="application/x-tex">L</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">L</span></span></span></span> bytes (or 1 packet), the host must <strong>consume <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi></mrow><annotation encoding="application/x-tex">L</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">L</span></span></span></span> tokens</strong> from the bucket.</li>
 <li><em>Advantage</em>: If the host is idle, tokens accumulate up to <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span>, allowing <strong>controlled bursts</strong> of traffic when needed while still bounding the long-term average rate.</li>
 </ul>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Feature</th>
@@ -199,7 +199,7 @@ Contact Me
 <td align="left">Discards excess tokens (packets wait or drop if empty)</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr>
 <h2 id="6-rtu-exam-important-questions-unit-4">6. RTU Exam Important Questions (Unit 4)</h2>
 <ol>

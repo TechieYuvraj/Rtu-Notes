@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 5: Concurrency Control &amp; Database Recovery - Database Management System | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/dbms/5-unit-5-concurrency-control/"><meta name="description" content="Complete RTU 4th Sem (4CS4-05) DBMS Unit 5 notes: Lock-Based Protocols (2PL, Strict/Rigorous/Conservative 2PL), Timestamp-Based Protocols &#38; Thomas Write Rule, Validation-Based Protocols, Deadlock Handling (Wait-Die, Wound-Wait, Wait-For Graph), Database Failures, Shadow Paging, Log-Based Recovery (Deferred &#38; Immediate), and Recovery with Concurrent Transactions."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 5: Concurrency Control &#38; Database Recovery - Database Management System | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem (4CS4-05) DBMS Unit 5 notes: Lock-Based Protocols (2PL, Strict/Rigorous/Conservative 2PL), Timestamp-Based Protocols &#38; Thomas Write Rule, Validation-Based Protocols, Deadlock Handling (Wait-Die, Wound-Wait, Wait-For Graph), Database Failures, Shadow Paging, Log-Based Recovery (Deferred &#38; Immediate), and Recovery with Concurrent Transactions."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/dbms/5-unit-5-concurrency-control/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
-<link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
 Contact Me
@@ -22,7 +22,7 @@ Contact Me
 <li><strong>Shared Lock (<code>S</code>)</strong>: Obtained before <code>READ(Q)</code>. Multiple transactions can hold <code>S</code>-locks on <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">Q</span></span></span></span> simultaneously.</li>
 <li><strong>Exclusive Lock (<code>X</code>)</strong>: Obtained before <code>WRITE(Q)</code> (allows both read and write). Only <strong>one</strong> transaction can hold an <code>X</code>-lock on <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">Q</span></span></span></span>.</li>
 </ul>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Requested \ Held</th>
@@ -42,7 +42,7 @@ Contact Me
 <td align="left">No (Wait)</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h3 id="two-phase-locking-2pl-protocol">Two-Phase Locking (2PL) Protocol</h3>
 <p>Simple locking alone does not guarantee serializability. <strong>2PL</strong> guarantees <strong>Conflict Serializability</strong> by dividing every transaction’s execution into two phases:</p>
 <ol>
@@ -158,7 +158,7 @@ Contact Me
 <li><code>&#x3C;T_i, commit></code> / <code>&#x3C;T_i, abort></code>: <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">T_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> finished.</li>
 </ul>
 <p>Two primary log-based strategies:</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
 <thead>
 <tr>
 <th align="left">Strategy</th>
@@ -178,7 +178,7 @@ Contact Me
 <td align="left"><strong>UNDO</strong> uncommitted transactions using <code>V_old</code> (backward); <strong>REDO</strong> committed transactions using <code>V_new</code> (forward).</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h3 id="checkpoints">Checkpoints</h3>
 <p>Scanning the entire log from the beginning after a crash is slow. Periodically, the DBMS creates a <strong>Checkpoint</strong>:</p>
 <ol>
