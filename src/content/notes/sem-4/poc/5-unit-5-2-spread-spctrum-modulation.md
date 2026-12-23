@@ -54,11 +54,13 @@ Data d(t) (Rate R_b) ---> ( X ) ---> [BPSK Modulator] ---> Spread RF Signal (BW 
 
 - **At the Receiver (Despreading)**: Multiplying the received signal by the **exact synchronized local PN code** $c(t)$ restores the data ($c^2(t) = 1 \implies d(t)\cdot c^2(t) = d(t)$), while simultaneously **spreading any narrowband jammer** across the wide bandwidth $R_c$, which is then filtered out by the narrowband data filter!
 
-### Processing Gain ($PG$) & Jamming Margin ($JM$)
+### Processing Gain ($PG$) & Probability of Error in DSSS
 - **Processing Gain ($PG$)**: Ratio of spread bandwidth to original data bandwidth (or bit duration to chip duration):
   $$PG = \frac{BW_{\text{spread}}}{BW_{\text{data}}} = \frac{T_b}{T_c} = \frac{R_c}{R_b}$$
   In decibels: $PG_{\text{dB}} = 10\log_{10}\left(\frac{T_b}{T_c}\right)$.
-- **Jamming Margin ($JM$)**: Maximum tolerable jammer-to-signal power ratio ($J/S$) for a required $(E_b/N_0)_{\text{req}}$:
+- **Probability of Error in DS-BPSK with Jamming**: For a narrowband jammer of average power $J$ and signal power $P_s$, the effective noise spectral density after despreading is $J / W_{ss} = J \cdot T_c$, giving:
+  $$P_e = Q\left(\sqrt{\frac{2 E_b}{N_0 + J T_c}}\right) = Q\left(\sqrt{\frac{2 \cdot PG}{J / P_s}}\right) \quad (\text{jamming-limited})$$
+- **Jamming Margin ($JM$)**: Maximum tolerable jammer-to-signal ratio ($J/P_s$) for a required $(E_b/N_0)_{\text{req}}$:
   $$JM_{\text{dB}} = PG_{\text{dB}} - \left(\frac{E_b}{N_0}\right)_{\text{req}}$$
 
 ---

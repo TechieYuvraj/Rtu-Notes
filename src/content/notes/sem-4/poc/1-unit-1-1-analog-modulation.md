@@ -20,9 +20,10 @@ updatedAt: "2026-12-23"
 
 **Modulation** is the process of varying a characteristic (amplitude, frequency, or phase) of a high-frequency **carrier wave** in accordance with the instantaneous value of a low-frequency **message (modulating) signal** $m(t)$.
 
-### Why Is Modulation Needed?
+### Why Is Modulation Needed? (Concept of Frequency Translation)
+Modulation performs **frequency translation**—shifting a baseband message spectrum $M(f)$ from $0\text{ Hz}$ up to $\pm f_c$ so it can travel efficiently over a bandpass channel.
 1. **Practical Antenna Height**: Efficient radiation requires an antenna of length $\approx \lambda / 4$. For an audio signal at $f = 15\text{ kHz}$, $\lambda = c/f = 20\text{ km}$, requiring an impractical $5\text{ km}$ antenna. Modulating onto a $1\text{ MHz}$ carrier reduces $\lambda/4$ to $75\text{ m}$.
-2. **Avoids Signal Mixing (Multiplexing)**: Baseband audio signals from all transmitters occupy $20\text{ Hz}–20\text{ kHz}$ and would interfere. Assigning different carrier frequencies enables **Frequency Division Multiplexing (FDM)**.
+2. **Avoids Signal Mixing & Enables Frequency Division Multiplexing (FDM)**: Baseband audio signals from all transmitters occupy $20\text{ Hz}–20\text{ kHz}$ and would interfere. By translating each message to a distinct carrier frequency ($f_{c1}, f_{c2}, \dots$) separated by guard bands, **FDM** lets multiple channels share a single medium simultaneously.
 3. **Long-Distance Transmission**: High-frequency waves travel farther with lower attenuation.
 4. **Narrowbanding**: Reduces the fractional bandwidth, simplifying antenna and RF amplifier design.
 

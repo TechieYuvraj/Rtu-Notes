@@ -1,123 +1,84 @@
 ---
-title: "Unit 4: Digital Modulation Techniques"
+title: "Unit 4: Digital Modulation (Baseband & Passband)"
 subject: "POC"
 semester: 4
 year: 2
 unitNumber: 4
-description: "Complete RTU Principles of Communication (POC) Unit 4 notes: Digital Bandpass Modulation, ASK (OOK), BFSK, BPSK, DPSK, QPSK, OQPSK, QAM, Constellation Diagrams, Matched Filter Receiver, Bandwidth & Probability of Error (BER) comparison."
+description: "Complete RTU 4IT3-04 (POC) Unit 4 notes: Line Coding (RZ, NRZ), Inter-Symbol Interference (ISI), Pulse Shaping, Nyquist Criterion, Raised Cosine Spectrum, Geometric Interpretation & Gram-Schmidt Orthogonalization, ASK, PSK, FSK, QPSK, MSK, Coherent Detection & Error Probabilities."
 topics:
-  - "ASK (OOK) & Bandwidth"
-  - "BFSK & Orthogonality"
-  - "BPSK & DPSK"
-  - "QPSK, OQPSK & QAM"
-  - "Matched Filter Receiver"
-  - "BER & Scheme Comparison"
+  - "Line Coding (RZ & NRZ)"
+  - "ISI & Nyquist Criterion"
+  - "Raised Cosine Pulse Shaping"
+  - "Geometric Signal Space"
+  - "ASK, PSK, FSK, QPSK & MSK"
+  - "Coherent Detection & BER"
 status: "published"
 updatedAt: "2026-12-23"
 ---
 
-## 1. Introduction to Digital Bandpass Modulation
+## 1. Baseband Transmission: Line Coding (RZ & NRZ)
 
-In **Digital Bandpass Modulation**, a binary stream modulates the **amplitude**, **frequency**, or **phase** of a high-frequency sinusoidal carrier so it can travel over wireless, optical, or RF channels.
-
-- **Bit Rate ($R_b = 1/T_b$)**: Number of bits transmitted per second.
-- **Symbol Rate / Baud Rate ($R_s = 1/T_s$)**: Number of symbols per second. If $M = 2^k$ symbols are used, $k = \log_2 M$ bits per symbol, so $R_s = R_b / k$.
-- **Constellation Diagram**: Plots symbols as points in 2D signal space (In-phase $I$ vs. Quadrature $Q$). Larger minimum Euclidean distance $d_{\min}$ between points gives lower **Bit Error Rate (BER)**.
-
----
-
-## 2. Amplitude Shift Keying (BASK / OOK)
-
-In **Binary ASK** (also called **On-Off Keying, OOK**), the carrier is transmitted for bit `1` and switched off for bit `0`:
-$$s(t) = \begin{cases} A_c \cos(2\pi f_c t), & \text{for bit } 1 \\ 0, & \text{for bit } 0 \end{cases}$$
-
-- **Bandwidth**: $BW = 2R_b$ (passband null-to-null bandwidth).
-- **Detection**:
-  - *Coherent Detection*: Multiplies by local carrier $\cos(2\pi f_c t)$, integrates over $T_b$, and compares to threshold.
-  - *Non-Coherent Detection*: Simple **Envelope Detector** + threshold comparator (low cost, slightly worse BER).
-- **Probability of Error (Coherent BASK)**:
-  $$P_e = Q\left(\sqrt{\frac{E_b}{N_0}}\right)$$
-  *(where $E_b$ is the average energy per bit and $Q(x)$ is the Gaussian tail function.)*
+**Line Coding** maps binary data (`0`s and `1`s) into physical baseband voltage pulses:
+- **Unipolar NRZ**: `1` $\to +V$, `0` $\to 0$ (high DC component, poor clock sync).
+- **Polar NRZ**: `1` $\to +V$, `0` $\to -V$ (lower DC, still loses sync on long runs).
+- **Polar RZ (Return-to-Zero)**: Pulse returns to $0$ at mid-bit ($T_b/2$); better clock sync, double bandwidth.
+- **Bipolar AMI**: `0` $\to 0$, `1` alternates $\pm V$ (zero DC component).
+- **Manchester (Biphase)**: Mid-bit transition on every bit (`1`: $+V \to -V$, `0`: $-V \to +V$); zero DC & self-clocking.
 
 ---
 
-## 3. Frequency Shift Keying (BFSK)
+## 2. ISI, Pulse Shaping & Nyquist Criterion
 
-In **Binary FSK**, bits `1` and `0` are transmitted using two different carrier frequencies $f_1$ and $f_2$:
-$$s(t) = \begin{cases} A_c \cos(2\pi f_1 t), & \text{for bit } 1 \\ A_c \cos(2\pi f_2 t), & \text{for bit } 0 \end{cases}$$
+When pulses pass through a bandlimited channel, they spread in time and overlap adjacent bits—causing **Inter-Symbol Interference (ISI)**.
 
-- **Orthogonality Condition**: Minimum frequency separation so the two signals are orthogonal over $[0, T_b]$:
-  - Coherent BFSK: $\Delta f = |f_1 - f_2| = \frac{1}{2T_b}$ (known as **MSK** at minimum spacing)
-  - Non-coherent BFSK: $\Delta f = |f_1 - f_2| = \frac{1}{T_b}$
-- **Bandwidth**: $BW = 2R_b + |f_1 - f_2|$ (wider than ASK/PSK).
-- **Probability of Error (Coherent BFSK)**:
-  $$P_e = Q\left(\sqrt{\frac{E_b}{N_0}}\right)$$
-  *(Note: $3\text{ dB}$ worse in $E_b/N_0$ than BPSK because orthogonal signals have distance $d = \sqrt{2E_b}$, whereas antipodal BPSK signals have $d = 2\sqrt{E_b}$.)*
+- **Nyquist Criterion for Zero ISI**: The overall pulse $p(t)$ must satisfy $p(nT_b) = 1$ for $n=0$ and $0$ for $n \neq 0$ (equivalently $\sum_m P(f - mR_b) = T_b$).
+- **Ideal Sinc Pulse**: Achieves $BW_{\min} = R_b/2$, but is non-realizable and sensitive to timing jitter.
+- **Raised Cosine Spectrum**: Practical pulse shaping with **roll-off factor $0 \le \alpha \le 1$**:
+  $$BW = \frac{R_b}{2}(1 + \alpha)$$
+  Provides rapid $1/t^3$ tail decay and strong immunity to timing errors.
 
 ---
 
-## 4. Phase Shift Keying (BPSK, DPSK, QPSK)
+## 3. Passband Transmission: Geometric Interpretation & Orthogonalization
 
-### 1. Binary Phase Shift Keying (BPSK)
-Uses two **antipodal** phases ($0^\circ$ and $180^\circ$):
-$$s(t) = \begin{cases} +A_c \cos(2\pi f_c t), & \text{for bit } 1 \\ -A_c \cos(2\pi f_c t), & \text{for bit } 0 \end{cases}$$
-- **Bandwidth**: $BW = 2R_b$
-- **Probability of Error**:
-  $$P_e = Q\left(\sqrt{\frac{2E_b}{N_0}}\right)$$
-  **Best BER performance** among all binary modulation schemes.
-
-### 2. Differential Phase Shift Keying (DPSK)
-BPSK requires exact carrier phase recovery at the receiver (a $180^\circ$ phase flip inverts all bits). **DPSK** solves this without needing a coherent local oscillator:
-1. **Differential Encoding**: Input bit `1` keeps the phase unchanged; bit `0` (or vice versa) flips the phase by $180^\circ$ relative to the *previous* bit.
-2. **Detection**: Compares the received signal in the current interval with the signal from the previous interval (delayed by $T_b$).
-- **BER**: $P_e = \frac{1}{2}e^{-E_b/N_0}$ (about $1\text{ dB}$ penalty vs. BPSK at high SNR, but much simpler receiver).
-
-### 3. Quadrature Phase Shift Keying (QPSK)
-QPSK encodes **2 bits per symbol** ($k = 2$, $M = 4$ phases: $\pi/4, 3\pi/4, 5\pi/4, 7\pi/4$):
-$$s(t) = A_c \cos\left(2\pi f_c t + (2i - 1)\frac{\pi}{4}\right), \quad i = 1, 2, 3, 4$$
-- Uses two orthogonal carriers (**In-phase $\cos$** and **Quadrature $\sin$**), each carrying an independent BPSK stream at half the bit rate ($R_s = R_b/2$).
-- **Bandwidth**: **$BW = R_b$** — **half the bandwidth of BPSK** (double the spectral efficiency)!
-- **BER**: Same as BPSK ($P_e = Q\left(\sqrt{\frac{2E_b}{N_0}}\right)$).
-- **OQPSK (Offset QPSK)**: Delays the Q-channel bitstream by $T_b$ (half a symbol) so I and Q never transition simultaneously, preventing $180^\circ$ phase jumps and envelope zero-crossings.
+- **Geometric Representation**: Any set of $M$ finite-energy signals $s_1(t), \dots, s_M(t)$ can be represented as vectors in an $N$-dimensional Euclidean **Signal Space** ($N \le M$) spanned by orthonormal basis functions $\phi_1(t), \dots, \phi_N(t)$:
+  $$s_i(t) = \sum_{j=1}^{N} s_{ij}\,\phi_j(t), \quad \int_0^T \phi_j(t)\phi_k(t)\,dt = \delta_{jk}$$
+- **Gram–Schmidt Orthogonalization**: Systematic procedure to construct orthonormal basis functions $\phi_1, \dots, \phi_N$ from any given set of signals $s_1, \dots, s_M$.
 
 ---
 
-## 5. Quadrature Amplitude Modulation (QAM)
+## 4. Digital Passband Schemes: ASK, PSK, FSK, QPSK & MSK
 
-**M-QAM** modulates **both amplitude and phase** simultaneously by combining two independent $M$-ASK signals on orthogonal $\cos$ and $\sin$ carriers:
-$$s(t) = I_k \cos(2\pi f_c t) - Q_k \sin(2\pi f_c t)$$
-- For **16-QAM**, each symbol carries **$4\text{ bits}$** ($R_s = R_b/4$), achieving very high spectral efficiency ($4\text{ bps/Hz}$).
-- Widely used in **Wi-Fi (802.11), 4G LTE, 5G NR**, and cable modems (up to 256-QAM / 1024-QAM).
+### 1. Binary ASK (OOK)
+$s_1(t) = A_c \cos(2\pi f_c t)$, $s_0(t) = 0$. $BW = 2R_b$, Coherent $P_e = Q\left(\sqrt{\frac{E_b}{N_0}}\right)$.
 
----
+### 2. Binary PSK (BPSK)
+Antipodal phases ($0^\circ, 180^\circ$): $s(t) = \pm A_c \cos(2\pi f_c t)$. $BW = 2R_b$, Coherent $P_e = Q\left(\sqrt{\frac{2E_b}{N_0}}\right)$ *(Best binary BER)*.
 
-## 6. Matched Filter Receiver (Optimal Detection)
+### 3. Binary FSK (BFSK)
+Two frequencies $f_1, f_2$ separated by $\Delta f = \frac{1}{2T_b}$ (coherent orthogonality). $BW = 2R_b + \Delta f$, Coherent $P_e = Q\left(\sqrt{\frac{E_b}{N_0}}\right)$.
 
-In an **Additive White Gaussian Noise (AWGN)** channel, a **Matched Filter** is the linear filter that maximizes the output **Signal-to-Noise Ratio (SNR)** at the sampling instant $t = T$:
-- **Impulse Response**: A time-reversed, shifted replica of the input pulse $s(t)$:
-  $$h(t) = s(T - t)$$
-- **Maximum Output SNR**: Depends **only on the signal energy $E$**, not its waveform shape:
-  $$\left(\frac{S}{N}\right)_{\max} = \frac{2E}{N_0}$$
+### 4. Quadrature PSK (QPSK)
+2 bits/symbol ($M = 4$ phases: $\pi/4, 3\pi/4, 5\pi/4, 7\pi/4$). **Halves bandwidth** to $BW = R_b$ while keeping BPSK's BER: $P_e = Q\left(\sqrt{\frac{2E_b}{N_0}}\right)$.
 
----
+### 5. Minimum Shift Keying (MSK)
+**MSK** is a **continuous-phase FSK (CPFSK)** scheme with the minimum orthogonal frequency separation $\Delta f = \frac{1}{2T_b}$ (modulation index $h = 0.5$).
+- Equivalent to **OQPSK with sinusoidal pulse shaping**.
+- **Advantages**: Constant envelope (ideal for non-linear RF power amplifiers), continuous phase (compact spectrum with low sidelobes), and same BER as BPSK/QPSK: $P_e = Q\left(\sqrt{\frac{2E_b}{N_0}}\right)$.
 
-## 7. Comparison of Digital Modulation Schemes
-
-| Scheme | Bits / Symbol | Passband Bandwidth | Detection | Coherent BER ($P_e$) |
-| :--- | :--- | :--- | :--- | :--- |
-| **BASK (OOK)** | 1 | $2R_b$ | Coherent / Envelope | $Q(\sqrt{E_b/N_0})$ |
-| **BFSK** | 1 | $2R_b + \Delta f$ | Coherent / Non-coherent | $Q(\sqrt{E_b/N_0})$ |
-| **BPSK** | 1 | $2R_b$ | Coherent | **$Q(\sqrt{2E_b/N_0})$** *(Best)* |
-| **DPSK** | 1 | $2R_b$ | Differential | $\frac{1}{2}e^{-E_b/N_0}$ |
-| **QPSK** | 2 | **$R_b$** | Coherent | **$Q(\sqrt{2E_b/N_0})$** |
-| **16-QAM** | 4 | **$R_b / 2$** | Coherent | Higher SNR needed |
+| Scheme | Bits / Symbol | Bandwidth | Coherent Error Probability ($P_e$) |
+| :--- | :--- | :--- | :--- |
+| **BASK** | 1 | $2R_b$ | $Q(\sqrt{E_b/N_0})$ |
+| **BFSK** | 1 | $2R_b + \Delta f$ | $Q(\sqrt{E_b/N_0})$ |
+| **BPSK** | 1 | $2R_b$ | **$Q(\sqrt{2E_b/N_0})$** |
+| **QPSK** | 2 | **$R_b$** | **$Q(\sqrt{2E_b/N_0})$** |
+| **MSK** | 1 (CPFSK) | $1.5 R_b$ (main lobe) | **$Q(\sqrt{2E_b/N_0})$** |
 
 ---
 
-## 8. RTU Exam Important Questions (Unit 4)
+## 5. RTU Exam Important Questions (Unit 4)
 
-1. Explain **BASK, BFSK, and BPSK** with their waveforms, generation, detection, and constellation diagrams.
-2. Derive the **Matched Filter** impulse response $h(t) = s(T - t)$ and show that maximum output SNR equals $2E/N_0$.
-3. Explain **QPSK** transmitter and receiver with block diagrams and constellation diagram. Why does QPSK require half the bandwidth of BPSK?
-4. What is **DPSK**? Explain differential encoding and detection, and state its advantage over BPSK.
-5. Compare **ASK, FSK, BPSK, QPSK, and 16-QAM** in terms of bandwidth, spectral efficiency, and probability of error.
+1. Explain **RZ and NRZ Line Coding** schemes and compare their spectral/sync properties.
+2. State **Nyquist's Criterion** for zero ISI and explain **Raised Cosine** pulse shaping.
+3. Explain **Geometric Representation of Signals** and the **Gram–Schmidt Orthogonalization** procedure.
+4. Explain **ASK, BPSK, BFSK, QPSK, and MSK** with constellation diagrams, coherent detection, and error probabilities ($P_e$).
