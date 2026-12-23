@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 5: handling - Object Oriented Programming | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/oops/5-unit-5-handling/"><meta name="description" content="Comprehensive RTU notes for Unit 5: handling (Object Oriented Programming)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 5: handling - Object Oriented Programming | RTU Notes"><meta property="og:description" content="Comprehensive RTU notes for Unit 5: handling (Object Oriented Programming)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/oops/5-unit-5-handling/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 5: Exception Handling, Templates, Streams &amp; File Handling - Object Oriented Programming | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/oops/5-unit-5-handling/"><meta name="description" content="Complete RTU 3rd Sem (3CS4-06) OOPs Unit 5 notes: Exception Handling (try, throw, catch, rethrowing), Function &#38; Class Templates, C++ Stream Class Hierarchy (Formatted &#38; Unformatted I/O), and File Handling (ifstream, ofstream, fstream, modes, binary I/O &#38; random access)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 5: Exception Handling, Templates, Streams &#38; File Handling - Object Oriented Programming | RTU Notes"><meta property="og:description" content="Complete RTU 3rd Sem (3CS4-06) OOPs Unit 5 notes: Exception Handling (try, throw, catch, rethrowing), Function &#38; Class Templates, C++ Stream Class Hierarchy (Formatted &#38; Unformatted I/O), and File Handling (ifstream, ofstream, fstream, modes, binary I/O &#38; random access)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/oops/5-unit-5-handling/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
 <link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
@@ -13,13 +13,158 @@ Contact Me
 &gt;
 </span><a class="breadcrumb-item" href="/notes/sem-3/oops/"> OOPs </a><span class="breadcrumb-sep" aria-hidden="true">
 &gt;
-</span><span class="breadcrumb-item active">Unit 5</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> OOPs Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">OOPs · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-3/oops/1-unit-1-introduction/" class="unit-nav-link "> Unit 1: Introduction to OOP &amp; Classes </a> </li><li> <a href="/notes/sem-3/oops/2-unit-2-concept-of-reference/" class="unit-nav-link "> Unit 2: References, Memory, Functions &amp; Constructors </a> </li><li> <a href="/notes/sem-3/oops/3-unit-3-inheritance/" class="unit-nav-link "> Unit 3: Inheritance, Virtual Base Class &amp; Abstract Classes </a> </li><li> <a href="/notes/sem-3/oops/4-unit-4-data-member-and-member-function/" class="unit-nav-link "> Unit 4: Const, Static, Polymorphism &amp; Virtual Functions </a> </li><li> <a href="/notes/sem-3/oops/5-unit-5-handling/" class="unit-nav-link active"> Unit 5: handling </a> </li><li> <a href="/notes/sem-3/oops/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">OOPs · Sem 3</span> <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span> </div> <h1>Unit 5: handling</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 1 min read</span> <span>Updated: 2026-12-21</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
-</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Object+Oriented+Programming&entry.1753262571=Unit+5%3A+handling&entry.616813986=2nd+Year+%28Semester+3%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
-</a> </div> </div>  </header> <div class="prose" id="article-prose">  <h2 id="overview">Overview</h2>
-<p>Detailed GeeksforGeeks-style notes for <strong>Unit 5: handling</strong> in <strong>Object Oriented Programming</strong> are being prepared and organized topic-by-topic.</p>
-<blockquote>
-<p><strong>Want to contribute or request this unit first?</strong> Use the <strong>Request / Contribute</strong> link in the top bar or footer to let us know!</p>
-</blockquote>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-3/oops/4-unit-4-data-member-and-member-function/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 4: Const, Static, Polymorphism &amp; Virtual Functions</span> </a> <a href="/notes/sem-3/oops/solved-pyqs/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Solved PYQs</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#overview" class="toc-link depth-2" data-toc-slug="overview"> Overview </a> </li> </ul> </aside> </div> </main> <script>
+</span><span class="breadcrumb-item active">Unit 5</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> OOPs Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">OOPs · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-3/oops/1-unit-1-introduction/" class="unit-nav-link "> Unit 1: Introduction to OOP &amp; Classes </a> </li><li> <a href="/notes/sem-3/oops/2-unit-2-concept-of-reference/" class="unit-nav-link "> Unit 2: References, Memory, Functions &amp; Constructors </a> </li><li> <a href="/notes/sem-3/oops/3-unit-3-inheritance/" class="unit-nav-link "> Unit 3: Inheritance, Virtual Base Class &amp; Abstract Classes </a> </li><li> <a href="/notes/sem-3/oops/4-unit-4-data-member-and-member-function/" class="unit-nav-link "> Unit 4: Const, Static, Polymorphism &amp; Virtual Functions </a> </li><li> <a href="/notes/sem-3/oops/5-unit-5-handling/" class="unit-nav-link active"> Unit 5: Exception Handling, Templates, Streams &amp; File Handling </a> </li><li> <a href="/notes/sem-3/oops/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">OOPs · Sem 3</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 5: Exception Handling, Templates, Streams &amp; File Handling</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 4 min read</span> <span>Updated: 2026-12-23</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Object+Oriented+Programming&entry.1753262571=Unit+5%3A+Exception+Handling%2C+Templates%2C+Streams+%26+File+Handling&entry.616813986=2nd+Year+%28Semester+3%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">Exception Handling (try, throw, catch)</span><span class="topic-chip">Function &amp; Class Templates</span><span class="topic-chip">Stream Class Hierarchy &amp; I/O</span><span class="topic-chip">File Handling &amp; Random Access</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-exception-handling">1. Exception Handling</h2>
+<p><strong>Exception Handling</strong> separates error-handling logic from normal program flow using three keywords: <strong><code>try</code></strong>, <strong><code>throw</code></strong>, and <strong><code>catch</code></strong>.</p>
+<ul>
+<li><strong><code>try</code></strong>: Encloses code that might throw an exception.</li>
+<li><strong><code>throw</code></strong>: Raises an exception object when an error occurs.</li>
+<li><strong><code>catch</code></strong>: Handles the thrown exception of a matching type.</li>
+</ul>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#F97583">#include</span><span style="color:#9ECBFF"> &#x3C;iostream></span></span>
+<span class="line"><span style="color:#F97583">#include</span><span style="color:#9ECBFF"> &#x3C;stdexcept></span></span>
+<span class="line"><span style="color:#F97583">using</span><span style="color:#F97583"> namespace</span><span style="color:#B392F0"> std</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">double</span><span style="color:#B392F0"> divide</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">double</span><span style="color:#FFAB70"> a</span><span style="color:#E1E4E8">, </span><span style="color:#F97583">double</span><span style="color:#FFAB70"> b</span><span style="color:#E1E4E8">) {</span></span>
+<span class="line"><span style="color:#F97583">    if</span><span style="color:#E1E4E8"> (b </span><span style="color:#F97583">==</span><span style="color:#79B8FF"> 0</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">throw</span><span style="color:#B392F0"> runtime_error</span><span style="color:#E1E4E8">(</span><span style="color:#9ECBFF">"Division by zero!"</span><span style="color:#E1E4E8">);</span></span>
+<span class="line"><span style="color:#F97583">    return</span><span style="color:#E1E4E8"> a </span><span style="color:#F97583">/</span><span style="color:#E1E4E8"> b;</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">int</span><span style="color:#B392F0"> main</span><span style="color:#E1E4E8">() {</span></span>
+<span class="line"><span style="color:#F97583">    try</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#E1E4E8">        cout </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#B392F0"> divide</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">10</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8">);</span></span>
+<span class="line"><span style="color:#E1E4E8">    } </span><span style="color:#F97583">catch</span><span style="color:#E1E4E8"> (</span><span style="color:#F97583">const</span><span style="color:#E1E4E8"> runtime_error </span><span style="color:#F97583">&#x26;</span><span style="color:#E1E4E8">e) {</span></span>
+<span class="line"><span style="color:#E1E4E8">        cout </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#9ECBFF"> "Error: "</span><span style="color:#F97583"> &#x3C;&#x3C;</span><span style="color:#E1E4E8"> e.</span><span style="color:#B392F0">what</span><span style="color:#E1E4E8">() </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#E1E4E8"> endl;</span></span>
+<span class="line"><span style="color:#E1E4E8">    } </span><span style="color:#F97583">catch</span><span style="color:#E1E4E8"> (...) {</span><span style="color:#6A737D"> // Catch-all handler (must be last)</span></span>
+<span class="line"><span style="color:#E1E4E8">        cout </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#9ECBFF"> "Unknown exception caught</span><span style="color:#79B8FF">\n</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#F97583">    return</span><span style="color:#79B8FF"> 0</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<ul>
+<li><strong>Multiple <code>catch</code> Blocks</strong>: Checked in top-to-bottom order; put derived exception types <em>before</em> base types, and <code>catch (...)</code> last.</li>
+<li><strong>Rethrowing</strong>: Inside a <code>catch</code> block, <code>throw;</code> forwards the current exception to an outer <code>try–catch</code>.</li>
+<li><strong>Stack Unwinding</strong>: When an exception is thrown, destructors of all local automatic objects in exited blocks are called automatically.</li>
+</ul>
+<hr>
+<h2 id="2-templates-generic-programming">2. Templates (Generic Programming)</h2>
+<p><strong>Templates</strong> allow writing type-independent (generic) functions and classes so the same logic works for <code>int</code>, <code>double</code>, <code>string</code>, etc., without code duplication.</p>
+<h3 id="function-template">Function Template</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#F97583">template</span><span style="color:#E1E4E8"> &#x3C;</span><span style="color:#F97583">typename</span><span style="color:#B392F0"> T</span><span style="color:#E1E4E8">></span></span>
+<span class="line"><span style="color:#B392F0">T</span><span style="color:#B392F0"> getMax</span><span style="color:#E1E4E8">(</span><span style="color:#B392F0">T</span><span style="color:#FFAB70"> a</span><span style="color:#E1E4E8">, </span><span style="color:#B392F0">T</span><span style="color:#FFAB70"> b</span><span style="color:#E1E4E8">) {</span></span>
+<span class="line"><span style="color:#F97583">    return</span><span style="color:#E1E4E8"> (a </span><span style="color:#F97583">></span><span style="color:#E1E4E8"> b) </span><span style="color:#F97583">?</span><span style="color:#E1E4E8"> a </span><span style="color:#F97583">:</span><span style="color:#E1E4E8"> b;</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span>
+<span class="line"><span style="color:#6A737D">// Usage: getMax(3, 7);  or  getMax(3.5, 2.1);</span></span></code></pre>
+<ul>
+<li>Can be <strong>overloaded</strong> with multiple template parameters (<code>template &#x3C;typename T1, typename T2></code>) or a non-template specialization.</li>
+</ul>
+<h3 id="class-template">Class Template</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#F97583">template</span><span style="color:#E1E4E8"> &#x3C;</span><span style="color:#F97583">class</span><span style="color:#B392F0"> T</span><span style="color:#E1E4E8">></span></span>
+<span class="line"><span style="color:#F97583">class</span><span style="color:#B392F0"> Box</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#E1E4E8">    T value;</span></span>
+<span class="line"><span style="color:#F97583">public:</span></span>
+<span class="line"><span style="color:#B392F0">    Box</span><span style="color:#E1E4E8">(</span><span style="color:#B392F0">T</span><span style="color:#FFAB70"> v</span><span style="color:#E1E4E8">) : </span><span style="color:#B392F0">value</span><span style="color:#E1E4E8">(v) {}</span></span>
+<span class="line"><span style="color:#B392F0">    T</span><span style="color:#B392F0"> getValue</span><span style="color:#E1E4E8">() </span><span style="color:#F97583">const</span><span style="color:#E1E4E8"> { </span><span style="color:#F97583">return</span><span style="color:#E1E4E8"> value; }</span></span>
+<span class="line"><span style="color:#E1E4E8">};</span></span>
+<span class="line"><span style="color:#6A737D">// Usage: Box&#x3C;int> b1(10);  Box&#x3C;string> b2("RTU");</span></span></code></pre>
+<p><em>(The C++ <strong>Standard Template Library (STL)</strong>—<code>vector</code>, <code>stack</code>, <code>map</code>, <code>sort</code>—is built on class and function templates.)</em></p>
+<hr>
+<h2 id="3-stream-classes-in-c">3. Stream Classes in C++</h2>
+<p>A <strong>Stream</strong> is a sequence of bytes flowing between a program and an I/O device.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>            ios</span></span>
+<span class="line"><span>          /     \</span></span>
+<span class="line"><span>     istream    ostream</span></span>
+<span class="line"><span>       |  \    /  |</span></span>
+<span class="line"><span>   ifstream iostream ofstream</span></span>
+<span class="line"><span>              |</span></span>
+<span class="line"><span>           fstream</span></span></code></pre>
+<ul>
+<li><strong>Predefined Streams</strong>: <code>cin</code> (<code>istream</code>), <code>cout</code> (<code>ostream</code>, buffered), <code>cerr</code> (unbuffered error), <code>clog</code> (buffered error).</li>
+<li><strong>Unformatted I/O</strong>: <code>cin.get(ch)</code>, <code>cout.put(ch)</code>, <code>cin.getline(buf, n)</code>, <code>istream::read()</code>, <code>ostream::write()</code>.</li>
+<li><strong>Formatted I/O (<code>&#x3C;iomanip></code> Manipulators &#x26; <code>ios</code> Functions)</strong>:
+<ul>
+<li><code>setw(n)</code>: Sets minimum field width for the next output.</li>
+<li><code>setprecision(n)</code> + <code>fixed</code>: Controls decimal precision.</li>
+<li><code>setfill(c)</code>: Sets padding character.</li>
+<li><code>left</code> / <code>right</code>: Alignment inside field width.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="4-file-handling-fstream">4. File Handling (<code>&#x3C;fstream></code>)</h2>
+<p>C++ provides three file stream classes in <code>&#x3C;fstream></code>:</p>
+<ul>
+<li><strong><code>ifstream</code></strong>: Input (reading from files; default mode <code>ios::in</code>).</li>
+<li><strong><code>ofstream</code></strong>: Output (writing to files; default mode <code>ios::out</code>).</li>
+<li><strong><code>fstream</code></strong>: Bidirectional (reading and writing).</li>
+</ul>
+<h3 id="file-opening-modes">File Opening Modes</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Mode Flag</th>
+<th align="left">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong><code>ios::in</code></strong></td>
+<td align="left">Open for reading</td>
+</tr>
+<tr>
+<td align="left"><strong><code>ios::out</code></strong></td>
+<td align="left">Open for writing (truncates existing content by default)</td>
+</tr>
+<tr>
+<td align="left"><strong><code>ios::app</code></strong></td>
+<td align="left">Append mode (all writes go to end of file)</td>
+</tr>
+<tr>
+<td align="left"><strong><code>ios::ate</code></strong></td>
+<td align="left">Opens and moves pointer to end (can still seek anywhere)</td>
+</tr>
+<tr>
+<td align="left"><strong><code>ios::trunc</code></strong></td>
+<td align="left">Discard existing file contents if it exists</td>
+</tr>
+<tr>
+<td align="left"><strong><code>ios::binary</code></strong></td>
+<td align="left">Open in binary mode (no newline translation)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="text--binary-file-example">Text &#x26; Binary File Example</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#F97583">#include</span><span style="color:#9ECBFF"> &#x3C;fstream></span></span>
+<span class="line"><span style="color:#F97583">using</span><span style="color:#F97583"> namespace</span><span style="color:#B392F0"> std</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">int</span><span style="color:#B392F0"> main</span><span style="color:#E1E4E8">() {</span></span>
+<span class="line"><span style="color:#E1E4E8">    ofstream </span><span style="color:#B392F0">fout</span><span style="color:#E1E4E8">(</span><span style="color:#9ECBFF">"data.txt"</span><span style="color:#E1E4E8">, </span><span style="color:#B392F0">ios</span><span style="color:#E1E4E8">::out);</span></span>
+<span class="line"><span style="color:#E1E4E8">    fout </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#9ECBFF"> "RTU Notes</span><span style="color:#79B8FF">\n</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#E1E4E8">    fout.</span><span style="color:#B392F0">close</span><span style="color:#E1E4E8">();</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">    ifstream </span><span style="color:#B392F0">fin</span><span style="color:#E1E4E8">(</span><span style="color:#9ECBFF">"data.txt"</span><span style="color:#E1E4E8">);</span></span>
+<span class="line"><span style="color:#E1E4E8">    string line;</span></span>
+<span class="line"><span style="color:#F97583">    while</span><span style="color:#E1E4E8"> (</span><span style="color:#B392F0">getline</span><span style="color:#E1E4E8">(fin, line)) {</span><span style="color:#6A737D"> /* process line */</span><span style="color:#E1E4E8"> }</span></span>
+<span class="line"><span style="color:#E1E4E8">    fin.</span><span style="color:#B392F0">close</span><span style="color:#E1E4E8">();</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<ul>
+<li><strong>Binary I/O</strong>: <code>fout.write((char*)&#x26;obj, sizeof(obj));</code> and <code>fin.read((char*)&#x26;obj, sizeof(obj));</code>.</li>
+</ul>
+<h3 id="random-access-file-pointers">Random Access File Pointers</h3>
+<ul>
+<li><strong><code>seekg(offset, origin)</code></strong> / <strong><code>tellg()</code></strong>: Move / query <strong>get (read)</strong> pointer.</li>
+<li><strong><code>seekp(offset, origin)</code></strong> / <strong><code>tellp()</code></strong>: Move / query <strong>put (write)</strong> pointer.</li>
+<li><strong>Origin Constants</strong>: <code>ios::beg</code> (beginning), <code>ios::cur</code> (current position), <code>ios::end</code> (end of file).</li>
+</ul>
+<hr>
+<h2 id="important-rtu-exam-questions">Important RTU Exam Questions</h2>
+<ol>
+<li>Explain <strong>Exception Handling</strong> in C++ (<code>try</code>, <code>throw</code>, <code>catch</code>, multiple <code>catch</code>, and <code>catch(...)</code>) with a division-by-zero example.</li>
+<li>What is a <strong>Template</strong>? Write a C++ program using a <strong>Function Template</strong> (e.g., generic <code>swap</code> or array sort) and a <strong>Class Template</strong> (e.g., generic <code>Stack</code>).</li>
+<li>Draw the <strong>C++ Stream Class Hierarchy</strong> and explain formatted vs. unformatted I/O functions/manipulators.</li>
+<li>Explain <strong><code>ifstream</code>, <code>ofstream</code>, and <code>fstream</code></strong> along with all <strong>file opening modes</strong>.</li>
+<li>Differentiate between <strong>Text and Binary files</strong>, and explain <strong><code>seekg()</code>, <code>seekp()</code>, <code>tellg()</code>, and <code>tellp()</code></strong> for random file access.</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-3/oops/4-unit-4-data-member-and-member-function/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 4: Const, Static, Polymorphism &amp; Virtual Functions</span> </a> <a href="/notes/sem-3/oops/solved-pyqs/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Solved PYQs</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-exception-handling" class="toc-link depth-2" data-toc-slug="1-exception-handling"> 1. Exception Handling </a> </li><li> <a href="#2-templates-generic-programming" class="toc-link depth-2" data-toc-slug="2-templates-generic-programming"> 2. Templates (Generic Programming) </a> </li><li> <a href="#function-template" class="toc-link depth-3" data-toc-slug="function-template"> Function Template </a> </li><li> <a href="#class-template" class="toc-link depth-3" data-toc-slug="class-template"> Class Template </a> </li><li> <a href="#3-stream-classes-in-c" class="toc-link depth-2" data-toc-slug="3-stream-classes-in-c"> 3. Stream Classes in C++ </a> </li><li> <a href="#4-file-handling-fstream" class="toc-link depth-2" data-toc-slug="4-file-handling-fstream"> 4. File Handling (&lt;fstream&gt;) </a> </li><li> <a href="#file-opening-modes" class="toc-link depth-3" data-toc-slug="file-opening-modes"> File Opening Modes </a> </li><li> <a href="#text--binary-file-example" class="toc-link depth-3" data-toc-slug="text--binary-file-example"> Text &amp; Binary File Example </a> </li><li> <a href="#random-access-file-pointers" class="toc-link depth-3" data-toc-slug="random-access-file-pointers"> Random Access File Pointers </a> </li><li> <a href="#important-rtu-exam-questions" class="toc-link depth-2" data-toc-slug="important-rtu-exam-questions"> Important RTU Exam Questions </a> </li> </ul> </aside> </div> </main> <script>
     (function () {
       // Mobile unit drawer toggle
       const mobileToggle = document.getElementById('mobile-unit-toggle');
