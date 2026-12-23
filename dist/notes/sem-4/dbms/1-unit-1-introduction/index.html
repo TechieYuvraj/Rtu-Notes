@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 1: Introduction to Database Management System - Database Management System | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/dbms/1-unit-1-introduction/"><meta name="description" content="Complete RTU 4th Sem DBMS Unit 1 notes: File System vs DBMS, Three-Schema Architecture, Data Independence, Data Models, ER Diagrams, and Keys."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 1: Introduction to Database Management System - Database Management System | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem DBMS Unit 1 notes: File System vs DBMS, Three-Schema Architecture, Data Independence, Data Models, ER Diagrams, and Keys."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/dbms/1-unit-1-introduction/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 1: Introduction to Database Systems &amp; ER Model - Database Management System | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/dbms/1-unit-1-introduction/"><meta name="description" content="Complete RTU 4th Sem (4CS4-05) DBMS Unit 1 notes: Overview &#38; History of DBMS, File System vs DBMS, Architecture, Data Models, ER Model, Key &#38; Participation Constraints, Weak Entities, Class Hierarchies, Aggregation, and Conceptual Design."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 1: Introduction to Database Systems &#38; ER Model - Database Management System | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem (4CS4-05) DBMS Unit 1 notes: Overview &#38; History of DBMS, File System vs DBMS, Architecture, Data Models, ER Model, Key &#38; Participation Constraints, Weak Entities, Class Hierarchies, Aggregation, and Conceptual Design."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/dbms/1-unit-1-introduction/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
 <link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
@@ -13,22 +13,23 @@ Contact Me
 &gt;
 </span><a class="breadcrumb-item" href="/notes/sem-4/dbms/"> DBMS </a><span class="breadcrumb-sep" aria-hidden="true">
 &gt;
-</span><span class="breadcrumb-item active">Unit 1</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> DBMS Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">DBMS · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-4/dbms/1-unit-1-introduction/" class="unit-nav-link active"> Unit 1: Introduction to Database Management System </a> </li><li> <a href="/notes/sem-4/dbms/2-unit-2-relationship-algebra-and-calculus/" class="unit-nav-link "> Unit 2: Relationship Algebra and Calculus </a> </li><li> <a href="/notes/sem-4/dbms/3-unit-3-schema-refinement-and-normal-forms/" class="unit-nav-link "> Unit 3: Schema refinement and Normal forms </a> </li><li> <a href="/notes/sem-4/dbms/4-unit-4-transaction-processing/" class="unit-nav-link "> Unit 4: Transaction Processing </a> </li><li> <a href="/notes/sem-4/dbms/5-unit-5-concurrency-control/" class="unit-nav-link "> Unit 5: Concurrency Control </a> </li> <li> <a href="/notes/sem-4/dbms/#pyqs" class="unit-nav-link"> <i class="fas fa-file-pdf"></i> Solved PYQs
-</a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">DBMS · Sem 4</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 1: Introduction to Database Management System</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 5 min read</span> <span>Updated: 2026-12-21</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
-</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Database+Management+System&entry.1753262571=Unit+1%3A+Introduction+to+Database+Management+System&entry.616813986=2nd+Year+%28Semester+4%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
-</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">DBMS vs File System</span><span class="topic-chip">3-Schema Architecture</span><span class="topic-chip">Data Independence</span><span class="topic-chip">Data Models</span><span class="topic-chip">ER Model &amp; Keys</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-what-is-a-database--dbms">1. What is a Database &#x26; DBMS?</h2>
-<p>A <strong>Database</strong> is an organized collection of interrelated data stored electronically so that it can be easily accessed, managed, and updated.</p>
-<p>A <strong>Database Management System (DBMS)</strong> is software that acts as an interface between users/applications and the database. Examples include <strong>MySQL</strong>, <strong>PostgreSQL</strong>, <strong>Oracle</strong>, and <strong>MongoDB</strong>.</p>
-<h3 id="key-characteristics-of-dbms">Key Characteristics of DBMS</h3>
+</span><span class="breadcrumb-item active">Unit 1</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> DBMS Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">DBMS · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-4/dbms/1-unit-1-introduction/" class="unit-nav-link active"> Unit 1: Introduction to Database Systems &amp; ER Model </a> </li><li> <a href="/notes/sem-4/dbms/2-unit-2-relationship-algebra-and-calculus/" class="unit-nav-link "> Unit 2: Relationship Algebra and Calculus </a> </li><li> <a href="/notes/sem-4/dbms/3-unit-3-schema-refinement-and-normal-forms/" class="unit-nav-link "> Unit 3: Schema refinement and Normal forms </a> </li><li> <a href="/notes/sem-4/dbms/4-unit-4-transaction-processing/" class="unit-nav-link "> Unit 4: Transaction Processing </a> </li><li> <a href="/notes/sem-4/dbms/5-unit-5-concurrency-control/" class="unit-nav-link "> Unit 5: Concurrency Control </a> </li> <li> <a href="/notes/sem-4/dbms/#pyqs" class="unit-nav-link"> <i class="fas fa-file-pdf"></i> Solved PYQs
+</a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">DBMS · Sem 4</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 1: Introduction to Database Systems &amp; ER Model</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 13 min read</span> <span>Updated: 2026-12-23</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Database+Management+System&entry.1753262571=Unit+1%3A+Introduction+to+Database+Systems+%26+ER+Model&entry.616813986=2nd+Year+%28Semester+4%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">History &amp; Overview of DBMS</span><span class="topic-chip">File System vs DBMS</span><span class="topic-chip">Structure of a DBMS</span><span class="topic-chip">ER Model &amp; Constraints</span><span class="topic-chip">Class Hierarchies &amp; Aggregation</span><span class="topic-chip">Conceptual Database Design</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-overview-and-history-of-dbms">1. Overview and History of DBMS</h2>
+<p>A <strong>Database</strong> is an organized collection of interrelated data stored electronically so that it can be easily accessed, managed, updated, and controlled.</p>
+<p>A <strong>Database Management System (DBMS)</strong> is a software system that acts as an interface between users/applications and the database, enabling users to define, create, query, update, and administer databases safely. Examples include <strong>MySQL</strong>, <strong>PostgreSQL</strong>, <strong>Oracle</strong>, <strong>SQL Server</strong>, and <strong>MongoDB</strong>.</p>
+<h3 id="brief-history-of-dbms">Brief History of DBMS</h3>
 <ul>
-<li><strong>Data Abstraction</strong>: Hides low-level storage details from users.</li>
-<li><strong>ACID Properties</strong>: Ensures reliable transactions (Atomicity, Consistency, Isolation, Durability).</li>
-<li><strong>Concurrent Access</strong>: Multiple users can read/write safely at the same time.</li>
-<li><strong>Security &#x26; Authorization</strong>: Role-based access control prevents unauthorized reads/writes.</li>
+<li><strong>1960s (Navigational Systems)</strong>: Early systems used <strong>Hierarchical</strong> (IBM IMS) and <strong>Network</strong> (CODASYL DBTG) models, where programmers navigated pointers manually.</li>
+<li><strong>1970 (Relational Revolution)</strong>: <strong>E. F. Codd</strong> proposed the <strong>Relational Model</strong> in his landmark paper, separating logical data representation from physical storage.</li>
+<li><strong>1970s–1980s (SQL &#x26; Commercial RDBMS)</strong>: IBM’s System R introduced <strong>SQL (Structured Query Language)</strong>; Oracle, DB2, and Ingres popularized commercial RDBMSs.</li>
+<li><strong>1990s (Object-Oriented &#x26; Web Scale)</strong>: Object-Relational DBMSs, data warehousing, and OLAP emerged.</li>
+<li><strong>2000s–Present (NoSQL &#x26; Cloud Databases)</strong>: Distributed, horizontally scalable <strong>NoSQL</strong> (MongoDB, Cassandra, Redis) and cloud-native NewSQL systems (Spanner, CockroachDB) evolved for big data and real-time web applications.</li>
 </ul>
 <hr>
 <h2 id="2-file-system-vs-dbms">2. File System vs DBMS</h2>
-<p>Before DBMS, organizations stored data in flat OS files (<code>.txt</code>, <code>.csv</code>). Here is why DBMS replaced traditional file processing:</p>
+<p>Before DBMS, organizations stored data in flat OS files (<code>.txt</code>, <code>.csv</code>, binary files) managed by custom application programs.</p>
 <table>
 <thead>
 <tr>
@@ -40,127 +41,303 @@ Contact Me
 <tbody>
 <tr>
 <td align="left"><strong>Data Redundancy</strong></td>
-<td align="left">High (same data duplicated across files)</td>
-<td align="left">Controlled via normalization</td>
+<td align="left">High — same data duplicated across separate files</td>
+<td align="left">Controlled via normalization and centralized schema</td>
 </tr>
 <tr>
 <td align="left"><strong>Data Inconsistency</strong></td>
-<td align="left">Common when updates happen in one file only</td>
-<td align="left">Prevented by centralized constraints</td>
+<td align="left">Common when updates occur in one file and not others</td>
+<td align="left">Prevented via integrity constraints and single source of truth</td>
 </tr>
 <tr>
 <td align="left"><strong>Data Isolation</strong></td>
-<td align="left">Hard to combine data from multiple file formats</td>
-<td align="left">Unified query language (SQL)</td>
+<td align="left">Difficult to combine data scattered across different file formats</td>
+<td align="left">Unified query language (SQL) across all tables</td>
 </tr>
 <tr>
-<td align="left"><strong>Concurrency</strong></td>
-<td align="left">Poor; simultaneous writes corrupt files</td>
-<td align="left">Managed via locking &#x26; isolation levels</td>
+<td align="left"><strong>Data Independence</strong></td>
+<td align="left">Tightly coupled; changing file format breaks application code</td>
+<td align="left">Logical and physical data independence</td>
 </tr>
 <tr>
-<td align="left"><strong>Security</strong></td>
-<td align="left">Basic OS file permissions</td>
-<td align="left">Granular row/column/user privileges</td>
+<td align="left"><strong>Concurrent Access</strong></td>
+<td align="left">Poor; simultaneous writes can corrupt files</td>
+<td align="left">Controlled via locking, timestamps, and isolation levels</td>
+</tr>
+<tr>
+<td align="left"><strong>Security &#x26; Authorization</strong></td>
+<td align="left">Basic OS-level file permissions only</td>
+<td align="left">Granular user, role, table, and view-level privileges</td>
 </tr>
 <tr>
 <td align="left"><strong>Crash Recovery</strong></td>
-<td align="left">Manual backup restore</td>
-<td align="left">Automatic via transaction logs</td>
+<td align="left">Manual backup restoration; partial updates leave corrupted state</td>
+<td align="left">Automatic atomicity and recovery via transaction logs</td>
+</tr>
+<tr>
+<td align="left"><strong>Integrity Constraints</strong></td>
+<td align="left">Must be coded separately in every application</td>
+<td align="left">Enforced centrally (<code>PRIMARY KEY</code>, <code>FOREIGN KEY</code>, <code>CHECK</code>)</td>
 </tr>
 </tbody>
 </table>
 <hr>
-<h2 id="3-three-schema-architecture-ansi-sparc">3. Three-Schema Architecture (ANSI-SPARC)</h2>
-<p>The <strong>Three-Schema Architecture</strong> separates the user’s view of data from how it is physically stored on disk.</p>
+<h2 id="3-advantages-of-dbms">3. Advantages of DBMS</h2>
 <ol>
-<li><strong>External Level (View Level)</strong>:
+<li><strong>Controlled Redundancy &#x26; Consistency</strong>: Eliminates duplicate storage and keeps data synchronized.</li>
+<li><strong>Data Sharing</strong>: Multiple users and applications can access the same centralized database simultaneously.</li>
+<li><strong>Data Integrity &#x26; Security</strong>: Enforces domain/referential constraints and role-based access control (RBAC).</li>
+<li><strong>Data Abstraction &#x26; Independence</strong>: Hides physical storage details from users and applications.</li>
+<li><strong>Backup &#x26; Recovery</strong>: Guarantees <strong>ACID</strong> properties so crashes never leave half-finished transactions.</li>
+<li><strong>Reduced Application Development Time</strong>: Built-in query optimization, indexing, and concurrency save months of custom file-handling code.</li>
+</ol>
+<hr>
+<h2 id="4-describing-and-storing-data-in-a-dbms">4. Describing and Storing Data in a DBMS</h2>
+<h3 id="data-models">Data Models</h3>
+<p>A <strong>Data Model</strong> is a collection of conceptual tools for describing data, data relationships, data semantics, and consistency constraints:</p>
 <ul>
-<li>Highest level; describes only the part of the database relevant to a specific user group (e.g., a student sees grades, not faculty payroll).</li>
+<li><strong>Relational Model</strong>: Stores data in 2D tables (<strong>relations</strong>) of rows (<strong>tuples</strong>) and columns (<strong>attributes</strong>).</li>
+<li><strong>Entity-Relationship (ER) Model</strong>: High-level conceptual model using <strong>Entities</strong>, <strong>Attributes</strong>, and <strong>Relationships</strong> for database design.</li>
+<li><strong>Object-Oriented / Object-Relational Model</strong>: Extends relational tables with classes, inheritance, and complex types.</li>
+<li><strong>Semi-Structured / NoSQL Models</strong>: Document (JSON), Key-Value, Column-Family, and Graph models.</li>
 </ul>
-</li>
-<li><strong>Conceptual Level (Logical Level)</strong>:
-<ul>
-<li>Describes <em>what</em> data is stored and the relationships among entities, constraints, and types—independent of physical storage.</li>
-</ul>
-</li>
-<li><strong>Internal Level (Physical Level)</strong>:
-<ul>
-<li>Lowest level; describes <em>how</em> data is stored on disk (B+ trees, hashing, file blocks, compression).</li>
-</ul>
-</li>
+<h3 id="three-schema-architecture-levels-of-abstraction">Three-Schema Architecture (Levels of Abstraction)</h3>
+<p>To achieve data abstraction, a DBMS separates data description into three levels:</p>
+<ol>
+<li><strong>External Level (View Level)</strong>: Highest level; defines customized views for specific user groups (e.g., a student sees grades, not faculty payroll).</li>
+<li><strong>Conceptual Level (Logical Level)</strong>: Describes <em>what</em> data is stored in the entire database, along with entities, data types, relationships, and constraints.</li>
+<li><strong>Internal Level (Physical Level)</strong>: Lowest level; describes <em>how</em> data is physically stored on disk (B+ trees, hashing, file blocks, compression).</li>
 </ol>
 <h3 id="data-independence">Data Independence</h3>
 <blockquote>
 <p><strong>RTU Exam Tip:</strong> Data Independence is one of the most frequently asked 4-mark / 8-mark questions in RTU Sem 4 exams.</p>
 </blockquote>
 <ul>
-<li><strong>Logical Data Independence</strong>: Ability to change the <strong>Conceptual Schema</strong> (e.g., adding a new column or splitting a table) without changing external views or application programs.</li>
-<li><strong>Physical Data Independence</strong>: Ability to change the <strong>Internal Schema</strong> (e.g., moving from SSD to HDD, adding an index) without changing the conceptual schema. <em>(Easier to achieve than logical independence.)</em></li>
+<li><strong>Logical Data Independence</strong>: The capacity to change the <strong>Conceptual Schema</strong> (e.g., adding a column or splitting a table) without having to rewrite external views or application programs.</li>
+<li><strong>Physical Data Independence</strong>: The capacity to change the <strong>Internal Schema</strong> (e.g., adding an index, changing file organization, or moving storage) without altering the conceptual schema. <em>(Physical independence is easier to achieve than logical independence.)</em></li>
 </ul>
 <hr>
-<h2 id="4-data-models">4. Data Models</h2>
-<p>A <strong>Data Model</strong> is a collection of conceptual tools for describing data, relationships, semantics, and consistency constraints.</p>
+<h2 id="5-queries-in-dbms">5. Queries in DBMS</h2>
+<p>A DBMS provides specialized sub-languages to define, manipulate, and control data:</p>
 <ul>
-<li><strong>Relational Model</strong>: Data stored in tables (<strong>relations</strong>) of rows (<strong>tuples</strong>) and columns (<strong>attributes</strong>).</li>
-<li><strong>Entity-Relationship (ER) Model</strong>: High-level conceptual model using <strong>Entities</strong>, <strong>Attributes</strong>, and <strong>Relationships</strong>—ideal for database design.</li>
-<li><strong>Object-Oriented Model</strong>: Combines database capabilities with OOP concepts (classes, inheritance, encapsulation).</li>
-<li><strong>Semi-Structured / NoSQL Models</strong>: Document (JSON/BSON), Key-Value, Column-family, and Graph models.</li>
+<li><strong>DDL (Data Definition Language)</strong>: Defines database schema and structure (<code>CREATE</code>, <code>ALTER</code>, <code>DROP</code>, <code>TRUNCATE</code>).</li>
+<li><strong>DML (Data Manipulation Language)</strong>: Retrieves and modifies data (<code>SELECT</code>, <code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>).</li>
+<li><strong>DCL (Data Control Language)</strong>: Manages access rights and permissions (<code>GRANT</code>, <code>REVOKE</code>).</li>
+<li><strong>TCL (Transaction Control Language)</strong>: Manages transactions (<code>COMMIT</code>, <code>ROLLBACK</code>, <code>SAVEPOINT</code>).</li>
 </ul>
-<hr>
-<h2 id="5-entity-relationship-er-model">5. Entity-Relationship (ER) Model</h2>
-<h3 id="core-building-blocks">Core Building Blocks</h3>
-<ul>
-<li><strong>Entity</strong>: A real-world object with independent existence (e.g., <code>Student</code>, <code>Course</code>). Represented by a <strong>Rectangle</strong>.
-<ul>
-<li><strong>Weak Entity</strong>: Cannot be uniquely identified by its own attributes alone (e.g., <code>Dependent</code> of an <code>Employee</code>). Represented by a <strong>Double Rectangle</strong>.</li>
-</ul>
-</li>
-<li><strong>Attribute</strong>: Property of an entity (e.g., <code>RollNo</code>, <code>Name</code>). Represented by an <strong>Oval</strong>.
-<ul>
-<li><em>Simple vs Composite</em> (e.g., <code>Name</code> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> <code>FirstName</code>, <code>LastName</code>)</li>
-<li><em>Single-valued vs Multi-valued</em> (e.g., <code>PhoneNumbers</code> — Double Oval)</li>
-<li><em>Derived Attribute</em> (e.g., <code>Age</code> derived from <code>DOB</code> — Dashed Oval)</li>
-</ul>
-</li>
-<li><strong>Relationship</strong>: Association among entities (e.g., <code>Enrolls</code>). Represented by a <strong>Diamond</strong>.</li>
-</ul>
-<h3 id="cardinality-ratios">Cardinality Ratios</h3>
-<ul>
-<li><strong>1:1 (One-to-One)</strong>: One department has one HOD.</li>
-<li><strong>1:N (One-to-Many)</strong>: One department has many students.</li>
-<li><strong>M:N (Many-to-Many)</strong>: Many students enroll in many courses.</li>
-</ul>
-<hr>
-<h2 id="6-keys-in-dbms">6. Keys in DBMS</h2>
-<p>Keys uniquely identify tuples (rows) and establish relationships between tables:</p>
-<ol>
-<li><strong>Super Key</strong>: Any set of attributes that uniquely identifies a row.</li>
-<li><strong>Candidate Key</strong>: A <em>minimal</em> super key (no redundant attribute). A table can have multiple candidate keys.</li>
-<li><strong>Primary Key</strong>: The chosen candidate key used as the main identifier (<code>NOT NULL</code> and <code>UNIQUE</code>).</li>
-<li><strong>Alternate Key</strong>: Candidate keys that were <em>not</em> chosen as the primary key.</li>
-<li><strong>Foreign Key</strong>: An attribute in one table that references the Primary Key of another table to enforce <strong>referential integrity</strong>.</li>
-</ol>
-<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="sql"><code><span class="line"><span style="color:#F97583">CREATE</span><span style="color:#F97583"> TABLE</span><span style="color:#B392F0"> Department</span><span style="color:#E1E4E8"> (</span></span>
-<span class="line"><span style="color:#E1E4E8">  dept_id </span><span style="color:#F97583">INT</span><span style="color:#F97583"> PRIMARY KEY</span><span style="color:#E1E4E8">,</span></span>
-<span class="line"><span style="color:#E1E4E8">  dept_name </span><span style="color:#F97583">VARCHAR</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">100</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">NOT NULL</span><span style="color:#F97583"> UNIQUE</span></span>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="sql"><code><span class="line"><span style="color:#6A737D">-- DDL: Define table structure</span></span>
+<span class="line"><span style="color:#F97583">CREATE</span><span style="color:#F97583"> TABLE</span><span style="color:#B392F0"> Student</span><span style="color:#E1E4E8"> (</span></span>
+<span class="line"><span style="color:#E1E4E8">  roll_no </span><span style="color:#F97583">INT</span><span style="color:#F97583"> PRIMARY KEY</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#F97583">  name</span><span style="color:#F97583"> VARCHAR</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">100</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">NOT NULL</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#E1E4E8">  branch </span><span style="color:#F97583">VARCHAR</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">20</span><span style="color:#E1E4E8">)</span></span>
 <span class="line"><span style="color:#E1E4E8">);</span></span>
 <span class="line"></span>
-<span class="line"><span style="color:#F97583">CREATE</span><span style="color:#F97583"> TABLE</span><span style="color:#B392F0"> Student</span><span style="color:#E1E4E8"> (</span></span>
-<span class="line"><span style="color:#E1E4E8">  roll_no </span><span style="color:#F97583">VARCHAR</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">20</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">PRIMARY KEY</span><span style="color:#E1E4E8">,</span></span>
-<span class="line"><span style="color:#F97583">  name</span><span style="color:#F97583"> VARCHAR</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">100</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">NOT NULL</span><span style="color:#E1E4E8">,</span></span>
-<span class="line"><span style="color:#E1E4E8">  dept_id </span><span style="color:#F97583">INT</span><span style="color:#E1E4E8">,</span></span>
-<span class="line"><span style="color:#F97583">  FOREIGN KEY</span><span style="color:#E1E4E8"> (dept_id) </span><span style="color:#F97583">REFERENCES</span><span style="color:#E1E4E8"> Department(dept_id)</span></span>
-<span class="line"><span style="color:#E1E4E8">);</span></span></code></pre>
-<hr>
-<h2 id="7-rtu-exam-important-questions-unit-1">7. RTU Exam Important Questions (Unit 1)</h2>
+<span class="line"><span style="color:#6A737D">-- DML: Insert and query data</span></span>
+<span class="line"><span style="color:#F97583">INSERT INTO</span><span style="color:#E1E4E8"> Student </span><span style="color:#F97583">VALUES</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">101</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">'Aarav Sharma'</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">'CSE'</span><span style="color:#E1E4E8">);</span></span>
+<span class="line"><span style="color:#F97583">SELECT</span><span style="color:#F97583"> name</span><span style="color:#F97583"> FROM</span><span style="color:#E1E4E8"> Student </span><span style="color:#F97583">WHERE</span><span style="color:#E1E4E8"> branch </span><span style="color:#F97583">=</span><span style="color:#9ECBFF"> 'CSE'</span><span style="color:#E1E4E8">;</span></span></code></pre>
+<h3 id="how-a-query-is-processed">How a Query is Processed</h3>
 <ol>
-<li>Compare <strong>Traditional File System</strong> and <strong>DBMS</strong> with suitable examples.</li>
-<li>Explain the <strong>Three-Schema Architecture</strong> of DBMS with a neat diagram. Define <strong>Logical</strong> and <strong>Physical Data Independence</strong>.</li>
-<li>Differentiate between <strong>Strong Entity</strong> and <strong>Weak Entity</strong> sets.</li>
-<li>Define <strong>Super Key, Candidate Key, Primary Key, and Foreign Key</strong> with an SQL example.</li>
-<li>Draw an <strong>ER Diagram</strong> for a University / Library Management System showing cardinality and participation constraints.</li>
-</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <div></div> <a href="/notes/sem-4/dbms/2-unit-2-relationship-algebra-and-calculus/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 2: Relationship Algebra and Calculus</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-what-is-a-database--dbms" class="toc-link depth-2" data-toc-slug="1-what-is-a-database--dbms"> 1. What is a Database &amp; DBMS? </a> </li><li> <a href="#key-characteristics-of-dbms" class="toc-link depth-3" data-toc-slug="key-characteristics-of-dbms"> Key Characteristics of DBMS </a> </li><li> <a href="#2-file-system-vs-dbms" class="toc-link depth-2" data-toc-slug="2-file-system-vs-dbms"> 2. File System vs DBMS </a> </li><li> <a href="#3-three-schema-architecture-ansi-sparc" class="toc-link depth-2" data-toc-slug="3-three-schema-architecture-ansi-sparc"> 3. Three-Schema Architecture (ANSI-SPARC) </a> </li><li> <a href="#data-independence" class="toc-link depth-3" data-toc-slug="data-independence"> Data Independence </a> </li><li> <a href="#4-data-models" class="toc-link depth-2" data-toc-slug="4-data-models"> 4. Data Models </a> </li><li> <a href="#5-entity-relationship-er-model" class="toc-link depth-2" data-toc-slug="5-entity-relationship-er-model"> 5. Entity-Relationship (ER) Model </a> </li><li> <a href="#core-building-blocks" class="toc-link depth-3" data-toc-slug="core-building-blocks"> Core Building Blocks </a> </li><li> <a href="#cardinality-ratios" class="toc-link depth-3" data-toc-slug="cardinality-ratios"> Cardinality Ratios </a> </li><li> <a href="#6-keys-in-dbms" class="toc-link depth-2" data-toc-slug="6-keys-in-dbms"> 6. Keys in DBMS </a> </li><li> <a href="#7-rtu-exam-important-questions-unit-1" class="toc-link depth-2" data-toc-slug="7-rtu-exam-important-questions-unit-1"> 7. RTU Exam Important Questions (Unit 1) </a> </li> </ul> </aside> </div> </main> <script>
+<li><strong>Parsing &#x26; Translation</strong>: Checks SQL syntax, verifies table/attribute names in the system catalog, and translates SQL into an internal <strong>Relational Algebra</strong> expression.</li>
+<li><strong>Query Optimization</strong>: The optimizer evaluates multiple execution plans (using indexes, join orders, statistics) and picks the lowest-cost plan.</li>
+<li><strong>Evaluation</strong>: The execution engine runs the chosen plan against the Storage Manager and returns the result tuples.</li>
+</ol>
+<hr>
+<h2 id="6-structure-of-a-dbms">6. Structure of a DBMS</h2>
+<p>A DBMS is organized into two major functional subsystems—the <strong>Query Processor</strong> and the <strong>Storage Manager</strong>—backed by <strong>Disk Storage</strong>:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="text"><code><span class="line"><span>+-------------------------------------------------------------------+</span></span>
+<span class="line"><span>|  Naive Users   |  Application Programmers  |  DBA / Sophisticated |</span></span>
+<span class="line"><span>+----------------+---------------------------+----------------------+</span></span>
+<span class="line"><span>         |                     |                        |</span></span>
+<span class="line"><span>         v                     v                        v</span></span>
+<span class="line"><span>+-------------------------------------------------------------------+</span></span>
+<span class="line"><span>|                        QUERY PROCESSOR                            |</span></span>
+<span class="line"><span>|  [DDL Interpreter]   [DML Compiler]   [Query Evaluation Engine]   |</span></span>
+<span class="line"><span>+-------------------------------------------------------------------+</span></span>
+<span class="line"><span>                               |</span></span>
+<span class="line"><span>                               v</span></span>
+<span class="line"><span>+-------------------------------------------------------------------+</span></span>
+<span class="line"><span>|                       STORAGE MANAGER                             |</span></span>
+<span class="line"><span>|  [Authorization &#x26; Integrity]  [Transaction &#x26; Concurrency Manager] |</span></span>
+<span class="line"><span>|  [File Manager]               [Buffer Manager]                    |</span></span>
+<span class="line"><span>+-------------------------------------------------------------------+</span></span>
+<span class="line"><span>                               |</span></span>
+<span class="line"><span>                               v</span></span>
+<span class="line"><span>+-------------------------------------------------------------------+</span></span>
+<span class="line"><span>|                         DISK STORAGE                              |</span></span>
+<span class="line"><span>|  [Data Files]  [Data Dictionary]  [Indices]  [Statistical Data]   |</span></span>
+<span class="line"><span>+-------------------------------------------------------------------+</span></span></code></pre>
+<h3 id="key-components">Key Components</h3>
+<ul>
+<li><strong>DDL Interpreter</strong>: Interprets DDL statements and records schema definitions in the <strong>Data Dictionary</strong> (metadata).</li>
+<li><strong>DML Compiler</strong>: Translates DML queries into low-level evaluation plans and optimizes them.</li>
+<li><strong>Query Evaluation Engine</strong>: Executes the low-level instructions generated by the DML compiler.</li>
+<li><strong>Authorization &#x26; Integrity Manager</strong>: Verifies user permissions and enforces integrity constraints.</li>
+<li><strong>Transaction Manager</strong>: Ensures <strong>ACID</strong> properties during concurrent execution and system crashes.</li>
+<li><strong>File Manager</strong>: Manages allocation of disk space and data structures representing information on disk.</li>
+<li><strong>Buffer Manager</strong>: Fetches data from disk into main memory (RAM) and decides which pages to cache or evict.</li>
+<li><strong>Disk Storage Components</strong>:
+<ul>
+<li><em>Data Files</em>: Store the actual database records.</li>
+<li><em>Data Dictionary</em>: Stores metadata (table schemas, constraints, user privileges).</li>
+<li><em>Indices</em>: Provide fast access paths to data items.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="7-entity-relationship-er-model">7. Entity-Relationship (ER) Model</h2>
+<p>The <strong>ER Model</strong> (introduced by Peter Chen) is a high-level conceptual data model used to design databases before converting them into relational tables.</p>
+<h3 id="overview-of-data-design">Overview of Data Design</h3>
+<ol>
+<li><strong>Requirements Analysis</strong>: Understand what data the organization needs to store and what operations it performs.</li>
+<li><strong>Conceptual Design</strong>: Build an <strong>ER Diagram</strong> representing entities, attributes, and relationships.</li>
+<li><strong>Logical Design</strong>: Map the ER Diagram to a <strong>Relational Schema</strong> (tables + keys).</li>
+<li><strong>Schema Refinement</strong>: Apply <strong>Normalization</strong> (3NF/BCNF) to remove redundancies.</li>
+<li><strong>Physical Design</strong>: Choose indexes, clustering, and storage tuning.</li>
+</ol>
+<h3 id="entities-attributes-and-entity-sets">Entities, Attributes, and Entity Sets</h3>
+<ul>
+<li><strong>Entity</strong>: A distinguishable real-world object (e.g., a specific student <code>Aarav</code>, a specific course <code>DBMS</code>). Represented by a <strong>Rectangle</strong>.</li>
+<li><strong>Entity Set</strong>: A collection of similar entities sharing the same attributes (e.g., all <code>Students</code>).</li>
+<li><strong>Attributes</strong>: Properties describing an entity. Represented by an <strong>Oval</strong>.
+<ul>
+<li><strong>Simple vs. Composite</strong>: Simple cannot be divided (<code>RollNo</code>); Composite can be divided into sub-parts (<code>Name</code> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> <code>FirstName</code>, <code>LastName</code>).</li>
+<li><strong>Single-valued vs. Multi-valued</strong>: Single-valued holds one value (<code>DOB</code>); Multi-valued holds multiple values (<code>PhoneNumbers</code>, represented by a <strong>Double Oval</strong>).</li>
+<li><strong>Stored vs. Derived</strong>: Stored is saved directly (<code>DOB</code>); Derived is computed from stored attributes (<code>Age</code>, represented by a <strong>Dashed Oval</strong>).</li>
+<li><strong>Key Attribute</strong>: Uniquely identifies an entity in an entity set (underlined in ER diagrams).</li>
+</ul>
+</li>
+</ul>
+<h3 id="relationships-and-relationship-sets">Relationships and Relationship Sets</h3>
+<ul>
+<li><strong>Relationship</strong>: An association among two or more entities (e.g., <code>Student</code> <em>enrolls in</em> <code>Course</code>). Represented by a <strong>Diamond</strong>.</li>
+<li><strong>Relationship Set</strong>: A set of relationships of the same type.</li>
+<li><strong>Descriptive Attributes</strong>: Attributes attached to a relationship itself (e.g., <code>enroll_date</code> or <code>grade</code> on <code>Enrolls</code>).</li>
+<li><strong>Degree of a Relationship</strong>: Number of participating entity sets—<strong>Unary</strong> (1, recursive), <strong>Binary</strong> (2, most common), or <strong>Ternary</strong> (3).</li>
+</ul>
+<hr>
+<h2 id="8-features-of-the-er-model">8. Features of the ER Model</h2>
+<h3 id="1-key-constraints-cardinality-ratios">1. Key Constraints (Cardinality Ratios)</h3>
+<p>Key constraints specify how many entities can be associated with another entity via a relationship:</p>
+<ul>
+<li><strong>One-to-One (1:1)</strong>: Each entity in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> relates to at most one entity in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span>, and vice versa (e.g., <code>Department</code> — <code>HOD</code>).</li>
+<li><strong>One-to-Many (1:N)</strong>: One entity in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> can relate to many entities in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span>, but each in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> relates to at most one in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> (e.g., <code>Department</code> — <code>Students</code>).</li>
+<li><strong>Many-to-One (N:1)</strong>: Many entities in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> relate to at most one entity in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span>.</li>
+<li><strong>Many-to-Many (M:N)</strong>: Entities in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> can relate to multiple entities on both sides (e.g., <code>Student</code> — <code>Course</code>).</li>
+</ul>
+<p><em>(In ER diagrams, an <strong>arrow</strong> pointing from an entity set into a relationship indicates a “at most one” key constraint.)</em></p>
+<h3 id="2-participation-constraints">2. Participation Constraints</h3>
+<p>Specifies whether the existence of an entity depends on its being related to another entity via the relationship:</p>
+<ul>
+<li><strong>Total Participation (Mandatory)</strong>: Every entity in the entity set <em>must</em> participate in at least one relationship instance (e.g., every <code>Student</code> must belong to a <code>Department</code>). Represented by a <strong>Double Line</strong>.</li>
+<li><strong>Partial Participation (Optional)</strong>: Some entities in the set may <em>not</em> participate in the relationship (e.g., not every <code>Faculty</code> is a <code>HOD</code>). Represented by a <strong>Single Line</strong>.</li>
+</ul>
+<h3 id="3-weak-entities">3. Weak Entities</h3>
+<ul>
+<li>A <strong>Weak Entity Set</strong> does <strong>not</strong> have enough attributes of its own to form a primary key.</li>
+<li>It depends on an <strong>Owner (Identifying) Entity Set</strong> via an <strong>Identifying Relationship</strong> (with <strong>Total Participation</strong> and a <strong>1:N</strong> mapping from owner to weak entity).</li>
+<li><strong>Partial Key (Discriminator)</strong>: Attribute(s) that uniquely identify weak entities <em>belonging to the same owner</em> (underlined with a <strong>dashed line</strong>).</li>
+<li><strong>Notation</strong>: Weak Entity = <strong>Double Rectangle</strong>; Identifying Relationship = <strong>Double Diamond</strong>.</li>
+<li><em>Example</em>: <code>Dependent</code> (<code>dep_name</code>, <code>age</code>) depends on <code>Employee</code> (<code>emp_id</code>). Two employees can both have a dependent named <code>"Riya"</code>, so <code>dep_name</code> is a partial key; <code>(emp_id, dep_name)</code> forms the primary key.</li>
+</ul>
+<h3 id="4-class-hierarchies-isa-specialization--generalization">4. Class Hierarchies (ISA, Specialization &#x26; Generalization)</h3>
+<p>Class hierarchies organize entity sets into <strong>superclass</strong> and <strong>subclass</strong> relationships using an <strong>ISA</strong> triangle:</p>
+<ul>
+<li><strong>Specialization (Top-Down)</strong>: Dividing a higher-level entity set into specialized subgroups based on distinguishing features (e.g., <code>Employee</code> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> <code>Developer</code>, <code>Tester</code>, <code>Manager</code>).</li>
+<li><strong>Generalization (Bottom-Up)</strong>: Combining multiple entity sets sharing common attributes into a single generalized superclass (e.g., <code>Car</code> and <code>Truck</code> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> <code>Vehicle</code>).</li>
+<li><strong>Attribute Inheritance</strong>: Subclasses inherit all attributes and relationships of their superclass.</li>
+<li><strong>Hierarchy Constraints</strong>:
+<ul>
+<li><strong>Overlap Constraints</strong>: <em>Disjoint</em> (an entity belongs to at most one subclass, e.g., <code>FullTime</code> vs <code>PartTime</code>) vs. <em>Overlapping</em> (an entity can belong to multiple subclasses, e.g., <code>Student</code> and <code>TeachingAssistant</code>).</li>
+<li><strong>Covering Constraints</strong>: <em>Total</em> (every superclass entity must belong to at least one subclass) vs. <em>Partial</em> (some superclass entities may belong to no subclass).</li>
+</ul>
+</li>
+</ul>
+<h3 id="5-aggregation">5. Aggregation</h3>
+<ul>
+<li>Standard ER models cannot directly form a relationship between an entity and <em>another relationship</em>.</li>
+<li><strong>Aggregation</strong> treats a relationship set (along with its participating entity sets) as a single <strong>higher-level abstract entity</strong> (drawn inside a <strong>dashed box</strong>), which can then participate in another relationship.</li>
+<li><em>Example</em>: A <code>Project</code> is <code>Sponsored_By</code> a <code>Department</code>. Suppose a <code>Manager</code> <code>Monitors</code> that sponsorship. We aggregate <code>(Project — Sponsored_By — Department)</code> into a single unit and connect <code>Manager</code> to it via <code>Monitors</code>.</li>
+</ul>
+<hr>
+<h2 id="9-conceptual-database-design-with-er-model">9. Conceptual Database Design with ER Model</h2>
+<p>Designing a real-world database requires choosing the cleanest ER representation. Key design decisions include:</p>
+<h3 id="1-entity-vs-attribute">1. Entity vs. Attribute</h3>
+<p>Should an item (e.g., <code>Address</code> or <code>Phone</code>) be an attribute of <code>Employee</code> or its own entity set?</p>
+<ul>
+<li>Make it an <strong>Entity Set</strong> if:
+<ul>
+<li>It has multiple sub-attributes or needs to be referenced by multiple entities (e.g., <code>Department</code> with <code>dept_id</code>, <code>location</code>, <code>budget</code>).</li>
+<li>An entity can have multiple instances of it and we need to track attributes on each instance (e.g., <code>Phone</code> with <code>type</code> and <code>number</code>).</li>
+</ul>
+</li>
+<li>Keep it an <strong>Attribute</strong> if it is a simple atomic/single value describing the entity (<code>DOB</code>, <code>Salary</code>).</li>
+</ul>
+<h3 id="2-entity-vs-relationship">2. Entity vs. Relationship</h3>
+<p>Suppose an <code>Employee</code> manages a <code>Department</code> with a <code>budget</code> and <code>start_date</code>.</p>
+<ul>
+<li>If <code>budget</code> is a property of the <em>management assignment</em> itself (and not of the department permanently), model <code>Manages</code> as a <strong>Relationship</strong> with descriptive attribute <code>budget</code>.</li>
+<li>If <code>Policy</code> or <code>Contract</code> needs its own unique ID and participates independently in other relationships, promote it to an <strong>Entity Set</strong>.</li>
+</ul>
+<h3 id="3-binary-vs-ternary-relationships">3. Binary vs. Ternary Relationships</h3>
+<p>A <strong>Ternary Relationship</strong> connects three entity sets simultaneously (e.g., <code>Supplier</code> supplies <code>Part</code> to <code>Project</code>).</p>
+<ul>
+<li>Do <strong>not</strong> blindly split a ternary relationship into two binary relationships if doing so loses meaning (e.g., knowing <em>which</em> supplier supplied <em>which</em> part to <em>which</em> project together).</li>
+<li>Split into binary relationships (or introduce a weak/associative entity like <code>SupplyOrder</code>) only when constraints require expressing binary-only rules (such as a supplier being limited to a specific project regardless of part).</li>
+</ul>
+<h3 id="4-aggregation-vs-ternary-relationship">4. Aggregation vs. Ternary Relationship</h3>
+<table>
+<thead>
+<tr>
+<th align="left">Aspect</th>
+<th align="left">Ternary Relationship</th>
+<th align="left">Aggregation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Structure</strong></td>
+<td align="left">Single relationship connecting 3 entity sets directly</td>
+<td align="left">One binary relationship wrapped as an entity, linked to a 3rd entity</td>
+</tr>
+<tr>
+<td align="left"><strong>When to Use</strong></td>
+<td align="left">All 3 entities participate symmetrically in one event</td>
+<td align="left">A relationship already exists independently, and another entity interacts with <em>that relationship</em></td>
+</tr>
+<tr>
+<td align="left"><strong>Example</strong></td>
+<td align="left"><code>Doctor</code> prescribes <code>Medicine</code> to <code>Patient</code></td>
+<td align="left"><code>Manager</code> monitors <code>(Department — Sponsors — Project)</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="5-conceptual-design-for-a-large-enterprise-example-university-system">5. Conceptual Design for a Large Enterprise (Example: University System)</h3>
+<p>When designing an enterprise-scale database (such as a University or Company):</p>
+<ol>
+<li><strong>Identify Core Entity Sets</strong>: <code>Department</code>, <code>Instructor</code>, <code>Student</code>, <code>Course</code>, <code>Section</code>, <code>Classroom</code>.</li>
+<li><strong>Assign Keys &#x26; Attributes</strong>: <code>dept_name</code> (PK), <code>student_id</code> (PK), <code>course_id</code> (PK), <code>section_id</code> (partial key of weak entity <code>Section</code> owned by <code>Course</code>).</li>
+<li><strong>Define Relationships &#x26; Constraints</strong>:
+<ul>
+<li><code>Department</code> <em>(1)</em> — <code>Offers</code> — <em>(N)</em> <code>Course</code> (Total participation of <code>Course</code>).</li>
+<li><code>Instructor</code> <em>(1)</em> — <code>Heads</code> — <em>(1)</em> <code>Department</code> (Partial for <code>Instructor</code>, Total for <code>Department</code>).</li>
+<li><code>Student</code> <em>(M)</em> — <code>Enrolls</code> — <em>(N)</em> <code>Section</code> (with descriptive attribute <code>grade</code>).</li>
+<li><code>Person</code> <strong>ISA</strong> <code>{Student, Instructor}</code> (Overlapping or Disjoint class hierarchy).</li>
+</ul>
+</li>
+<li><strong>Review &#x26; Refine</strong>: Check for redundant relationships, promote multi-valued complex attributes to entities, and verify all business rules are captured before mapping to SQL tables.</li>
+</ol>
+<hr>
+<h2 id="10-rtu-exam-important-questions-unit-1">10. RTU Exam Important Questions (Unit 1)</h2>
+<ol>
+<li>Compare <strong>Traditional File Processing System</strong> and <strong>DBMS</strong>. List the advantages of using a DBMS.</li>
+<li>Explain the <strong>Three-Schema Architecture</strong> of DBMS with a neat diagram. Differentiate between <strong>Logical</strong> and <strong>Physical Data Independence</strong>.</li>
+<li>Draw and explain the <strong>Architecture / Structure of a DBMS</strong> (Query Processor, Storage Manager, and Disk Storage components).</li>
+<li>Explain <strong>Key Constraints</strong> and <strong>Participation Constraints</strong> in the ER model with suitable diagrams.</li>
+<li>What is a <strong>Weak Entity Set</strong>? Explain with an example how it differs from a Strong Entity Set.</li>
+<li>Explain <strong>Specialization</strong>, <strong>Generalization</strong>, and <strong>Aggregation</strong> in the Extended ER (EER) model. Differentiate between <strong>Aggregation</strong> and <strong>Ternary Relationship</strong>.</li>
+<li>Discuss the design choices in <strong>Conceptual Database Design</strong>: <em>Entity vs. Attribute</em> and <em>Binary vs. Ternary Relationship</em>.</li>
+<li>Design an <strong>ER Diagram</strong> for a <strong>University Management System</strong> or <strong>Hospital Management System</strong> showing keys, cardinality, weak entities, and participation constraints.</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <div></div> <a href="/notes/sem-4/dbms/2-unit-2-relationship-algebra-and-calculus/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 2: Relationship Algebra and Calculus</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-overview-and-history-of-dbms" class="toc-link depth-2" data-toc-slug="1-overview-and-history-of-dbms"> 1. Overview and History of DBMS </a> </li><li> <a href="#brief-history-of-dbms" class="toc-link depth-3" data-toc-slug="brief-history-of-dbms"> Brief History of DBMS </a> </li><li> <a href="#2-file-system-vs-dbms" class="toc-link depth-2" data-toc-slug="2-file-system-vs-dbms"> 2. File System vs DBMS </a> </li><li> <a href="#3-advantages-of-dbms" class="toc-link depth-2" data-toc-slug="3-advantages-of-dbms"> 3. Advantages of DBMS </a> </li><li> <a href="#4-describing-and-storing-data-in-a-dbms" class="toc-link depth-2" data-toc-slug="4-describing-and-storing-data-in-a-dbms"> 4. Describing and Storing Data in a DBMS </a> </li><li> <a href="#data-models" class="toc-link depth-3" data-toc-slug="data-models"> Data Models </a> </li><li> <a href="#three-schema-architecture-levels-of-abstraction" class="toc-link depth-3" data-toc-slug="three-schema-architecture-levels-of-abstraction"> Three-Schema Architecture (Levels of Abstraction) </a> </li><li> <a href="#data-independence" class="toc-link depth-3" data-toc-slug="data-independence"> Data Independence </a> </li><li> <a href="#5-queries-in-dbms" class="toc-link depth-2" data-toc-slug="5-queries-in-dbms"> 5. Queries in DBMS </a> </li><li> <a href="#how-a-query-is-processed" class="toc-link depth-3" data-toc-slug="how-a-query-is-processed"> How a Query is Processed </a> </li><li> <a href="#6-structure-of-a-dbms" class="toc-link depth-2" data-toc-slug="6-structure-of-a-dbms"> 6. Structure of a DBMS </a> </li><li> <a href="#key-components" class="toc-link depth-3" data-toc-slug="key-components"> Key Components </a> </li><li> <a href="#7-entity-relationship-er-model" class="toc-link depth-2" data-toc-slug="7-entity-relationship-er-model"> 7. Entity-Relationship (ER) Model </a> </li><li> <a href="#overview-of-data-design" class="toc-link depth-3" data-toc-slug="overview-of-data-design"> Overview of Data Design </a> </li><li> <a href="#entities-attributes-and-entity-sets" class="toc-link depth-3" data-toc-slug="entities-attributes-and-entity-sets"> Entities, Attributes, and Entity Sets </a> </li><li> <a href="#relationships-and-relationship-sets" class="toc-link depth-3" data-toc-slug="relationships-and-relationship-sets"> Relationships and Relationship Sets </a> </li><li> <a href="#8-features-of-the-er-model" class="toc-link depth-2" data-toc-slug="8-features-of-the-er-model"> 8. Features of the ER Model </a> </li><li> <a href="#1-key-constraints-cardinality-ratios" class="toc-link depth-3" data-toc-slug="1-key-constraints-cardinality-ratios"> 1. Key Constraints (Cardinality Ratios) </a> </li><li> <a href="#2-participation-constraints" class="toc-link depth-3" data-toc-slug="2-participation-constraints"> 2. Participation Constraints </a> </li><li> <a href="#3-weak-entities" class="toc-link depth-3" data-toc-slug="3-weak-entities"> 3. Weak Entities </a> </li><li> <a href="#4-class-hierarchies-isa-specialization--generalization" class="toc-link depth-3" data-toc-slug="4-class-hierarchies-isa-specialization--generalization"> 4. Class Hierarchies (ISA, Specialization &amp; Generalization) </a> </li><li> <a href="#5-aggregation" class="toc-link depth-3" data-toc-slug="5-aggregation"> 5. Aggregation </a> </li><li> <a href="#9-conceptual-database-design-with-er-model" class="toc-link depth-2" data-toc-slug="9-conceptual-database-design-with-er-model"> 9. Conceptual Database Design with ER Model </a> </li><li> <a href="#1-entity-vs-attribute" class="toc-link depth-3" data-toc-slug="1-entity-vs-attribute"> 1. Entity vs. Attribute </a> </li><li> <a href="#2-entity-vs-relationship" class="toc-link depth-3" data-toc-slug="2-entity-vs-relationship"> 2. Entity vs. Relationship </a> </li><li> <a href="#3-binary-vs-ternary-relationships" class="toc-link depth-3" data-toc-slug="3-binary-vs-ternary-relationships"> 3. Binary vs. Ternary Relationships </a> </li><li> <a href="#4-aggregation-vs-ternary-relationship" class="toc-link depth-3" data-toc-slug="4-aggregation-vs-ternary-relationship"> 4. Aggregation vs. Ternary Relationship </a> </li><li> <a href="#5-conceptual-design-for-a-large-enterprise-example-university-system" class="toc-link depth-3" data-toc-slug="5-conceptual-design-for-a-large-enterprise-example-university-system"> 5. Conceptual Design for a Large Enterprise (Example: University System) </a> </li><li> <a href="#10-rtu-exam-important-questions-unit-1" class="toc-link depth-2" data-toc-slug="10-rtu-exam-important-questions-unit-1"> 10. RTU Exam Important Questions (Unit 1) </a> </li> </ul> </aside> </div> </main> <script>
     (function () {
       // Mobile unit drawer toggle
       const mobileToggle = document.getElementById('mobile-unit-toggle');
