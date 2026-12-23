@@ -3,7 +3,7 @@ title: "Unit 5.1: Internal Symbol Interference"
 subject: "POC"
 semester: 4
 year: 2
-unitNumber: 4
+unitNumber: 5.1
 description: "Comprehensive RTU notes for Unit 5.1: Internal Symbol Interference (Principle of Communication)."
 topics: []
 status: "draft"

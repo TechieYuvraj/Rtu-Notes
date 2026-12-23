@@ -3,7 +3,7 @@ title: "Unit 5.2: Spread Spctrum Modulation"
 subject: "POC"
 semester: 4
 year: 2
-unitNumber: 5
+unitNumber: 5.2
 description: "Comprehensive RTU notes for Unit 5.2: Spread Spctrum Modulation (Principle of Communication)."
 topics: []
 status: "draft"
