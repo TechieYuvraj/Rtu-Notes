@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 4: Software Design - Software Engineering | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/se/4-unit-4-software-design/"><meta name="description" content="Comprehensive RTU notes for Unit 4: Software Design (Software Engineering)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 4: Software Design - Software Engineering | RTU Notes"><meta property="og:description" content="Comprehensive RTU notes for Unit 4: Software Design (Software Engineering)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/se/4-unit-4-software-design/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 4: Software Design - Software Engineering | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/se/4-unit-4-software-design/"><meta name="description" content="Complete RTU 3rd Sem (3CS4-07) SE Unit 4 notes: Software Design Fundamentals, Effective Modular Design (Cohesion &#38; Coupling), Data Design, Architectural Design (Styles, Structure Chart, Transform &#38; Transaction Mapping), Procedural Design (PDL, Flowcharts), and Design Documentation (IEEE 1016 SDD)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 4: Software Design - Software Engineering | RTU Notes"><meta property="og:description" content="Complete RTU 3rd Sem (3CS4-07) SE Unit 4 notes: Software Design Fundamentals, Effective Modular Design (Cohesion &#38; Coupling), Data Design, Architectural Design (Styles, Structure Chart, Transform &#38; Transaction Mapping), Procedural Design (PDL, Flowcharts), and Design Documentation (IEEE 1016 SDD)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/se/4-unit-4-software-design/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
 <link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
@@ -13,13 +13,160 @@ Contact Me
 &gt;
 </span><a class="breadcrumb-item" href="/notes/sem-3/se/"> SE </a><span class="breadcrumb-sep" aria-hidden="true">
 &gt;
-</span><span class="breadcrumb-item active">Unit 4</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> SE Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">SE · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-3/se/1-unit-1-introduction/" class="unit-nav-link "> Unit 1: Introduction, SDLC Models &amp; SRS </a> </li><li> <a href="/notes/sem-3/se/2-unit-2-software-project-management/" class="unit-nav-link "> Unit 2: Software Project Management </a> </li><li> <a href="/notes/sem-3/se/3-unit-3-requirement-analysis/" class="unit-nav-link "> Unit 3: Requirement Analysis &amp; Structured Modeling </a> </li><li> <a href="/notes/sem-3/se/4-unit-4-software-design/" class="unit-nav-link active"> Unit 4: Software Design </a> </li><li> <a href="/notes/sem-3/se/5-unit-5-object-oriented-analysis/" class="unit-nav-link "> Unit 5: Object Oriented Analysis </a> </li><li> <a href="/notes/sem-3/se/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">SE · Sem 3</span> <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span> </div> <h1>Unit 4: Software Design</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 1 min read</span> <span>Updated: 2026-12-21</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</span><span class="breadcrumb-item active">Unit 4</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> SE Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">SE · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-3/se/1-unit-1-introduction/" class="unit-nav-link "> Unit 1: Introduction, SDLC Models &amp; SRS </a> </li><li> <a href="/notes/sem-3/se/2-unit-2-software-project-management/" class="unit-nav-link "> Unit 2: Software Project Management </a> </li><li> <a href="/notes/sem-3/se/3-unit-3-requirement-analysis/" class="unit-nav-link "> Unit 3: Requirement Analysis &amp; Structured Modeling </a> </li><li> <a href="/notes/sem-3/se/4-unit-4-software-design/" class="unit-nav-link active"> Unit 4: Software Design </a> </li><li> <a href="/notes/sem-3/se/5-unit-5-object-oriented-analysis/" class="unit-nav-link "> Unit 5: Object Oriented Analysis </a> </li><li> <a href="/notes/sem-3/se/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">SE · Sem 3</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 4: Software Design</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 4 min read</span> <span>Updated: 2026-12-23</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
 </button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Software+Engineering&entry.1753262571=Unit+4%3A+Software+Design&entry.616813986=2nd+Year+%28Semester+3%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
-</a> </div> </div>  </header> <div class="prose" id="article-prose">  <h2 id="overview">Overview</h2>
-<p>Detailed GeeksforGeeks-style notes for <strong>Unit 4: Software Design</strong> in <strong>Software Engineering</strong> are being prepared and organized topic-by-topic.</p>
-<blockquote>
-<p><strong>Want to contribute or request this unit first?</strong> Use the <strong>Request / Contribute</strong> link in the top bar or footer to let us know!</p>
-</blockquote>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-3/se/3-unit-3-requirement-analysis/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 3: Requirement Analysis &amp; Structured Modeling</span> </a> <a href="/notes/sem-3/se/5-unit-5-object-oriented-analysis/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 5: Object Oriented Analysis</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#overview" class="toc-link depth-2" data-toc-slug="overview"> Overview </a> </li> </ul> </aside> </div> </main> <script>
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">Design Fundamentals &amp; Concepts</span><span class="topic-chip">Effective Modular Design (Cohesion &amp; Coupling)</span><span class="topic-chip">Data, Architectural &amp; Procedural Design</span><span class="topic-chip">Design Documentation (IEEE 1016)</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-software-design-fundamentals">1. Software Design Fundamentals</h2>
+<p><strong>Software Design</strong> translates the SRS (<em>what</em> the system must do) into a technical blueprint (<em>how</em> to build it).</p>
+<h3 id="core-design-concepts">Core Design Concepts</h3>
+<ol>
+<li><strong>Abstraction</strong>: Focus on essential behavior at a high level while suppressing lower-level details (<em>Procedural</em> vs. <em>Data Abstraction</em>).</li>
+<li><strong>Stepwise Refinement</strong>: Top-down elaboration from macro-level statements to detailed procedural logic.</li>
+<li><strong>Modularity</strong>: Dividing software into separately named, addressable components (<strong>modules</strong>). Too few modules <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> high module complexity; too many <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> high integration/interface cost; an <strong>optimal module count</strong> minimizes total cost.</li>
+<li><strong>Information Hiding <em>(Parnas)</em></strong>: Each module hides its internal data structures and implementation choices behind a clean interface.</li>
+<li><strong>Control Hierarchy</strong>: Structural organization of modules measured by <strong>Depth</strong> (levels of control), <strong>Width</strong> (span), <strong>Fan-out</strong> (modules directly controlled), and <strong>Fan-in</strong> (modules calling a given module—high fan-in indicates good reuse).</li>
+<li><strong>Refactoring</strong>: Restructuring internal code to improve readability and maintainability without changing external behavior.</li>
+</ol>
+<hr>
+<h2 id="2-effective-modular-design-cohesion--coupling">2. Effective Modular Design: Cohesion &#x26; Coupling</h2>
+<p>A well-designed modular system achieves <strong>High Cohesion</strong> and <strong>Low Coupling</strong>.</p>
+<h3 id="cohesion-intra-module-functional-strength--high-is-best">Cohesion <em>(Intra-module functional strength — High is Best)</em></h3>
+<table>
+<thead>
+<tr>
+<th align="left">Type</th>
+<th align="left">Description</th>
+<th align="center">Quality</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Functional</strong></td>
+<td align="left">Every element contributes to <strong>one single, well-defined task</strong> (e.g., <code>computeTax()</code>)</td>
+<td align="center"><strong>Best</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Sequential</strong></td>
+<td align="left">Output of one part is input to the next (pipeline inside a module)</td>
+<td align="center">Good</td>
+</tr>
+<tr>
+<td align="left"><strong>Communicational</strong></td>
+<td align="left">Elements operate on the same input/output data structure</td>
+<td align="center">Good</td>
+</tr>
+<tr>
+<td align="left"><strong>Procedural</strong></td>
+<td align="left">Elements grouped only because they follow a sequence of steps</td>
+<td align="center">Moderate</td>
+</tr>
+<tr>
+<td align="left"><strong>Temporal</strong></td>
+<td align="left">Elements grouped because they run at the same time (e.g., <code>initSystem()</code>)</td>
+<td align="center">Low</td>
+</tr>
+<tr>
+<td align="left"><strong>Logical</strong></td>
+<td align="left">Logically similar tasks selected via a control flag (e.g., <code>handleAllIO()</code>)</td>
+<td align="center">Poor</td>
+</tr>
+<tr>
+<td align="left"><strong>Coincidental</strong></td>
+<td align="left">Unrelated elements thrown together arbitrarily</td>
+<td align="center"><strong>Worst</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="coupling-inter-module-dependency--low-is-best">Coupling <em>(Inter-module dependency — Low is Best)</em></h3>
+<table>
+<thead>
+<tr>
+<th align="left">Type</th>
+<th align="left">Description</th>
+<th align="center">Quality</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Data Coupling</strong></td>
+<td align="left">Modules share only necessary <strong>simple data parameters</strong></td>
+<td align="center"><strong>Best (Lowest)</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Stamp Coupling</strong></td>
+<td align="left">Modules pass an entire composite struct/object when only part is needed</td>
+<td align="center">Good</td>
+</tr>
+<tr>
+<td align="left"><strong>Control Coupling</strong></td>
+<td align="left">One module passes a <strong>control flag</strong> dictating the other’s execution flow</td>
+<td align="center">Moderate</td>
+</tr>
+<tr>
+<td align="left"><strong>External Coupling</strong></td>
+<td align="left">Modules depend on shared external hardware/protocol/file format</td>
+<td align="center">Poor</td>
+</tr>
+<tr>
+<td align="left"><strong>Common Coupling</strong></td>
+<td align="left">Multiple modules read/write <strong>shared global data</strong></td>
+<td align="center">Very Poor</td>
+</tr>
+<tr>
+<td align="left"><strong>Content Coupling</strong></td>
+<td align="left">One module directly modifies/branches into the internals of another</td>
+<td align="center"><strong>Worst (Highest)</strong></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="3-data-architectural--procedural-design">3. Data, Architectural &#x26; Procedural Design</h2>
+<h3 id="1-data-design">1. Data Design</h3>
+<p>Transforms analysis-phase <strong>Data Dictionary</strong> and <strong>ER models</strong> into concrete data structures (arrays, trees, hash tables) and normalized database schemas, enforcing encapsulation and controlled access.</p>
+<h3 id="2-architectural-design">2. Architectural Design</h3>
+<p>Defines the high-level system structure, components, and their interactions:</p>
+<ul>
+<li><strong>Common Architectural Styles</strong>:
+<ul>
+<li><strong>Layered Architecture</strong>: Stack of layers (UI <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> Business Logic <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> Data Access) where each layer serves the one above.</li>
+<li><strong>Client–Server</strong>: Clients request services from centralized servers over a network.</li>
+<li><strong>Pipe-and-Filter</strong>: Data streams pass sequentially through independent transformation filters.</li>
+<li><strong>Model–View–Controller (MVC)</strong>: Separates data (<em>Model</em>), presentation (<em>View</em>), and input logic (<em>Controller</em>).</li>
+</ul>
+</li>
+<li><strong>Structured Design (DFD <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> Structure Chart)</strong>:
+<ul>
+<li><strong>Transform Mapping</strong>: Used when data flows sequentially (<em>Input <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> Transform <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> Output</em>).</li>
+<li><strong>Transaction Mapping</strong>: Used when a single input (<em>Transaction Center</em>) dispatches control to one of many action branches.</li>
+</ul>
+</li>
+</ul>
+<h3 id="3-procedural-component-level-design">3. Procedural (Component-Level) Design</h3>
+<p>Specifies the internal algorithmic logic of each module after architecture is fixed, using:</p>
+<ul>
+<li><strong>Structured Programming</strong>: Every algorithm is built from only <strong>Sequence</strong>, <strong>Selection (<code>if-else</code>, <code>switch</code>)</strong>, and <strong>Iteration (<code>for</code>, <code>while</code>)</strong>—eliminating unstructured <code>goto</code>.</li>
+<li><strong>Tools</strong>: <strong>Flowcharts</strong> (graphical control flow), <strong>Decision Tables</strong> (multi-condition rules), and <strong>PDL (Program Design Language / Pseudocode)</strong>.</li>
+</ul>
+<hr>
+<h2 id="4-software-design-documentation-ieee-1016-sdd">4. Software Design Documentation (IEEE 1016 SDD)</h2>
+<p>The <strong>Software Design Description (SDD)</strong> is the formal blueprint used by developers, testers, and maintainers.</p>
+<p><strong>Standard Sections of an SDD</strong>:</p>
+<ol>
+<li><strong>Introduction</strong>: Purpose, scope, definitions, references.</li>
+<li><strong>Architectural Design</strong>: System decomposition, structure charts, architectural style, and rationale.</li>
+<li><strong>Data Design</strong>: Data structures, ER/database schemas, and data dictionary mappings.</li>
+<li><strong>Component &#x26; Interface Design</strong>: Module-level APIs, parameters, pre/post-conditions, and external UI/hardware interfaces.</li>
+<li><strong>Procedural Details</strong>: PDL/pseudocode, algorithms, and error handling for complex modules.</li>
+<li><strong>Requirements Traceability Matrix (RTM)</strong>: Maps every SRS requirement ID to its corresponding design module(s).</li>
+</ol>
+<hr>
+<h2 id="important-rtu-exam-questions">Important RTU Exam Questions</h2>
+<ol>
+<li>Explain <strong>Software Design Fundamentals</strong> (Abstraction, Refinement, Modularity, Information Hiding, Fan-in, Fan-out).</li>
+<li>Define <strong>Cohesion and Coupling</strong>. List all types of cohesion and coupling in order from best to worst. Why is <em>“High Cohesion, Low Coupling”</em> ideal?</li>
+<li>Explain <strong>Data, Architectural, and Procedural Design</strong> in detail.</li>
+<li>Compare <strong>Transform Mapping</strong> and <strong>Transaction Mapping</strong> in Structured Design.</li>
+<li>What is a <strong>Software Design Document (SDD)</strong>? Explain its purpose and key sections (IEEE 1016).</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-3/se/3-unit-3-requirement-analysis/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 3: Requirement Analysis &amp; Structured Modeling</span> </a> <a href="/notes/sem-3/se/5-unit-5-object-oriented-analysis/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 5: Object Oriented Analysis</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-software-design-fundamentals" class="toc-link depth-2" data-toc-slug="1-software-design-fundamentals"> 1. Software Design Fundamentals </a> </li><li> <a href="#core-design-concepts" class="toc-link depth-3" data-toc-slug="core-design-concepts"> Core Design Concepts </a> </li><li> <a href="#2-effective-modular-design-cohesion--coupling" class="toc-link depth-2" data-toc-slug="2-effective-modular-design-cohesion--coupling"> 2. Effective Modular Design: Cohesion &amp; Coupling </a> </li><li> <a href="#cohesion-intra-module-functional-strength--high-is-best" class="toc-link depth-3" data-toc-slug="cohesion-intra-module-functional-strength--high-is-best"> Cohesion (Intra-module functional strength — High is Best) </a> </li><li> <a href="#coupling-inter-module-dependency--low-is-best" class="toc-link depth-3" data-toc-slug="coupling-inter-module-dependency--low-is-best"> Coupling (Inter-module dependency — Low is Best) </a> </li><li> <a href="#3-data-architectural--procedural-design" class="toc-link depth-2" data-toc-slug="3-data-architectural--procedural-design"> 3. Data, Architectural &amp; Procedural Design </a> </li><li> <a href="#1-data-design" class="toc-link depth-3" data-toc-slug="1-data-design"> 1. Data Design </a> </li><li> <a href="#2-architectural-design" class="toc-link depth-3" data-toc-slug="2-architectural-design"> 2. Architectural Design </a> </li><li> <a href="#3-procedural-component-level-design" class="toc-link depth-3" data-toc-slug="3-procedural-component-level-design"> 3. Procedural (Component-Level) Design </a> </li><li> <a href="#4-software-design-documentation-ieee-1016-sdd" class="toc-link depth-2" data-toc-slug="4-software-design-documentation-ieee-1016-sdd"> 4. Software Design Documentation (IEEE 1016 SDD) </a> </li><li> <a href="#important-rtu-exam-questions" class="toc-link depth-2" data-toc-slug="important-rtu-exam-questions"> Important RTU Exam Questions </a> </li> </ul> </aside> </div> </main> <script>
     (function () {
       // Mobile unit drawer toggle
       const mobileToggle = document.getElementById('mobile-unit-toggle');
