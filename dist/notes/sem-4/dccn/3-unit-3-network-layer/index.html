@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 3: Network Layer - Data Communication and Computer Networks | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/dccn/3-unit-3-network-layer/"><meta name="description" content="Comprehensive RTU notes for Unit 3: Network Layer (Data Communication and Computer Networks)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 3: Network Layer - Data Communication and Computer Networks | RTU Notes"><meta property="og:description" content="Comprehensive RTU notes for Unit 3: Network Layer (Data Communication and Computer Networks)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/dccn/3-unit-3-network-layer/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 3: Network Layer - Data Communication and Computer Networks | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/dccn/3-unit-3-network-layer/"><meta name="description" content="Complete RTU 4th Sem (4CS4-07) DCCN Unit 3 notes: Network Layer Design Issues, IPv4 &#38; IPv6, Address Mapping (ARP &#38; RARP), Routing Algorithms (Unicast, Multicast, Broadcast), Congestion Control, Quality of Service (QoS), and Internetworking."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 3: Network Layer - Data Communication and Computer Networks | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem (4CS4-07) DCCN Unit 3 notes: Network Layer Design Issues, IPv4 &#38; IPv6, Address Mapping (ARP &#38; RARP), Routing Algorithms (Unicast, Multicast, Broadcast), Congestion Control, Quality of Service (QoS), and Internetworking."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/dccn/3-unit-3-network-layer/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
 <link rel="stylesheet" href="/_astro/_unit_.BFqTbQtk.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
@@ -13,13 +13,195 @@ Contact Me
 &gt;
 </span><a class="breadcrumb-item" href="/notes/sem-4/dccn/"> DCCN </a><span class="breadcrumb-sep" aria-hidden="true">
 &gt;
-</span><span class="breadcrumb-item active">Unit 3</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> DCCN Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">DCCN · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-4/dccn/1-unit-1-introductory-concepts/" class="unit-nav-link "> Unit 1: Introductory Concepts </a> </li><li> <a href="/notes/sem-4/dccn/2-unit-2-data-link-layer/" class="unit-nav-link "> Unit 2: Data Link Layer </a> </li><li> <a href="/notes/sem-4/dccn/3-unit-3-network-layer/" class="unit-nav-link active"> Unit 3: Network Layer </a> </li><li> <a href="/notes/sem-4/dccn/4-unit-4-transport-layer/" class="unit-nav-link "> Unit 4: Transport Layer </a> </li><li> <a href="/notes/sem-4/dccn/5-unit-5-application-layer/" class="unit-nav-link "> Unit 5: Application Layer </a> </li><li> <a href="/notes/sem-4/dccn/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">DCCN · Sem 4</span> <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span> </div> <h1>Unit 3: Network Layer</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 1 min read</span> <span>Updated: 2026-12-21</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</span><span class="breadcrumb-item active">Unit 3</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> DCCN Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">DCCN · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-4/dccn/1-unit-1-introductory-concepts/" class="unit-nav-link "> Unit 1: Introductory Concepts &amp; Physical Layer </a> </li><li> <a href="/notes/sem-4/dccn/2-unit-2-data-link-layer/" class="unit-nav-link "> Unit 2: Data Link Layer </a> </li><li> <a href="/notes/sem-4/dccn/3-unit-3-network-layer/" class="unit-nav-link active"> Unit 3: Network Layer </a> </li><li> <a href="/notes/sem-4/dccn/4-unit-4-transport-layer/" class="unit-nav-link "> Unit 4: Transport Layer </a> </li><li> <a href="/notes/sem-4/dccn/5-unit-5-application-layer/" class="unit-nav-link "> Unit 5: Application Layer </a> </li><li> <a href="/notes/sem-4/dccn/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">DCCN · Sem 4</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 3: Network Layer</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 6 min read</span> <span>Updated: 2026-12-23</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
 </button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Data+Communication+and+Computer+Networks&entry.1753262571=Unit+3%3A+Network+Layer&entry.616813986=2nd+Year+%28Semester+4%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
-</a> </div> </div>  </header> <div class="prose" id="article-prose">  <h2 id="overview">Overview</h2>
-<p>Detailed GeeksforGeeks-style notes for <strong>Unit 3: Network Layer</strong> in <strong>Data Communication and Computer Networks</strong> are being prepared and organized topic-by-topic.</p>
-<blockquote>
-<p><strong>Want to contribute or request this unit first?</strong> Use the <strong>Request / Contribute</strong> link in the top bar or footer to let us know!</p>
-</blockquote>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-4/dccn/2-unit-2-data-link-layer/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 2: Data Link Layer</span> </a> <a href="/notes/sem-4/dccn/4-unit-4-transport-layer/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 4: Transport Layer</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#overview" class="toc-link depth-2" data-toc-slug="overview"> Overview </a> </li> </ul> </aside> </div> </main> <script>
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">Network Layer Design Issues</span><span class="topic-chip">IPv4, Subnetting &amp; IPv6</span><span class="topic-chip">Address Mapping (ARP &amp; RARP)</span><span class="topic-chip">Unicast, Multicast &amp; Broadcast Routing</span><span class="topic-chip">Congestion Control &amp; QoS</span><span class="topic-chip">Internetworking &amp; Fragmentation</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-network-layer-design-issues">1. Network Layer Design Issues</h2>
+<p>The <strong>Network Layer</strong> is responsible for <strong>host-to-host</strong> (source-to-destination) delivery of packets across multiple interconnected networks.</p>
+<h3 id="key-design-issues">Key Design Issues</h3>
+<ol>
+<li><strong>Store-and-Forward Packet Switching</strong>: A router receives a complete packet, verifies it, and forwards it on the next outgoing link based on its routing table.</li>
+<li><strong>Services Provided to Transport Layer</strong>:
+<ul>
+<li><strong>Connectionless Service (Datagram Network)</strong>: Each packet carries the full destination IP address and is routed independently; packets may arrive out of order (e.g., <strong>IP</strong>).</li>
+<li><strong>Connection-Oriented Service (Virtual-Circuit Network)</strong>: A fixed path (VC) is established before data transfer, and packets carry a short VC identifier (e.g., <strong>MPLS / ATM</strong>).</li>
+</ul>
+</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th align="left">Feature</th>
+<th align="left">Datagram (Connectionless)</th>
+<th align="left">Virtual Circuit (Connection-Oriented)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Connection Setup</strong></td>
+<td align="left">Not required</td>
+<td align="left">Required before data transfer</td>
+</tr>
+<tr>
+<td align="left"><strong>Addressing</strong></td>
+<td align="left">Full source &#x26; destination address in every packet</td>
+<td align="left">Short VC label per packet</td>
+</tr>
+<tr>
+<td align="left"><strong>Packet Ordering</strong></td>
+<td align="left">May arrive out of order</td>
+<td align="left">Always arrives in order</td>
+</tr>
+<tr>
+<td align="left"><strong>Router Failure Impact</strong></td>
+<td align="left">Packets easily reroute around failed router</td>
+<td align="left">All VCs through failed router break</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="2-ipv4-and-ipv6">2. IPv4 and IPv6</h2>
+<h3 id="ipv4-internet-protocol-version-4">IPv4 (Internet Protocol Version 4)</h3>
+<ul>
+<li><strong>32-bit address</strong> written in dotted-decimal notation (e.g., <code>192.168.1.1</code>), supporting <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∼</mo><mn>4.3</mn><mo>×</mo><msup><mn>10</mn><mn>9</mn></msup></mrow><annotation encoding="application/x-tex">\sim 4.3 \times 10^9</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">∼</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4.3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">9</span></span></span></span></span></span></span></span></span></span></span> addresses.</li>
+<li><strong>Classful Addressing</strong>:
+<ul>
+<li><strong>Class A</strong> (<code>0...</code>, <code>/8</code>): <code>1.0.0.0 – 126.255.255.255</code> (Large networks)</li>
+<li><strong>Class B</strong> (<code>10...</code>, <code>/16</code>): <code>128.0.0.0 – 191.255.255.255</code> (Medium networks)</li>
+<li><strong>Class C</strong> (<code>110...</code>, <code>/24</code>): <code>192.0.0.0 – 223.255.255.255</code> (Small LANs)</li>
+<li><strong>Class D</strong> (<code>1110...</code>): Multicast; <strong>Class E</strong> (<code>1111...</code>): Experimental.</li>
+</ul>
+</li>
+<li><strong>Subnetting &#x26; CIDR</strong>: <strong>Classless Inter-Domain Routing (CIDR)</strong> uses variable-length subnet masks (<code>a.b.c.d/n</code>) to eliminate address wastage.</li>
+<li><strong>Key IPv4 Header Fields (20–60 bytes)</strong>: Version, IHL, Total Length, Identification/Flags/Fragment Offset, <strong>TTL (Time to Live)</strong>, Protocol, Header Checksum, Source &#x26; Destination IP.</li>
+</ul>
+<h3 id="ipv6-internet-protocol-version-6">IPv6 (Internet Protocol Version 6)</h3>
+<ul>
+<li><strong>128-bit address</strong> written in 8 groups of 4 hex digits (e.g., <code>2001:0db8:85a3::8a2e:0370:7334</code>), solving IPv4 address exhaustion.</li>
+<li><strong>Fixed 40-byte header</strong>: Removes header checksum and router-level fragmentation for faster forwarding.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th align="left">Feature</th>
+<th align="left">IPv4</th>
+<th align="left">IPv6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Address Size</strong></td>
+<td align="left">32-bit (Dotted Decimal)</td>
+<td align="left">128-bit (Hexadecimal)</td>
+</tr>
+<tr>
+<td align="left"><strong>Header Length</strong></td>
+<td align="left">Variable (20–60 bytes)</td>
+<td align="left">Fixed (40 bytes)</td>
+</tr>
+<tr>
+<td align="left"><strong>Fragmentation</strong></td>
+<td align="left">At sender and intermediate routers</td>
+<td align="left"><strong>Sender only</strong> (Path MTU Discovery)</td>
+</tr>
+<tr>
+<td align="left"><strong>Security (IPsec)</strong></td>
+<td align="left">Optional</td>
+<td align="left">Built-in support</td>
+</tr>
+<tr>
+<td align="left"><strong>Broadcast</strong></td>
+<td align="left">Supported</td>
+<td align="left">Replaced by <strong>Multicast / Anycast</strong></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="3-address-mapping-arp--rarp">3. Address Mapping: ARP &#x26; RARP</h2>
+<p><em>(Note: Listed as <code>ARQ, RARQ</code> in some printed syllabus copies, referring to <strong>ARP</strong> and <strong>RARP</strong>.)</em></p>
+<ol>
+<li><strong>ARP (Address Resolution Protocol)</strong>:
+<ul>
+<li>Maps a known <strong>32-bit IP address</strong> to its unknown <strong>48-bit MAC (physical) address</strong> on the same LAN.</li>
+<li><strong>Working</strong>: Host broadcasts an <strong>ARP Request</strong> (<em>“Who has IP X?”</em>); the matching host replies with a unicast <strong>ARP Reply</strong> containing its MAC address, which is cached in the <strong>ARP Table</strong>.</li>
+</ul>
+</li>
+<li><strong>RARP (Reverse ARP)</strong>:
+<ul>
+<li>Maps a known <strong>MAC address</strong> to an <strong>IP address</strong> (used by diskless workstations at boot). Replaced in modern networks by <strong>BOOTP</strong> and <strong>DHCP</strong>.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="4-routing-algorithms-unicast-multicast--broadcast">4. Routing Algorithms (Unicast, Multicast &#x26; Broadcast)</h2>
+<ul>
+<li><strong>Optimality Principle</strong>: If router <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi></mrow><annotation encoding="application/x-tex">J</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0962em;">J</span></span></span></span> lies on the optimal path from <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi></mrow><annotation encoding="application/x-tex">I</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span></span></span></span> to <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi></mrow><annotation encoding="application/x-tex">K</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">K</span></span></span></span>, then the optimal path from <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi></mrow><annotation encoding="application/x-tex">J</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0962em;">J</span></span></span></span> to <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi></mrow><annotation encoding="application/x-tex">K</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">K</span></span></span></span> also follows the same route (forming a <strong>Sink Tree</strong>).</li>
+</ul>
+<h3 id="1-unicast-routing-protocols">1. Unicast Routing Protocols</h3>
+<ul>
+<li><strong>Distance Vector Routing (Bellman–Ford / RIP)</strong>:
+<ul>
+<li>Each router maintains a table of shortest distances to every destination and periodically shares it with <strong>immediate neighbors</strong> only.</li>
+<li><em>Drawback</em>: Slow convergence and <strong>Count-to-Infinity</strong> problem (mitigated via Split Horizon &#x26; Poison Reverse).</li>
+</ul>
+</li>
+<li><strong>Link-State Routing (Dijkstra’s Algorithm / OSPF)</strong>:
+<ul>
+<li>Every router discovers its neighbors, floods <strong>Link-State Packets (LSPs)</strong> to <strong>all</strong> routers, builds a complete network topology graph, and runs <strong>Dijkstra’s Shortest Path</strong> locally. Fast convergence, no count-to-infinity.</li>
+</ul>
+</li>
+<li><strong>Path Vector / Inter-Domain Routing (BGP)</strong>: Routes between Autonomous Systems (AS) based on policies.</li>
+</ul>
+<h3 id="2-broadcast-routing">2. Broadcast Routing</h3>
+<p>Sends a packet to <strong>all</strong> hosts in the network:</p>
+<ul>
+<li><strong>Flooding</strong>: Every router forwards incoming packets on all other links (uses hop-count/sequence numbers to stop loops).</li>
+<li><strong>Reverse Path Forwarding (RPF)</strong>: Router forwards a broadcast packet <strong>only if</strong> it arrived on the interface used to reach the <em>source</em> (prevents duplicates without needing a global tree).</li>
+<li><strong>Spanning Tree</strong>: Uses a loop-free spanning tree covering all nodes.</li>
+</ul>
+<h3 id="3-multicast-routing">3. Multicast Routing</h3>
+<p>Sends packets to a <strong>specific group</strong> of hosts (Class D IP) using <strong>IGMP</strong> for group membership and <strong>pruned spanning trees</strong> (e.g., <strong>DVMRP</strong>, <strong>MOSPF</strong>, <strong>PIM</strong>) so branches with no group members receive no traffic.</p>
+<hr>
+<h2 id="5-congestion-control--quality-of-service-qos">5. Congestion Control &#x26; Quality of Service (QoS)</h2>
+<h3 id="congestion-control">Congestion Control</h3>
+<p><strong>Congestion</strong> occurs when too many packets enter the subnet, causing router queues to overflow and throughput to collapse.</p>
+<ul>
+<li><strong>Open-Loop (Prevention)</strong>: Good traffic shaping, admission control, and retransmission policies.</li>
+<li><strong>Closed-Loop (Feedback)</strong>:
+<ul>
+<li><em>Choke Packets</em>: Congested router sends an explicit warning packet back to the source to slow down.</li>
+<li><em>Random Early Detection (RED)</em>: Drops packets probabilistically <em>before</em> queues fill completely.</li>
+<li><em>Load Shedding</em>: Drops lower-priority packets when overloaded.</li>
+</ul>
+</li>
+</ul>
+<h3 id="quality-of-service-qos">Quality of Service (QoS)</h3>
+<p>QoS is defined by four parameters: <strong>Reliability</strong>, <strong>Delay</strong>, <strong>Jitter</strong> (delay variation), and <strong>Bandwidth</strong>.</p>
+<ul>
+<li><strong>Traffic Shaping</strong>:
+<ul>
+<li><strong>Leaky Bucket</strong>: Smooths bursty traffic into a <strong>constant output rate</strong> (drops overflow).</li>
+<li><strong>Token Bucket</strong>: Allows <strong>controlled bursts</strong> up to bucket capacity when tokens accumulate.</li>
+</ul>
+</li>
+<li><strong>QoS Architectures</strong>: <strong>IntServ</strong> (per-flow resource reservation via <strong>RSVP</strong>) vs. <strong>DiffServ</strong> (scalable class-based priority via DSCP bits).</li>
+</ul>
+<hr>
+<h2 id="6-internetworking">6. Internetworking</h2>
+<p><strong>Internetworking</strong> connects heterogeneous networks (e.g., Ethernet, Wi-Fi, WAN links) using <strong>Routers</strong> and <strong>Gateways</strong>.</p>
+<ul>
+<li><strong>Fragmentation</strong>: When a packet exceeds a link’s <strong>MTU (Maximum Transmission Unit)</strong>, the router splits it into smaller fragments using <code>Identification</code>, <code>MF</code> (More Fragments), and <code>Fragment Offset</code> fields; reassembly happens at the <strong>final destination</strong>.</li>
+<li><strong>Tunneling</strong>: Connects two similar networks across an incompatible intermediate network by encapsulating the original packet inside the intermediate network’s packet (e.g., IPv6-in-IPv4).</li>
+</ul>
+<hr>
+<h2 id="7-rtu-exam-important-questions-unit-3">7. RTU Exam Important Questions (Unit 3)</h2>
+<ol>
+<li>Compare <strong>Datagram</strong> and <strong>Virtual-Circuit</strong> networks.</li>
+<li>Explain <strong>IPv4 Classful Addressing, CIDR</strong>, and compare <strong>IPv4 vs. IPv6</strong>.</li>
+<li>Explain <strong>ARP</strong> and <strong>RARP</strong> with packet flow.</li>
+<li>Compare <strong>Distance Vector (Bellman–Ford)</strong> and <strong>Link-State (Dijkstra / OSPF)</strong> routing. Explain the <strong>Count-to-Infinity</strong> problem.</li>
+<li>Explain <strong>Reverse Path Forwarding (RPF)</strong> for Broadcast and <strong>Multicast Routing</strong>.</li>
+<li>Explain <strong>Congestion Control</strong> and <strong>Traffic Shaping</strong> (<strong>Leaky Bucket vs. Token Bucket</strong>).</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-4/dccn/2-unit-2-data-link-layer/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 2: Data Link Layer</span> </a> <a href="/notes/sem-4/dccn/4-unit-4-transport-layer/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 4: Transport Layer</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-network-layer-design-issues" class="toc-link depth-2" data-toc-slug="1-network-layer-design-issues"> 1. Network Layer Design Issues </a> </li><li> <a href="#key-design-issues" class="toc-link depth-3" data-toc-slug="key-design-issues"> Key Design Issues </a> </li><li> <a href="#2-ipv4-and-ipv6" class="toc-link depth-2" data-toc-slug="2-ipv4-and-ipv6"> 2. IPv4 and IPv6 </a> </li><li> <a href="#ipv4-internet-protocol-version-4" class="toc-link depth-3" data-toc-slug="ipv4-internet-protocol-version-4"> IPv4 (Internet Protocol Version 4) </a> </li><li> <a href="#ipv6-internet-protocol-version-6" class="toc-link depth-3" data-toc-slug="ipv6-internet-protocol-version-6"> IPv6 (Internet Protocol Version 6) </a> </li><li> <a href="#3-address-mapping-arp--rarp" class="toc-link depth-2" data-toc-slug="3-address-mapping-arp--rarp"> 3. Address Mapping: ARP &amp; RARP </a> </li><li> <a href="#4-routing-algorithms-unicast-multicast--broadcast" class="toc-link depth-2" data-toc-slug="4-routing-algorithms-unicast-multicast--broadcast"> 4. Routing Algorithms (Unicast, Multicast &amp; Broadcast) </a> </li><li> <a href="#1-unicast-routing-protocols" class="toc-link depth-3" data-toc-slug="1-unicast-routing-protocols"> 1. Unicast Routing Protocols </a> </li><li> <a href="#2-broadcast-routing" class="toc-link depth-3" data-toc-slug="2-broadcast-routing"> 2. Broadcast Routing </a> </li><li> <a href="#3-multicast-routing" class="toc-link depth-3" data-toc-slug="3-multicast-routing"> 3. Multicast Routing </a> </li><li> <a href="#5-congestion-control--quality-of-service-qos" class="toc-link depth-2" data-toc-slug="5-congestion-control--quality-of-service-qos"> 5. Congestion Control &amp; Quality of Service (QoS) </a> </li><li> <a href="#congestion-control" class="toc-link depth-3" data-toc-slug="congestion-control"> Congestion Control </a> </li><li> <a href="#quality-of-service-qos" class="toc-link depth-3" data-toc-slug="quality-of-service-qos"> Quality of Service (QoS) </a> </li><li> <a href="#6-internetworking" class="toc-link depth-2" data-toc-slug="6-internetworking"> 6. Internetworking </a> </li><li> <a href="#7-rtu-exam-important-questions-unit-3" class="toc-link depth-2" data-toc-slug="7-rtu-exam-important-questions-unit-3"> 7. RTU Exam Important Questions (Unit 3) </a> </li> </ul> </aside> </div> </main> <script>
     (function () {
       // Mobile unit drawer toggle
       const mobileToggle = document.getElementById('mobile-unit-toggle');
