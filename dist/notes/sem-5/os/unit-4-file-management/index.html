@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 4: File management - Operating System | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-5/os/unit-4-file-management/"><meta name="description" content="Comprehensive RTU notes for Unit 4: File management (Operating System)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 4: File management - Operating System | RTU Notes"><meta property="og:description" content="Comprehensive RTU notes for Unit 4: File management (Operating System)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-5/os/unit-4-file-management/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 4: File Management - Operating System | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-5/os/unit-4-file-management/"><meta name="description" content="Complete RTU B.Tech (5IT4-03) Operating System Unit 4 notes: File Concept, Attributes, Types &#38; Structures, Directory Structures (Single, Two-Level, Tree, Acyclic &#38; General Graph), File Allocation &#38; Case Studies (FAT, UNIX inode), Access Methods &#38; Access Matrix (ACL &#38; Capabilities), File Security, and User Authentication."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 4: File Management - Operating System | RTU Notes"><meta property="og:description" content="Complete RTU B.Tech (5IT4-03) Operating System Unit 4 notes: File Concept, Attributes, Types &#38; Structures, Directory Structures (Single, Two-Level, Tree, Acyclic &#38; General Graph), File Allocation &#38; Case Studies (FAT, UNIX inode), Access Methods &#38; Access Matrix (ACL &#38; Capabilities), File Security, and User Authentication."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-5/os/unit-4-file-management/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
 <link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
@@ -13,13 +13,112 @@ Contact Me
 &gt;
 </span><a class="breadcrumb-item" href="/notes/sem-5/os/"> OS </a><span class="breadcrumb-sep" aria-hidden="true">
 &gt;
-</span><span class="breadcrumb-item active">Unit 4</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> OS Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">OS · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-5/os/unit-1-processor-management/" class="unit-nav-link "> Unit 1: Processor Management </a> </li><li> <a href="/notes/sem-5/os/unit-2-deadlock-and-device-management/" class="unit-nav-link "> Unit 2: Deadlock and Device Management </a> </li><li> <a href="/notes/sem-5/os/unit-3-memory-management/" class="unit-nav-link "> Unit 3: Memory Management </a> </li><li> <a href="/notes/sem-5/os/unit-4-file-management/" class="unit-nav-link active"> Unit 4: File management </a> </li><li> <a href="/notes/sem-5/os/unit-5-unix-and-linux-operating-systems/" class="unit-nav-link "> Unit 5: UNIX and Linux operating systems </a> </li><li> <a href="/notes/sem-5/os/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">OS · Sem 5</span> <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span> </div> <h1>Unit 4: File management</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 1 min read</span> <span>Updated: 2026-12-21</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
-</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Operating+System&entry.1753262571=Unit+4%3A+File+management&entry.616813986=3rd+Year+%28Semester+5%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
-</a> </div> </div>  </header> <div class="prose" id="article-prose">  <h2 id="overview">Overview</h2>
-<p>Detailed GeeksforGeeks-style notes for <strong>Unit 4: File management</strong> in <strong>Operating System</strong> are being prepared and organized topic-by-topic.</p>
-<blockquote>
-<p><strong>Want to contribute or request this unit first?</strong> Use the <strong>Request / Contribute</strong> link in the top bar or footer to let us know!</p>
-</blockquote>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-5/os/unit-3-memory-management/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 3: Memory Management</span> </a> <a href="/notes/sem-5/os/unit-5-unix-and-linux-operating-systems/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 5: UNIX and Linux operating systems</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#overview" class="toc-link depth-2" data-toc-slug="overview"> Overview </a> </li> </ul> </aside> </div> </main> <script>
+</span><span class="breadcrumb-item active">Unit 4</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> OS Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">OS · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-5/os/unit-1-processor-management/" class="unit-nav-link "> Unit 1: Processor Management </a> </li><li> <a href="/notes/sem-5/os/unit-2-deadlock-and-device-management/" class="unit-nav-link "> Unit 2: Deadlock and Device Management </a> </li><li> <a href="/notes/sem-5/os/unit-3-memory-management/" class="unit-nav-link "> Unit 3: Memory Management </a> </li><li> <a href="/notes/sem-5/os/unit-4-file-management/" class="unit-nav-link active"> Unit 4: File Management </a> </li><li> <a href="/notes/sem-5/os/unit-5-unix-and-linux-operating-systems/" class="unit-nav-link "> Unit 5: UNIX and Linux operating systems </a> </li><li> <a href="/notes/sem-5/os/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">OS · Sem 5</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 4: File Management</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 4 min read</span> <span>Updated: 2026-12-24</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Operating+System&entry.1753262571=Unit+4%3A+File+Management&entry.616813986=3rd+Year+%28Semester+5%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">File Concept, Operations, Types &amp; Structures</span><span class="topic-chip">Directory Structures &amp; Case Studies (FAT, UNIX inode)</span><span class="topic-chip">File Access Methods &amp; Access Matrix</span><span class="topic-chip">File Security &amp; User Authentication</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-file-concept-types--structures">1. File Concept, Types &#x26; Structures</h2>
+<p>A <strong>file</strong> is a named, logical collection of related information recorded on secondary storage (non-volatile). The OS abstracts physical disk sectors into a uniform logical storage unit.</p>
+<h3 id="file-attributes--operations">File Attributes &#x26; Operations</h3>
+<ul>
+<li><strong>Attributes</strong>: Name, Identifier (unique inode/number), Type, Location (pointer to disk blocks), Size, Protection (permissions), and Timestamps / Owner ID.</li>
+<li><strong>Basic Operations</strong>: <code>create</code>, <code>open</code> (caches metadata in an <strong>Open-File Table</strong>), <code>read</code>, <code>write</code>, <code>reposition</code> (<code>lseek</code>), <code>delete</code>, and <code>truncate</code>.</li>
+</ul>
+<h3 id="file-types--internal-structures">File Types &#x26; Internal Structures</h3>
+<ul>
+<li><strong>Common Types</strong>: Text (<code>.txt</code>), Source code (<code>.c</code>, <code>.py</code>), Object (<code>.o</code>), Executable (<code>.exe</code>, ELF), Archive (<code>.zip</code>, <code>.tar</code>), Multimedia (<code>.png</code>, <code>.mp4</code>). Identified via file extensions or <strong>magic numbers</strong> in headers.</li>
+<li><strong>Internal File Structures</strong>:
+<ol>
+<li><strong>Unstructured Byte Stream</strong>: OS sees a sequence of bytes (e.g., UNIX, Windows); applications interpret structure.</li>
+<li><strong>Fixed-Length Records</strong>: File is an array of equal-sized records (easy random access).</li>
+<li><strong>Variable-Length / Tree-Structured Records</strong>: Records vary in size and are indexed by a key field (used in databases/mainframes).</li>
+</ol>
+</li>
+</ul>
+<hr>
+<h2 id="2-directory-structures--case-studies">2. Directory Structures &#x26; Case Studies</h2>
+<p>A <strong>directory</strong> acts as a symbol table translating human-readable file names into their file-system entries (inodes/cluster numbers).</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Directory Structure</th>
+<th align="left">Key Feature</th>
+<th align="left">Pros &#x26; Cons</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Single-Level</strong></td>
+<td align="left">All files in one root directory</td>
+<td align="left">Simple; <strong>naming collisions</strong>, no grouping</td>
+</tr>
+<tr>
+<td align="left"><strong>Two-Level</strong></td>
+<td align="left">Master File Directory (MFD) <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> User File Directory (UFD)</td>
+<td align="left">Isolates users; still no subdirectories</td>
+</tr>
+<tr>
+<td align="left"><strong>Tree-Structured</strong></td>
+<td align="left">Arbitrary hierarchy of subdirectories; <strong>Absolute</strong> vs <strong>Relative</strong> paths</td>
+<td align="left">Clean organization; no file sharing</td>
+</tr>
+<tr>
+<td align="left"><strong>Acyclic-Graph</strong></td>
+<td align="left">Allows shared files/dirs via <strong>Hard Links</strong> (reference count) &#x26; <strong>Symbolic Links</strong></td>
+<td align="left">Enables sharing; must handle <strong>dangling pointers</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>General Graph</strong></td>
+<td align="left">Permits cycles</td>
+<td align="left">Flexible; requires <strong>garbage collection</strong> to reclaim space</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="file-allocation--case-studies">File Allocation &#x26; Case Studies</h3>
+<ol>
+<li><strong>Contiguous Allocation</strong>: Files occupy consecutive blocks (fast sequential &#x26; direct access, suffers from external fragmentation).</li>
+<li><strong>Linked Allocation &#x26; MS-DOS FAT Case Study</strong>: Each block points to the next; <strong>FAT (File Allocation Table)</strong> stores all block links in a dedicated table at the start of the partition, enabling fast random access in RAM without reading data blocks.</li>
+<li><strong>Indexed Allocation &#x26; UNIX <code>inode</code> Case Study</strong>: Each file has an <strong>index node (<code>inode</code>)</strong> storing metadata + block pointers:
+<ul>
+<li><strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn></mrow><annotation encoding="application/x-tex">12</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">12</span></span></span></span> Direct Pointers</strong> (fast access for small files)</li>
+<li><strong>Single, Double, and Triple Indirect Pointers</strong> (scales to multi-GB/TB files without wasting space for small files).</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="3-access-methods--access-matrices">3. Access Methods &#x26; Access Matrices</h2>
+<h3 id="file-access-methods">File Access Methods</h3>
+<ol>
+<li><strong>Sequential Access</strong>: Read/written in order from start to end (<code>read_next()</code>, <code>write_next()</code>, <code>rewind()</code>). Most common (compilers, editors).</li>
+<li><strong>Direct (Random / Relative) Access</strong>: File viewed as numbered blocks; any block <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> can be read/written directly (<code>read(n)</code>, <code>write(n)</code>) in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span> time (databases).</li>
+<li><strong>Indexed Sequential Access (ISAM)</strong>: Maintains an <strong>index</strong> of key <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> block pointers; binary-search the index, then access the target block directly.</li>
+</ol>
+<h3 id="protection-the-access-matrix">Protection: The Access Matrix</h3>
+<p>Protection is modeled as an <strong>Access Matrix</strong> where <strong>rows = protection domains</strong> (users/processes) and <strong>columns = objects</strong> (files, printers, memory segments). Entry <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo stretchy="false">[</mo><mi>i</mi><mo separator="true">,</mo><mi>j</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">A[i, j]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">A</span><span class="mopen">[</span><span class="mord mathnormal">i</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0572em;">j</span><span class="mclose">]</span></span></span></span> lists allowed rights (<code>R</code>, <code>W</code>, <code>X</code>, <code>Own</code>, plus copy flag <code>*</code>).</p>
+<ul>
+<li><strong>Implementation Approaches</strong>:
+<ol>
+<li><strong>Access Control List (ACL)</strong> <em>(Column-wise)</em>: Each object stores a list of <code>(Domain, Rights)</code> pairs. Easy to revoke per file; used in <strong>UNIX</strong> (<code>rwxr-xr-x</code> for Owner, Group, Others via <code>chmod</code>) and Windows NTFS.</li>
+<li><strong>Capability List</strong> <em>(Row-wise)</em>: Each domain/process holds a list of unforgeable <code>(Object, Rights)</code> tokens (<strong>capabilities</strong>). Fast checking without per-file lookup, harder to revoke globally.</li>
+<li><strong>Lock-Key Mechanism</strong>: Hybrid — each object has bit patterns (<em>locks</em>), and each domain has matching <em>keys</em>.</li>
+</ol>
+</li>
+</ul>
+<hr>
+<h2 id="4-file-security--user-authentication">4. File Security &#x26; User Authentication</h2>
+<p><strong>Protection</strong> guards against internal accidental/intentional misuse by authorized users, whereas <strong>Security</strong> defends the system against external attacks (confidentiality, integrity, availability).</p>
+<h3 id="file-security-mechanisms">File Security Mechanisms</h3>
+<ul>
+<li><strong>Encryption</strong>: Encrypting file contents at rest (AES) or in transit (TLS/RSA) so stolen disks remain unreadable.</li>
+<li><strong>Cryptographic Hashing &#x26; Integrity</strong>: SHA-256 checksums / digital signatures detect unauthorized tampering.</li>
+<li><strong>Backup &#x26; Principle of Least Privilege</strong>: Regular off-site backups and granting each user/process only the minimum permissions needed.</li>
+</ul>
+<h3 id="user-authentication">User Authentication</h3>
+<p>Verifies user identity before granting access, based on three factors:</p>
+<ol>
+<li><strong>Something You Know</strong>: Passwords, PINs, security questions. OSes store <strong>salted cryptographic hashes</strong> (e.g., <code>bcrypt</code>, <code>Argon2</code> in <code>/etc/shadow</code>) rather than plaintext to defeat rainbow-table attacks.</li>
+<li><strong>Something You Have</strong>: Smart cards, hardware security keys (FIDO2), OTP tokens.</li>
+<li><strong>Something You Are</strong>: Biometrics (fingerprint, iris scan, facial recognition).</li>
+</ol>
+<p>Combining two or more independent factors yields <strong>Multi-Factor Authentication (MFA)</strong>, dramatically reducing unauthorized access risk.</p>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-5/os/unit-3-memory-management/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 3: Memory Management</span> </a> <a href="/notes/sem-5/os/unit-5-unix-and-linux-operating-systems/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 5: UNIX and Linux operating systems</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-file-concept-types--structures" class="toc-link depth-2" data-toc-slug="1-file-concept-types--structures"> 1. File Concept, Types &amp; Structures </a> </li><li> <a href="#file-attributes--operations" class="toc-link depth-3" data-toc-slug="file-attributes--operations"> File Attributes &amp; Operations </a> </li><li> <a href="#file-types--internal-structures" class="toc-link depth-3" data-toc-slug="file-types--internal-structures"> File Types &amp; Internal Structures </a> </li><li> <a href="#2-directory-structures--case-studies" class="toc-link depth-2" data-toc-slug="2-directory-structures--case-studies"> 2. Directory Structures &amp; Case Studies </a> </li><li> <a href="#file-allocation--case-studies" class="toc-link depth-3" data-toc-slug="file-allocation--case-studies"> File Allocation &amp; Case Studies </a> </li><li> <a href="#3-access-methods--access-matrices" class="toc-link depth-2" data-toc-slug="3-access-methods--access-matrices"> 3. Access Methods &amp; Access Matrices </a> </li><li> <a href="#file-access-methods" class="toc-link depth-3" data-toc-slug="file-access-methods"> File Access Methods </a> </li><li> <a href="#protection-the-access-matrix" class="toc-link depth-3" data-toc-slug="protection-the-access-matrix"> Protection: The Access Matrix </a> </li><li> <a href="#4-file-security--user-authentication" class="toc-link depth-2" data-toc-slug="4-file-security--user-authentication"> 4. File Security &amp; User Authentication </a> </li><li> <a href="#file-security-mechanisms" class="toc-link depth-3" data-toc-slug="file-security-mechanisms"> File Security Mechanisms </a> </li><li> <a href="#user-authentication" class="toc-link depth-3" data-toc-slug="user-authentication"> User Authentication </a> </li> </ul> </aside> </div> </main> <script>
     (function () {
       // Mobile unit drawer toggle
       const mobileToggle = document.getElementById('mobile-unit-toggle');
