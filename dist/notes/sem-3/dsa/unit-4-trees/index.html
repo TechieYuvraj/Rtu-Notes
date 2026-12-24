@@ -1,0 +1,293 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 4: Trees - Data Structures and Algorithm | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/dsa/unit-4-trees/"><meta name="description" content="Complete RTU 3rd Sem (3CS4-05) DSA Unit 4 notes: Tree Terminology &#38; Properties, Binary Trees (Array &#38; Linked Representation), Operations &#38; Recursive Traversals (Inorder, Preorder, Postorder), Binary Search Tree (BST), AVL Tree Rotations, B-Tree, B+ Tree, and Threaded Binary Tree."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 4: Trees - Data Structures and Algorithm | RTU Notes"><meta property="og:description" content="Complete RTU 3rd Sem (3CS4-05) DSA Unit 4 notes: Tree Terminology &#38; Properties, Binary Trees (Array &#38; Linked Representation), Operations &#38; Recursive Traversals (Inorder, Preorder, Postorder), Binary Search Tree (BST), AVL Tree Rotations, B-Tree, B+ Tree, and Threaded Binary Tree."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/dsa/unit-4-trees/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+Request / Contribute
+</a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
+Contact Me
+</a> </li> </ul> <div class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation menu"> <i class="fas fa-bars"></i> </div> </div> </nav> <div class="container"> <nav class="breadcrumb" aria-label="Breadcrumb"> <a class="breadcrumb-item" href="/"> Home </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/"> Notes </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/year-2/"> 2nd Year </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/year-2/sem-3/"> Sem 3 </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/sem-3/dsa/"> DSA </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><span class="breadcrumb-item active">Unit 4</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> DSA Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">DSA · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-3/dsa/unit-1-stacks/" class="unit-nav-link "> Unit 1: Stacks </a> </li><li> <a href="/notes/sem-3/dsa/unit-2-queues/" class="unit-nav-link "> Unit 2: Queues &amp; Linked Lists </a> </li><li> <a href="/notes/sem-3/dsa/unit-3-searching-techniques/" class="unit-nav-link "> Unit 3: Searching &amp; Sorting Techniques </a> </li><li> <a href="/notes/sem-3/dsa/unit-4-trees/" class="unit-nav-link active"> Unit 4: Trees </a> </li><li> <a href="/notes/sem-3/dsa/unit-5-graphs/" class="unit-nav-link "> Unit 5: Graphs &amp; Hashing </a> </li><li> <a href="/notes/sem-3/dsa/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">DSA · Sem 3</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 4: Trees</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 5 min read</span> <span>Updated: 2026-12-23</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Data+Structures+and+Algorithm&entry.1753262571=Unit+4%3A+Trees&entry.616813986=2nd+Year+%28Semester+3%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">Tree Properties &amp; Binary Trees</span><span class="topic-chip">Array &amp; Linked Representation</span><span class="topic-chip">Binary Tree Traversals</span><span class="topic-chip">Binary Search Tree (BST)</span><span class="topic-chip">AVL, B-Tree, B+ Tree &amp; Threaded Tree</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-trees-definition--properties">1. Trees: Definition &#x26; Properties</h2>
+<p>A <strong>Tree</strong> is a non-linear, hierarchical data structure consisting of nodes connected by directed/undirected edges without cycles.</p>
+<ul>
+<li><strong>Key Terminology</strong>: Root (topmost node), Parent, Child, Siblings, Leaf/External node (degree <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn></mrow><annotation encoding="application/x-tex">0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span>), Internal node, Depth (edges from root), Height (longest path to a leaf).</li>
+<li><strong>Fundamental Properties</strong>:
+<ol>
+<li>A tree with <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span> nodes has exactly <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N - 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> edges</strong>.</li>
+<li>There is a <strong>unique path</strong> between any two nodes.</li>
+</ol>
+</li>
+</ul>
+<h3 id="binary-tree--special-types">Binary Tree &#x26; Special Types</h3>
+<p>A <strong>Binary Tree</strong> is a tree in which each node has <strong>at most <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> children</strong> (<code>left</code> and <code>right</code>).</p>
+<ul>
+<li>Max nodes at level <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> (root at level <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn></mrow><annotation encoding="application/x-tex">0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span>): <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>i</mi></msup></mrow><annotation encoding="application/x-tex">2^i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8247em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8247em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span></span></span></span></span></span></span></span></strong>.</li>
+<li>Max nodes in a binary tree of height <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi></mrow><annotation encoding="application/x-tex">h</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">h</span></span></span></span>: <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mrow><mi>h</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2^{h+1} - 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9324em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">h</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></strong>.</li>
+<li>If <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mn>0</mn></msub><mo>=</mo></mrow><annotation encoding="application/x-tex">n_0 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span></span></span></span> leaf nodes and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mn>2</mn></msub><mo>=</mo></mrow><annotation encoding="application/x-tex">n_2 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span></span></span></span> nodes with <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> children, then <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mn>0</mn></msub><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n_0 = n_2 + 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></strong>.</li>
+</ul>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Type</th>
+<th align="left">Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Strict / Full Binary Tree</strong></td>
+<td align="left">Every node has either <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn></mrow><annotation encoding="application/x-tex">0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> or <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span></strong> children</td>
+</tr>
+<tr>
+<td align="left"><strong>Complete Binary Tree</strong></td>
+<td align="left">All levels completely filled except possibly the last, which is filled <strong>left-to-right</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Perfect Binary Tree</strong></td>
+<td align="left">All internal nodes have <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> children and all leaves are at the same level</td>
+</tr>
+<tr>
+<td align="left"><strong>Skewed (Degenerate) Tree</strong></td>
+<td align="left">Every node has only <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> child (behaves like a linked list, height <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>N</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">= N - 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>)</td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+<h2 id="2-representation-of-binary-trees">2. Representation of Binary Trees</h2>
+<h3 id="a-array-sequential-representation">A. Array (Sequential) Representation</h3>
+<p>Best suited for <strong>Complete Binary Trees</strong> (like Heaps). For <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn></mrow><annotation encoding="application/x-tex">0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span>-based indexing at node <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span>:</p>
+<ul>
+<li><strong>Left Child</strong>: <code>2*i + 1</code></li>
+<li><strong>Right Child</strong>: <code>2*i + 2</code></li>
+<li><strong>Parent</strong>: <code>(i - 1) / 2</code>
+<em>(Drawback: wastes large amounts of memory for sparse or skewed trees.)</em></li>
+</ul>
+<h3 id="b-linked-list-representation">B. Linked List Representation</h3>
+<p>Each node dynamically allocates space for data and two child pointers:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="c"><code><span class="line"><span style="color:#F97583">struct</span><span style="color:#E1E4E8"> Node {</span></span>
+<span class="line"><span style="color:#F97583">    int</span><span style="color:#E1E4E8"> data;</span></span>
+<span class="line"><span style="color:#F97583">    struct</span><span style="color:#E1E4E8"> Node </span><span style="color:#F97583">*</span><span style="color:#E1E4E8">left, </span><span style="color:#F97583">*</span><span style="color:#E1E4E8">right;</span></span>
+<span class="line"><span style="color:#E1E4E8">};</span></span></code></pre>
+<hr>
+<h2 id="3-operations--recursive-binary-tree-traversals">3. Operations &#x26; Recursive Binary Tree Traversals</h2>
+<p>Common operations include <strong>Insertion</strong> (at first available level-order slot), <strong>Deletion</strong> (replace target with deepest rightmost node and delete deepest), <strong>Search</strong>, and <strong>Height/Count</strong>.</p>
+<h3 id="recursive-traversals-ononon-time-ohohoh-stack-space">Recursive Traversals (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span> Time, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(h)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">h</span><span class="mclose">)</span></span></span></span> Stack Space)</h3>
+<ol>
+<li><strong>Inorder (<code>Left -> Root -> Right</code>)</strong>: Gives <strong>sorted order</strong> in a BST.</li>
+<li><strong>Preorder (<code>Root -> Left -> Right</code>)</strong>: Used to clone/serialize a tree or generate prefix expressions.</li>
+<li><strong>Postorder (<code>Left -> Right -> Root</code>)</strong>: Used to delete/free a tree or evaluate postfix expressions.</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="c"><code><span class="line"><span style="color:#F97583">void</span><span style="color:#B392F0"> inorder</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">struct</span><span style="color:#E1E4E8"> Node</span><span style="color:#F97583">*</span><span style="color:#FFAB70"> root</span><span style="color:#E1E4E8">) {</span></span>
+<span class="line"><span style="color:#F97583">    if</span><span style="color:#E1E4E8"> (</span><span style="color:#F97583">!</span><span style="color:#E1E4E8">root) </span><span style="color:#F97583">return</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#B392F0">    inorder</span><span style="color:#E1E4E8">(root->left);</span></span>
+<span class="line"><span style="color:#B392F0">    printf</span><span style="color:#E1E4E8">(</span><span style="color:#9ECBFF">"</span><span style="color:#79B8FF">%d</span><span style="color:#9ECBFF"> "</span><span style="color:#E1E4E8">, root->data);</span></span>
+<span class="line"><span style="color:#B392F0">    inorder</span><span style="color:#E1E4E8">(root->right);</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<p><em>(A unique binary tree can be reconstructed from <strong>Inorder + Preorder</strong> or <strong>Inorder + Postorder</strong>.)</em></p>
+<hr>
+<h2 id="4-binary-search-tree-bst">4. Binary Search Tree (BST)</h2>
+<p>A <strong>BST</strong> is a binary tree satisfying the <strong>ordering property</strong> at every node:</p>
+<ul>
+<li>All keys in <code>root->left</code> are <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&#x3C;</mo><mtext>root->data</mtext></mrow><annotation encoding="application/x-tex">&#x3C; \text{root->data}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mrel">&#x3C;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em;"></span><span class="mord text"><span class="mord">root->data</span></span></span></span></span></strong>.</li>
+<li>All keys in <code>root->right</code> are <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>></mo><mtext>root->data</mtext></mrow><annotation encoding="application/x-tex">> \text{root->data}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em;"></span><span class="mord text"><span class="mord">root->data</span></span></span></span></span></strong>.</li>
+</ul>
+<h3 id="bst-operations-ohohoh-time-olognolog-nologn-balanced-ononon-skewed">BST Operations (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(h)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">h</span><span class="mclose">)</span></span></span></span> Time: <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(\log n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span> Balanced, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span> Skewed)</h3>
+<ul>
+<li><strong>Search / Insert</strong>: Compare key with current node and move left or right until found or <code>NULL</code> is reached.</li>
+<li><strong>Delete (3 Cases)</strong>:
+<ol>
+<li><strong>Leaf node</strong>: Simply remove it.</li>
+<li><strong>One child</strong>: Replace node with its single child.</li>
+<li><strong>Two children</strong>: Replace node’s key with its <strong>Inorder Successor</strong> (minimum in right subtree) or <strong>Inorder Predecessor</strong> (maximum in left subtree), then delete that successor/predecessor.</li>
+</ol>
+</li>
+</ul>
+<hr>
+<h2 id="5-avl-tree-self-balancing-bst">5. AVL Tree (Self-Balancing BST)</h2>
+<p>An <strong>AVL Tree</strong> maintains height balance so search, insert, and delete stay <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(\log n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></strong> in the worst case.</p>
+<ul>
+<li><strong>Balance Factor (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">BF</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span></span></span></span>)</strong>: <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>F</mi><mo stretchy="false">(</mo><mtext>node</mtext><mo stretchy="false">)</mo><mo>=</mo><mtext>Height</mtext><mo stretchy="false">(</mo><mtext>Left</mtext><mo stretchy="false">)</mo><mo>−</mo><mtext>Height</mtext><mo stretchy="false">(</mo><mtext>Right</mtext><mo stretchy="false">)</mo><mo>∈</mo><mo stretchy="false">{</mo><mo>−</mo><mn>1</mn><mo separator="true">,</mo><mn>0</mn><mo separator="true">,</mo><mo>+</mo><mn>1</mn><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">BF(\text{node}) = \text{Height}(\text{Left}) - \text{Height}(\text{Right}) \in \{-1, 0, +1\}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="mopen">(</span><span class="mord text"><span class="mord">node</span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">Height</span></span><span class="mopen">(</span><span class="mord text"><span class="mord">Left</span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">Height</span></span><span class="mopen">(</span><span class="mord text"><span class="mord">Right</span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">−</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">+</span><span class="mord">1</span><span class="mclose">}</span></span></span></span>.</li>
+</ul>
+<h3 id="avl-rotations-when-bf1bf--1bf1">AVL Rotations (When <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>B</mi><mi>F</mi><mi mathvariant="normal">∣</mi><mo>></mo><mn>1</mn></mrow><annotation encoding="application/x-tex">|BF| > 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∣</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="mord">∣</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>)</h3>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Imbalance Case</th>
+<th align="left">Insertion Location</th>
+<th align="left">Rotation Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>LL (Left-Left)</strong></td>
+<td align="left">Left subtree of Left child</td>
+<td align="left"><strong>Single Right Rotation</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>RR (Right-Right)</strong></td>
+<td align="left">Right subtree of Right child</td>
+<td align="left"><strong>Single Left Rotation</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>LR (Left-Right)</strong></td>
+<td align="left">Right subtree of Left child</td>
+<td align="left"><strong>Left Rotation on child, then Right Rotation on node</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>RL (Right-Left)</strong></td>
+<td align="left">Left subtree of Right child</td>
+<td align="left"><strong>Right Rotation on child, then Left Rotation on node</strong></td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+<h2 id="6-b-tree-b-tree--threaded-binary-tree">6. B-Tree, B+ Tree &#x26; Threaded Binary Tree</h2>
+<h3 id="b-tree-vs-b-tree-multi-way-disk-friendly-balanced-trees">B-Tree vs. B+ Tree (Multi-way Disk-Friendly Balanced Trees)</h3>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Feature</th>
+<th align="left">B-Tree (Order <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">m</span></span></span></span>)</th>
+<th align="left">B+ Tree (Order <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">m</span></span></span></span>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Record/Data Pointers</strong></td>
+<td align="left">Stored in <strong>both internal and leaf</strong> nodes</td>
+<td align="left">Stored <strong>only in leaf nodes</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Internal Nodes</strong></td>
+<td align="left">Hold keys + child pointers + data pointers</td>
+<td align="left">Hold <strong>routing keys + child pointers only</strong> (higher fan-out)</td>
+</tr>
+<tr>
+<td align="left"><strong>Leaf Linkage</strong></td>
+<td align="left">Leaves are not linked</td>
+<td align="left">Leaves are <strong>linked in a sequential list</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Range Queries</strong></td>
+<td align="left">Slower (requires tree traversal)</td>
+<td align="left"><strong>Very fast</strong> (scan linked leaves)</td>
+</tr>
+<tr>
+<td align="left"><strong>Usage</strong></td>
+<td align="left">File systems</td>
+<td align="left"><strong>DBMS Indexes</strong> (MySQL InnoDB, PostgreSQL)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="threaded-binary-tree">Threaded Binary Tree</h3>
+<p>In a standard linked binary tree with <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> nodes, out of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>n</mi></mrow><annotation encoding="application/x-tex">2n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mord mathnormal">n</span></span></span></span> pointers, <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n + 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> pointers are <code>NULL</code></strong> (wasted).</p>
+<ul>
+<li>A <strong>Threaded Binary Tree</strong> replaces <code>NULL</code> pointers with <strong>threads</strong> pointing to the node’s <strong>inorder predecessor</strong> (left thread) and/or <strong>inorder successor</strong> (right thread), using boolean flags <code>lthread</code>, <code>rthread</code>.</li>
+<li><strong>Advantage</strong>: Enables <strong>fast, non-recursive inorder traversal in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span> auxiliary space</strong> (no stack needed).</li>
+</ul>
+<hr>
+<h2 id="important-rtu-exam-questions">Important RTU Exam Questions</h2>
+<ol>
+<li>Define a <strong>Binary Tree</strong> and prove that <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mn>0</mn></msub><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n_0 = n_2 + 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>. Compare array and linked representations.</li>
+<li>Write recursive algorithms for <strong>Inorder, Preorder, and Postorder</strong> traversals. Construct a binary tree from given Inorder and Preorder traversals.</li>
+<li>Explain <strong>BST insertion and deletion</strong> (all 3 cases) with examples.</li>
+<li>Define <strong>AVL Tree</strong> and <strong>Balance Factor</strong>. Insert a sequence of keys (e.g., <code>10, 20, 30, 40, 50, 25</code>) showing all <strong>LL, RR, LR, RL rotations</strong>.</li>
+<li>Differentiate between <strong>B-Tree and B+ Tree</strong>. Explain insertion in a B-Tree of order 3 or 4.</li>
+<li>What is a <strong>Threaded Binary Tree</strong>? Explain one-way and two-way threaded binary trees and their advantages.</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-3/dsa/unit-3-searching-techniques/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 3: Searching &amp; Sorting Techniques</span> </a> <a href="/notes/sem-3/dsa/unit-5-graphs/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 5: Graphs &amp; Hashing</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-trees-definition--properties" class="toc-link depth-2" data-toc-slug="1-trees-definition--properties"> 1. Trees: Definition &amp; Properties </a> </li><li> <a href="#binary-tree--special-types" class="toc-link depth-3" data-toc-slug="binary-tree--special-types"> Binary Tree &amp; Special Types </a> </li><li> <a href="#2-representation-of-binary-trees" class="toc-link depth-2" data-toc-slug="2-representation-of-binary-trees"> 2. Representation of Binary Trees </a> </li><li> <a href="#a-array-sequential-representation" class="toc-link depth-3" data-toc-slug="a-array-sequential-representation"> A. Array (Sequential) Representation </a> </li><li> <a href="#b-linked-list-representation" class="toc-link depth-3" data-toc-slug="b-linked-list-representation"> B. Linked List Representation </a> </li><li> <a href="#3-operations--recursive-binary-tree-traversals" class="toc-link depth-2" data-toc-slug="3-operations--recursive-binary-tree-traversals"> 3. Operations &amp; Recursive Binary Tree Traversals </a> </li><li> <a href="#recursive-traversals-ononon-time-ohohoh-stack-space" class="toc-link depth-3" data-toc-slug="recursive-traversals-ononon-time-ohohoh-stack-space"> Recursive Traversals (O(n)O(n)O(n) Time, O(h)O(h)O(h) Stack Space) </a> </li><li> <a href="#4-binary-search-tree-bst" class="toc-link depth-2" data-toc-slug="4-binary-search-tree-bst"> 4. Binary Search Tree (BST) </a> </li><li> <a href="#bst-operations-ohohoh-time-olognolog-nologn-balanced-ononon-skewed" class="toc-link depth-3" data-toc-slug="bst-operations-ohohoh-time-olognolog-nologn-balanced-ononon-skewed"> BST Operations (O(h)O(h)O(h) Time: O(log⁡n)O(\log n)O(logn) Balanced, O(n)O(n)O(n) Skewed) </a> </li><li> <a href="#5-avl-tree-self-balancing-bst" class="toc-link depth-2" data-toc-slug="5-avl-tree-self-balancing-bst"> 5. AVL Tree (Self-Balancing BST) </a> </li><li> <a href="#avl-rotations-when-bf1bf--1bf1" class="toc-link depth-3" data-toc-slug="avl-rotations-when-bf1bf--1bf1"> AVL Rotations (When ∣BF∣&gt;1|BF| &gt; 1∣BF∣&gt;1) </a> </li><li> <a href="#6-b-tree-b-tree--threaded-binary-tree" class="toc-link depth-2" data-toc-slug="6-b-tree-b-tree--threaded-binary-tree"> 6. B-Tree, B+ Tree &amp; Threaded Binary Tree </a> </li><li> <a href="#b-tree-vs-b-tree-multi-way-disk-friendly-balanced-trees" class="toc-link depth-3" data-toc-slug="b-tree-vs-b-tree-multi-way-disk-friendly-balanced-trees"> B-Tree vs. B+ Tree (Multi-way Disk-Friendly Balanced Trees) </a> </li><li> <a href="#threaded-binary-tree" class="toc-link depth-3" data-toc-slug="threaded-binary-tree"> Threaded Binary Tree </a> </li><li> <a href="#important-rtu-exam-questions" class="toc-link depth-2" data-toc-slug="important-rtu-exam-questions"> Important RTU Exam Questions </a> </li> </ul> </aside> </div> </main> <script>
+    (function () {
+      // Mobile unit drawer toggle
+      const mobileToggle = document.getElementById('mobile-unit-toggle');
+      const leftSidebar = document.getElementById('gfg-left-sidebar');
+      if (mobileToggle && leftSidebar) {
+        mobileToggle.addEventListener('click', () => {
+          leftSidebar.classList.toggle('open');
+        });
+      }
+
+      // Download PDF (Print-to-PDF)
+      const pdfBtn = document.getElementById('download-pdf-btn');
+      if (pdfBtn) {
+        pdfBtn.addEventListener('click', () => {
+          window.print();
+        });
+      }
+
+      // Add Copy button to code blocks
+      const prose = document.getElementById('article-prose');
+      if (prose) {
+        prose.querySelectorAll('pre').forEach((pre) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'code-copy-btn';
+          btn.textContent = 'Copy';
+          btn.addEventListener('click', async () => {
+            const code = pre.querySelector('code')?.innerText || pre.innerText;
+            try {
+              await navigator.clipboard.writeText(code);
+              btn.textContent = 'Copied!';
+              setTimeout(() => (btn.textContent = 'Copy'), 1600);
+            } catch {
+              btn.textContent = 'Error';
+            }
+          });
+          pre.appendChild(btn);
+        });
+      }
+
+      // Scroll-spy for right-side TOC
+      const tocLinks = Array.from(document.querySelectorAll('#toc-list .toc-link'));
+      if (tocLinks.length > 0 && 'IntersectionObserver' in window) {
+        const headingEls = tocLinks
+          .map((link) => document.getElementById(link.getAttribute('data-toc-slug')))
+          .filter(Boolean);
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                tocLinks.forEach((l) => l.classList.remove('active'));
+                const activeLink = tocLinks.find(
+                  (l) => l.getAttribute('data-toc-slug') === entry.target.id
+                );
+                if (activeLink) activeLink.classList.add('active');
+                break;
+              }
+            }
+          },
+          { rootMargin: '-80px 0px -65% 0px', threshold: 0.1 }
+        );
+
+        headingEls.forEach((el) => observer.observe(el));
+      }
+    })();
+  </script>  <footer class="footer"> <div class="container footer-content"> <div class="social-icons"> <a href="https://instagram.com/tech_soul_boy" aria-label="Instagram" target="_blank" rel="noopener noreferrer"> <i class="fab fa-instagram"></i> </a> <a href="https://www.linkedin.com/in/yuvraj-pratap-singh-802773256" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"> <i class="fab fa-linkedin-in"></i> </a> </div> <p>
+&copy; <span id="dynamic-year">2026</span> All rights reserved to  <a href="https://dev.rtunotes.in/" target="_blank" rel="noopener noreferrer">
+Yuvraj Pratap Singh
+</a>.
+</p> <a href="/privacy-policy/" class="privacy-policy">Privacy Policy</a> </div> </footer> <script>
+      (function () {
+        const toggle = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+        if (toggle && navLinks) {
+          toggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navLinks.classList.toggle('active');
+          });
+          document.addEventListener('click', (e) => {
+            if (!navLinks.contains(e.target) && !toggle.contains(e.target)) {
+              navLinks.classList.remove('active');
+            }
+          });
+        }
+        const yearEl = document.getElementById('dynamic-year');
+        if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+      })();
+    </script> </body> </html>

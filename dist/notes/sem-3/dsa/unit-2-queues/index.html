@@ -1,0 +1,254 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 2: Queues &amp; Linked Lists - Data Structures and Algorithm | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/dsa/unit-2-queues/"><meta name="description" content="Complete RTU 3rd Sem (3CS4-05) DSA Unit 2 notes: Queue Operations &#38; Array Representation, Queue using Stacks, Round Robin Scheduling, Circular Queue, DeQueue, Priority Queue, Singly Linked List Operations &#38; Reversal, Circular, Doubly &#38; Header Linked Lists."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 2: Queues &#38; Linked Lists - Data Structures and Algorithm | RTU Notes"><meta property="og:description" content="Complete RTU 3rd Sem (3CS4-05) DSA Unit 2 notes: Queue Operations &#38; Array Representation, Queue using Stacks, Round Robin Scheduling, Circular Queue, DeQueue, Priority Queue, Singly Linked List Operations &#38; Reversal, Circular, Doubly &#38; Header Linked Lists."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/dsa/unit-2-queues/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+Request / Contribute
+</a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
+Contact Me
+</a> </li> </ul> <div class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation menu"> <i class="fas fa-bars"></i> </div> </div> </nav> <div class="container"> <nav class="breadcrumb" aria-label="Breadcrumb"> <a class="breadcrumb-item" href="/"> Home </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/"> Notes </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/year-2/"> 2nd Year </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/year-2/sem-3/"> Sem 3 </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/sem-3/dsa/"> DSA </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><span class="breadcrumb-item active">Unit 2</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> DSA Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">DSA · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-3/dsa/unit-1-stacks/" class="unit-nav-link "> Unit 1: Stacks </a> </li><li> <a href="/notes/sem-3/dsa/unit-2-queues/" class="unit-nav-link active"> Unit 2: Queues &amp; Linked Lists </a> </li><li> <a href="/notes/sem-3/dsa/unit-3-searching-techniques/" class="unit-nav-link "> Unit 3: Searching &amp; Sorting Techniques </a> </li><li> <a href="/notes/sem-3/dsa/unit-4-trees/" class="unit-nav-link "> Unit 4: Trees </a> </li><li> <a href="/notes/sem-3/dsa/unit-5-graphs/" class="unit-nav-link "> Unit 5: Graphs &amp; Hashing </a> </li><li> <a href="/notes/sem-3/dsa/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">DSA · Sem 3</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 2: Queues &amp; Linked Lists</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 5 min read</span> <span>Updated: 2026-12-23</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Data+Structures+and+Algorithm&entry.1753262571=Unit+2%3A+Queues+%26+Linked+Lists&entry.616813986=2nd+Year+%28Semester+3%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">Queue Operations &amp; Array Representation</span><span class="topic-chip">Queue Using Stacks &amp; Round Robin</span><span class="topic-chip">Circular Queue, DeQueue &amp; Priority Queue</span><span class="topic-chip">Singly Linked List &amp; Reversal</span><span class="topic-chip">Circular, Doubly &amp; Header Linked Lists</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-queues-basic-operations--array-representation">1. Queues: Basic Operations &#x26; Array Representation</h2>
+<p>A <strong>Queue</strong> is a linear data structure following the <strong>FIFO (First-In, First-Out)</strong> principle: insertions occur at <strong><code>rear</code></strong> (<code>enqueue</code>) and deletions occur at <strong><code>front</code></strong> (<code>dequeue</code>).</p>
+<h3 id="linear-array-representation">Linear Array Representation</h3>
+<p>Initialize <code>front = -1, rear = -1</code> in <code>queue[MAX]</code>:</p>
+<ul>
+<li><strong><code>enqueue(x)</code></strong>: If <code>rear == MAX - 1</code> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> Overflow; else if <code>front == -1</code>, set <code>front = 0</code>, then <code>queue[++rear] = x</code> (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span>).</li>
+<li><strong><code>dequeue()</code></strong>: If <code>front == -1 || front > rear</code> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> Underflow; else return <code>queue[front++]</code> (reset <code>front = rear = -1</code> when <code>front > rear</code>) (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span>).</li>
+<li><strong>Limitation</strong>: Suffers from <strong>false overflow</strong> when <code>rear == MAX - 1</code> even if earlier slots (<code>0..front-1</code>) were freed by dequeues.</li>
+</ul>
+<hr>
+<h2 id="2-queue-using-stacks--round-robin-application">2. Queue Using Stacks &#x26; Round Robin Application</h2>
+<h3 id="implementing-a-queue-using-two-stacks-s1-s2">Implementing a Queue Using Two Stacks (<code>S1</code>, <code>S2</code>)</h3>
+<ul>
+<li><strong>Method 1 (Costly Enqueue)</strong>: To <code>enqueue(x)</code>, move all elements from <code>S1</code> to <code>S2</code>, push <code>x</code> to <code>S1</code>, move all back to <code>S1</code> (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span> enqueue, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span> dequeue).</li>
+<li><strong>Method 2 (Costly Dequeue — <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span> Amortized)</strong>:
+<ul>
+<li><code>enqueue(x)</code>: Simply <code>S1.push(x)</code> (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span>).</li>
+<li><code>dequeue()</code>: If <code>S2</code> is empty, pop all elements from <code>S1</code> and push into <code>S2</code> (reversing order); then <code>S2.pop()</code>.</li>
+</ul>
+</li>
+</ul>
+<h3 id="application-round-robin-cpu-scheduling">Application: Round Robin CPU Scheduling</h3>
+<p>In operating systems, a <strong>Circular Ready Queue</strong> holds processes waiting for the CPU:</p>
+<ol>
+<li>Each process gets a fixed <strong>time quantum (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi></mrow><annotation encoding="application/x-tex">q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span></span></span></span>)</strong> in FIFO order.</li>
+<li>If it finishes within <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi></mrow><annotation encoding="application/x-tex">q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span></span></span></span>, it exits; otherwise, it is <strong>preempted</strong> and re-enqueued at the <code>rear</code> of the ready queue.</li>
+<li>Guarantees starvation-free, fair CPU sharing.</li>
+</ol>
+<hr>
+<h2 id="3-circular-queues-dequeue--priority-queues">3. Circular Queues, DeQueue &#x26; Priority Queues</h2>
+<h3 id="circular-queue">Circular Queue</h3>
+<p>Overcomes false overflow by wrapping <code>front</code> and <code>rear</code> around using modulo arithmetic:</p>
+<ul>
+<li><strong>Empty</strong>: <code>front == -1</code></li>
+<li><strong>Full</strong>: <code>(rear + 1) % MAX == front</code></li>
+<li><strong>Enqueue</strong>: <code>rear = (rear + 1) % MAX; q[rear] = x;</code> (set <code>front = 0</code> if first element)</li>
+<li><strong>Dequeue</strong>: <code>val = q[front];</code> if <code>front == rear</code>, set <code>front = rear = -1</code>; else <code>front = (front + 1) % MAX</code>.</li>
+</ul>
+<h3 id="dequeue-double-ended-queue">DeQueue (Double-Ended Queue)</h3>
+<p>Allows insertion and deletion at <strong>both <code>front</code> and <code>rear</code></strong>:</p>
+<ul>
+<li><strong>Input-Restricted DeQueue</strong>: Insertion at only one end (<code>rear</code>), deletion at both ends.</li>
+<li><strong>Output-Restricted DeQueue</strong>: Deletion at only one end (<code>front</code>), insertion at both ends.</li>
+</ul>
+<h3 id="priority-queue">Priority Queue</h3>
+<p>Each element has an associated <strong>priority</strong>; the highest-priority element is dequeued first (FIFO breaks ties).</p>
+<ul>
+<li><strong>Implementations</strong>: Unsorted/sorted array (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span> dequeue or enqueue), Linked List, or <strong>Binary Heap</strong> (<strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(\log n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></strong> insert and extract-max/min, <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span></strong> peek).</li>
+</ul>
+<hr>
+<h2 id="4-linked-lists-introduction--singly-linked-list-sll">4. Linked Lists: Introduction &#x26; Singly Linked List (SLL)</h2>
+<p>A <strong>Linked List</strong> is a dynamic linear data structure of <strong>nodes</strong> stored at non-contiguous memory locations. Each node in a <strong>Singly Linked List</strong> contains <code>data</code> and a <code>next</code> pointer to the next node (<code>NULL</code> at the last node).</p>
+<h3 id="operations-on-a-singly-linked-list">Operations on a Singly Linked List</h3>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Operation</th>
+<th align="left">Procedure Summary</th>
+<th align="center">Time Complexity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Traversal / Search</strong></td>
+<td align="left">Start at <code>head</code>, follow <code>temp = temp->next</code> until <code>NULL</code> or key found</td>
+<td align="center"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
+</tr>
+<tr>
+<td align="left"><strong>Insert at Beginning</strong></td>
+<td align="left"><code>newNode->next = head; head = newNode;</code></td>
+<td align="center"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span></td>
+</tr>
+<tr>
+<td align="left"><strong>Insert at End</strong></td>
+<td align="left">Traverse to last node (<code>temp->next == NULL</code>), set <code>temp->next = newNode</code></td>
+<td align="center"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
+</tr>
+<tr>
+<td align="left"><strong>Insert at Position <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span></strong></td>
+<td align="left">Traverse to <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(k-1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span></span></span></span>-th node, <code>newNode->next = temp->next; temp->next = newNode;</code></td>
+<td align="center"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
+</tr>
+<tr>
+<td align="left"><strong>Delete at Beginning</strong></td>
+<td align="left"><code>temp = head; head = head->next; free(temp);</code></td>
+<td align="center"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span></td>
+</tr>
+<tr>
+<td align="left"><strong>Delete at End / Key</strong></td>
+<td align="left">Track <code>prev</code> and <code>curr</code>, bypass <code>prev->next = curr->next; free(curr);</code></td>
+<td align="center"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="reversing-a-singly-linked-list-iterative-3-pointer-method">Reversing a Singly Linked List (Iterative 3-Pointer Method)</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="c"><code><span class="line"><span style="color:#F97583">struct</span><span style="color:#E1E4E8"> Node</span><span style="color:#F97583">*</span><span style="color:#B392F0"> reverseList</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">struct</span><span style="color:#E1E4E8"> Node</span><span style="color:#F97583">*</span><span style="color:#FFAB70"> head</span><span style="color:#E1E4E8">) {</span></span>
+<span class="line"><span style="color:#F97583">    struct</span><span style="color:#E1E4E8"> Node </span><span style="color:#F97583">*</span><span style="color:#E1E4E8">prev </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> NULL</span><span style="color:#E1E4E8">, </span><span style="color:#F97583">*</span><span style="color:#E1E4E8">curr </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> head, </span><span style="color:#F97583">*</span><span style="color:#E1E4E8">next </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> NULL</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#F97583">    while</span><span style="color:#E1E4E8"> (curr </span><span style="color:#F97583">!=</span><span style="color:#79B8FF"> NULL</span><span style="color:#E1E4E8">) {</span></span>
+<span class="line"><span style="color:#E1E4E8">        next </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> curr->next;</span><span style="color:#6A737D">   // Save next node</span></span>
+<span class="line"><span style="color:#E1E4E8">        curr->next </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> prev;</span><span style="color:#6A737D">   // Reverse link</span></span>
+<span class="line"><span style="color:#E1E4E8">        prev </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> curr;</span><span style="color:#6A737D">         // Advance prev</span></span>
+<span class="line"><span style="color:#E1E4E8">        curr </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> next;</span><span style="color:#6A737D">         // Advance curr</span></span>
+<span class="line"><span style="color:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#F97583">    return</span><span style="color:#E1E4E8"> prev;</span><span style="color:#6A737D">             // New head (O(n) time, O(1) space)</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<h3 id="advantages--disadvantages-of-singly-linked-list">Advantages &#x26; Disadvantages of Singly Linked List</h3>
+<ul>
+<li><strong>Advantages</strong>: Dynamic size (no pre-allocation/overflow), <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span> insertion/deletion at head or given predecessor, no shifting of elements.</li>
+<li><strong>Disadvantages</strong>: No random access (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span> lookup), extra memory per node for <code>next</code> pointer, poor cache locality, cannot traverse backward.</li>
+</ul>
+<hr>
+<h2 id="5-circular-doubly--header-linked-lists">5. Circular, Doubly &#x26; Header Linked Lists</h2>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Variant</th>
+<th align="left">Structure &#x26; Key Feature</th>
+<th align="left">Best Use Case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Circular Linked List (CLL)</strong></td>
+<td align="left">Last node’s <code>next</code> points back to <code>head</code> (no <code>NULL</code>)</td>
+<td align="left">Round Robin scheduling, circular buffers</td>
+</tr>
+<tr>
+<td align="left"><strong>Doubly Linked List (DLL)</strong></td>
+<td align="left">Each node has <code>prev</code>, <code>data</code>, <code>next</code> pointers</td>
+<td align="left">Bidirectional traversal, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span> delete given node, LRU cache</td>
+</tr>
+<tr>
+<td align="left"><strong>Header Linked List</strong></td>
+<td align="left">Starts with a special dummy <strong><code>header</code> node</strong> (stores metadata/count)</td>
+<td align="left">Eliminates <code>head == NULL</code> edge cases; <strong>Grounded</strong> (ends with <code>NULL</code>) or <strong>Circular</strong> (ends at <code>header</code>)</td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+<h2 id="important-rtu-exam-questions">Important RTU Exam Questions</h2>
+<ol>
+<li>What is a <strong>Circular Queue</strong>? Write algorithms for <code>enqueue</code> and <code>dequeue</code> in a circular queue using an array.</li>
+<li>Explain how to implement a <strong>Queue using two Stacks</strong>.</li>
+<li>Define <strong>DeQueue</strong> and <strong>Priority Queue</strong>. Explain the <strong>Round Robin</strong> scheduling application of queues.</li>
+<li>Write C functions to <strong>insert, delete, and reverse</strong> a <strong>Singly Linked List</strong>.</li>
+<li>Compare <strong>Array vs. Singly Linked List</strong> and <strong>Singly vs. Doubly vs. Circular Linked Lists</strong>.</li>
+<li>What is a <strong>Header Linked List</strong>? Differentiate between Grounded and Circular Header Linked Lists.</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-3/dsa/unit-1-stacks/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 1: Stacks</span> </a> <a href="/notes/sem-3/dsa/unit-3-searching-techniques/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 3: Searching &amp; Sorting Techniques</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-queues-basic-operations--array-representation" class="toc-link depth-2" data-toc-slug="1-queues-basic-operations--array-representation"> 1. Queues: Basic Operations &amp; Array Representation </a> </li><li> <a href="#linear-array-representation" class="toc-link depth-3" data-toc-slug="linear-array-representation"> Linear Array Representation </a> </li><li> <a href="#2-queue-using-stacks--round-robin-application" class="toc-link depth-2" data-toc-slug="2-queue-using-stacks--round-robin-application"> 2. Queue Using Stacks &amp; Round Robin Application </a> </li><li> <a href="#implementing-a-queue-using-two-stacks-s1-s2" class="toc-link depth-3" data-toc-slug="implementing-a-queue-using-two-stacks-s1-s2"> Implementing a Queue Using Two Stacks (S1, S2) </a> </li><li> <a href="#application-round-robin-cpu-scheduling" class="toc-link depth-3" data-toc-slug="application-round-robin-cpu-scheduling"> Application: Round Robin CPU Scheduling </a> </li><li> <a href="#3-circular-queues-dequeue--priority-queues" class="toc-link depth-2" data-toc-slug="3-circular-queues-dequeue--priority-queues"> 3. Circular Queues, DeQueue &amp; Priority Queues </a> </li><li> <a href="#circular-queue" class="toc-link depth-3" data-toc-slug="circular-queue"> Circular Queue </a> </li><li> <a href="#dequeue-double-ended-queue" class="toc-link depth-3" data-toc-slug="dequeue-double-ended-queue"> DeQueue (Double-Ended Queue) </a> </li><li> <a href="#priority-queue" class="toc-link depth-3" data-toc-slug="priority-queue"> Priority Queue </a> </li><li> <a href="#4-linked-lists-introduction--singly-linked-list-sll" class="toc-link depth-2" data-toc-slug="4-linked-lists-introduction--singly-linked-list-sll"> 4. Linked Lists: Introduction &amp; Singly Linked List (SLL) </a> </li><li> <a href="#operations-on-a-singly-linked-list" class="toc-link depth-3" data-toc-slug="operations-on-a-singly-linked-list"> Operations on a Singly Linked List </a> </li><li> <a href="#reversing-a-singly-linked-list-iterative-3-pointer-method" class="toc-link depth-3" data-toc-slug="reversing-a-singly-linked-list-iterative-3-pointer-method"> Reversing a Singly Linked List (Iterative 3-Pointer Method) </a> </li><li> <a href="#advantages--disadvantages-of-singly-linked-list" class="toc-link depth-3" data-toc-slug="advantages--disadvantages-of-singly-linked-list"> Advantages &amp; Disadvantages of Singly Linked List </a> </li><li> <a href="#5-circular-doubly--header-linked-lists" class="toc-link depth-2" data-toc-slug="5-circular-doubly--header-linked-lists"> 5. Circular, Doubly &amp; Header Linked Lists </a> </li><li> <a href="#important-rtu-exam-questions" class="toc-link depth-2" data-toc-slug="important-rtu-exam-questions"> Important RTU Exam Questions </a> </li> </ul> </aside> </div> </main> <script>
+    (function () {
+      // Mobile unit drawer toggle
+      const mobileToggle = document.getElementById('mobile-unit-toggle');
+      const leftSidebar = document.getElementById('gfg-left-sidebar');
+      if (mobileToggle && leftSidebar) {
+        mobileToggle.addEventListener('click', () => {
+          leftSidebar.classList.toggle('open');
+        });
+      }
+
+      // Download PDF (Print-to-PDF)
+      const pdfBtn = document.getElementById('download-pdf-btn');
+      if (pdfBtn) {
+        pdfBtn.addEventListener('click', () => {
+          window.print();
+        });
+      }
+
+      // Add Copy button to code blocks
+      const prose = document.getElementById('article-prose');
+      if (prose) {
+        prose.querySelectorAll('pre').forEach((pre) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'code-copy-btn';
+          btn.textContent = 'Copy';
+          btn.addEventListener('click', async () => {
+            const code = pre.querySelector('code')?.innerText || pre.innerText;
+            try {
+              await navigator.clipboard.writeText(code);
+              btn.textContent = 'Copied!';
+              setTimeout(() => (btn.textContent = 'Copy'), 1600);
+            } catch {
+              btn.textContent = 'Error';
+            }
+          });
+          pre.appendChild(btn);
+        });
+      }
+
+      // Scroll-spy for right-side TOC
+      const tocLinks = Array.from(document.querySelectorAll('#toc-list .toc-link'));
+      if (tocLinks.length > 0 && 'IntersectionObserver' in window) {
+        const headingEls = tocLinks
+          .map((link) => document.getElementById(link.getAttribute('data-toc-slug')))
+          .filter(Boolean);
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                tocLinks.forEach((l) => l.classList.remove('active'));
+                const activeLink = tocLinks.find(
+                  (l) => l.getAttribute('data-toc-slug') === entry.target.id
+                );
+                if (activeLink) activeLink.classList.add('active');
+                break;
+              }
+            }
+          },
+          { rootMargin: '-80px 0px -65% 0px', threshold: 0.1 }
+        );
+
+        headingEls.forEach((el) => observer.observe(el));
+      }
+    })();
+  </script>  <footer class="footer"> <div class="container footer-content"> <div class="social-icons"> <a href="https://instagram.com/tech_soul_boy" aria-label="Instagram" target="_blank" rel="noopener noreferrer"> <i class="fab fa-instagram"></i> </a> <a href="https://www.linkedin.com/in/yuvraj-pratap-singh-802773256" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"> <i class="fab fa-linkedin-in"></i> </a> </div> <p>
+&copy; <span id="dynamic-year">2026</span> All rights reserved to  <a href="https://dev.rtunotes.in/" target="_blank" rel="noopener noreferrer">
+Yuvraj Pratap Singh
+</a>.
+</p> <a href="/privacy-policy/" class="privacy-policy">Privacy Policy</a> </div> </footer> <script>
+      (function () {
+        const toggle = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+        if (toggle && navLinks) {
+          toggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navLinks.classList.toggle('active');
+          });
+          document.addEventListener('click', (e) => {
+            if (!navLinks.contains(e.target) && !toggle.contains(e.target)) {
+              navLinks.classList.remove('active');
+            }
+          });
+        }
+        const yearEl = document.getElementById('dynamic-year');
+        if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+      })();
+    </script> </body> </html>

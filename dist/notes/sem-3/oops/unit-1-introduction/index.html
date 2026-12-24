@@ -1,0 +1,278 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 1: Introduction to OOP &amp; Classes - Object Oriented Programming | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-3/oops/unit-1-introduction/"><meta name="description" content="Complete RTU 3rd Sem (3CS4-06) OOPs Unit 1 notes: Programming Paradigms (POP vs OOP), Characteristics of OOP, Class, Object, Data Members &#38; Member Functions, Structures in C++, Access Specifiers, Defining Member Functions Inside &#38; Outside Class, and Array of Objects."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 1: Introduction to OOP &#38; Classes - Object Oriented Programming | RTU Notes"><meta property="og:description" content="Complete RTU 3rd Sem (3CS4-06) OOPs Unit 1 notes: Programming Paradigms (POP vs OOP), Characteristics of OOP, Class, Object, Data Members &#38; Member Functions, Structures in C++, Access Specifiers, Defining Member Functions Inside &#38; Outside Class, and Array of Objects."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-3/oops/unit-1-introduction/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+Request / Contribute
+</a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
+Contact Me
+</a> </li> </ul> <div class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation menu"> <i class="fas fa-bars"></i> </div> </div> </nav> <div class="container"> <nav class="breadcrumb" aria-label="Breadcrumb"> <a class="breadcrumb-item" href="/"> Home </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/"> Notes </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/year-2/"> 2nd Year </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/year-2/sem-3/"> Sem 3 </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/sem-3/oops/"> OOPs </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><span class="breadcrumb-item active">Unit 1</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> OOPs Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">OOPs · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-3/oops/unit-1-introduction/" class="unit-nav-link active"> Unit 1: Introduction to OOP &amp; Classes </a> </li><li> <a href="/notes/sem-3/oops/unit-2-concept-of-reference/" class="unit-nav-link "> Unit 2: References, Memory, Functions &amp; Constructors </a> </li><li> <a href="/notes/sem-3/oops/unit-3-inheritance/" class="unit-nav-link "> Unit 3: Inheritance, Virtual Base Class &amp; Abstract Classes </a> </li><li> <a href="/notes/sem-3/oops/unit-4-data-member-and-member-function/" class="unit-nav-link "> Unit 4: Const, Static, Polymorphism &amp; Virtual Functions </a> </li><li> <a href="/notes/sem-3/oops/unit-5-handling/" class="unit-nav-link "> Unit 5: Exception Handling, Templates, Streams &amp; File Handling </a> </li><li> <a href="/notes/sem-3/oops/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">OOPs · Sem 3</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 1: Introduction to OOP &amp; Classes</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 4 min read</span> <span>Updated: 2026-12-23</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Object+Oriented+Programming&entry.1753262571=Unit+1%3A+Introduction+to+OOP+%26+Classes&entry.616813986=2nd+Year+%28Semester+3%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">Programming Paradigms (POP vs OOP)</span><span class="topic-chip">Characteristics of OOP</span><span class="topic-chip">Class, Object, Data Members &amp; Functions</span><span class="topic-chip">Structures in C++ &amp; Access Specifiers</span><span class="topic-chip">Member Functions (Inside/Outside) &amp; Array of Objects</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-programming-paradigms-pop-vs-oop">1. Programming Paradigms (POP vs. OOP)</h2>
+<p>A <strong>Programming Paradigm</strong> is a fundamental style or approach to structuring and writing computer programs:</p>
+<ul>
+<li><strong>Procedural-Oriented Programming (POP)</strong>: Organizes code around functions/procedures operating on global or local data (e.g., C, Pascal).</li>
+<li><strong>Object-Oriented Programming (OOP)</strong>: Organizes code around <strong>objects</strong> that bundle data and behavior together (e.g., C++, Java, Python).</li>
+<li><strong>Functional / Logic Paradigms</strong>: Emphasize pure functions (Haskell) or formal logic rules (Prolog).</li>
+</ul>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Basis</th>
+<th align="left">Procedural (POP)</th>
+<th align="left">Object-Oriented (OOP)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Primary Focus</strong></td>
+<td align="left">Functions / algorithms</td>
+<td align="left"><strong>Data &#x26; Objects</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Design Approach</strong></td>
+<td align="left"><strong>Top-Down</strong></td>
+<td align="left"><strong>Bottom-Up</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Data Security</strong></td>
+<td align="left">Poor (global data is freely accessible)</td>
+<td align="left"><strong>High</strong> (data hiding via <code>private</code>/<code>protected</code>)</td>
+</tr>
+<tr>
+<td align="left"><strong>Code Reusability</strong></td>
+<td align="left">Limited (function calls)</td>
+<td align="left">High (<strong>Inheritance &#x26; Polymorphism</strong>)</td>
+</tr>
+<tr>
+<td align="left"><strong>Overloading</strong></td>
+<td align="left">Not supported</td>
+<td align="left">Function &#x26; operator overloading supported</td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+<h2 id="2-characteristics-of-oop">2. Characteristics of OOP</h2>
+<ol>
+<li><strong>Encapsulation</strong>: Binding data members and member functions into a single unit (<code>class</code>) and restricting direct access (<strong>Data Hiding</strong>).</li>
+<li><strong>Abstraction</strong>: Exposing only essential interfaces while hiding complex internal implementation details.</li>
+<li><strong>Inheritance</strong>: Allowing a derived class to acquire properties and methods of a base class (<code>IS-A</code> relationship), promoting reusability.</li>
+<li><strong>Polymorphism</strong>: <em>“Many forms”</em> — the ability of a single function/operator/object to behave differently in different contexts (compile-time overloading &#x26; runtime overriding).</li>
+<li><strong>Dynamic Binding (Late Binding)</strong>: Linking a function call to its code at <strong>runtime</strong> (via <code>virtual</code> functions).</li>
+<li><strong>Message Passing</strong>: Objects communicate by invoking each other’s member functions.</li>
+</ol>
+<hr>
+<h2 id="3-class-object-data-members--member-functions">3. Class, Object, Data Members &#x26; Member Functions</h2>
+<ul>
+<li><strong>Class</strong>: A user-defined blueprint/template specifying <strong>data members</strong> (attributes) and <strong>member functions</strong> (methods). Defining a class allocates <strong>no memory</strong> (except for <code>static</code> members).</li>
+<li><strong>Object</strong>: A runtime <strong>instance</strong> of a class. Memory is allocated for each object’s non-static data members upon creation.</li>
+</ul>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#F97583">class</span><span style="color:#B392F0"> Student</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#F97583">private:</span></span>
+<span class="line"><span style="color:#F97583">    int</span><span style="color:#E1E4E8"> rollNo;</span><span style="color:#6A737D">          // Data member (hidden)</span></span>
+<span class="line"><span style="color:#E1E4E8">    string name;</span></span>
+<span class="line"><span style="color:#F97583">public:</span></span>
+<span class="line"><span style="color:#F97583">    void</span><span style="color:#B392F0"> setData</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">int</span><span style="color:#FFAB70"> r</span><span style="color:#E1E4E8">, </span><span style="color:#B392F0">string</span><span style="color:#FFAB70"> n</span><span style="color:#E1E4E8">) {</span><span style="color:#6A737D"> // Member function</span></span>
+<span class="line"><span style="color:#E1E4E8">        rollNo </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> r;</span></span>
+<span class="line"><span style="color:#E1E4E8">        name </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> n;</span></span>
+<span class="line"><span style="color:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#F97583">    void</span><span style="color:#B392F0"> display</span><span style="color:#E1E4E8">();</span><span style="color:#6A737D">      // Declaration only</span></span>
+<span class="line"><span style="color:#E1E4E8">};</span></span></code></pre>
+<hr>
+<h2 id="4-structures-in-c--access-specifiers">4. Structures in C++ &#x26; Access Specifiers</h2>
+<h3 id="structures-in-c-vs-class">Structures in C++ vs. Class</h3>
+<p>Unlike C structures, a <strong><code>struct</code> in C++</strong> can contain member functions, constructors, and access specifiers.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Feature</th>
+<th align="left"><code>struct</code> in C++</th>
+<th align="left"><code>class</code> in C++</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Default Access Specifier</strong></td>
+<td align="left"><strong><code>public</code></strong></td>
+<td align="left"><strong><code>private</code></strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Default Inheritance</strong></td>
+<td align="left"><code>public</code></td>
+<td align="left"><code>private</code></td>
+</tr>
+<tr>
+<td align="left"><strong>Typical Use</strong></td>
+<td align="left">Passive data aggregates (POD)</td>
+<td align="left">Full encapsulation &#x26; abstraction</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="access-specifiers">Access Specifiers</h3>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Specifier</th>
+<th align="center">Same Class</th>
+<th align="center">Derived Class</th>
+<th align="center">Outside Class (<code>main</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong><code>private</code></strong></td>
+<td align="center">Yes</td>
+<td align="center">No</td>
+<td align="center">No</td>
+</tr>
+<tr>
+<td align="left"><strong><code>protected</code></strong></td>
+<td align="center">Yes</td>
+<td align="center">Yes</td>
+<td align="center">No</td>
+</tr>
+<tr>
+<td align="left"><strong><code>public</code></strong></td>
+<td align="center">Yes</td>
+<td align="center">Yes</td>
+<td align="center">Yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>(<strong>Friend functions/classes</strong> can bypass <code>private</code> and <code>protected</code> restrictions when explicitly declared with <code>friend</code> inside the class.)</em></p>
+<hr>
+<h2 id="5-defining-member-functions-inside--outside-class">5. Defining Member Functions Inside &#x26; Outside Class</h2>
+<ol>
+<li><strong>Inside the Class</strong>: Written directly inside the class body. The compiler treats such functions as <strong>implicitly <code>inline</code></strong>, replacing small calls with function code to reduce call overhead.</li>
+<li><strong>Outside the Class</strong>: Declared inside the class and defined outside using the <strong>Scope Resolution Operator (<code>::</code>)</strong>:
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#6A737D">// ReturnType ClassName::FunctionName(parameters)</span></span>
+<span class="line"><span style="color:#F97583">void</span><span style="color:#B392F0"> Student</span><span style="color:#E1E4E8">::</span><span style="color:#B392F0">display</span><span style="color:#E1E4E8">() {</span></span>
+<span class="line"><span style="color:#E1E4E8">    cout </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#E1E4E8"> rollNo </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#9ECBFF"> " : "</span><span style="color:#F97583"> &#x3C;&#x3C;</span><span style="color:#E1E4E8"> name </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#E1E4E8"> endl;</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<em>(You can still make an outside function inline by prefixing its definition with the <code>inline</code> keyword.)</em></li>
+</ol>
+<hr>
+<h2 id="6-array-of-objects">6. Array of Objects</h2>
+<p>An <strong>Array of Objects</strong> stores multiple instances of the same class in contiguous memory, accessed via an index <code>0..n-1</code>:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#F97583">#include</span><span style="color:#9ECBFF"> &#x3C;iostream></span></span>
+<span class="line"><span style="color:#F97583">using</span><span style="color:#F97583"> namespace</span><span style="color:#B392F0"> std</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">class</span><span style="color:#B392F0"> Employee</span><span style="color:#E1E4E8"> {</span></span>
+<span class="line"><span style="color:#F97583">    int</span><span style="color:#E1E4E8"> id;</span></span>
+<span class="line"><span style="color:#F97583">    float</span><span style="color:#E1E4E8"> salary;</span></span>
+<span class="line"><span style="color:#F97583">public:</span></span>
+<span class="line"><span style="color:#F97583">    void</span><span style="color:#B392F0"> input</span><span style="color:#E1E4E8">() { cin </span><span style="color:#F97583">>></span><span style="color:#E1E4E8"> id </span><span style="color:#F97583">>></span><span style="color:#E1E4E8"> salary; }</span></span>
+<span class="line"><span style="color:#F97583">    void</span><span style="color:#B392F0"> show</span><span style="color:#E1E4E8">()  { cout </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#9ECBFF"> "ID: "</span><span style="color:#F97583"> &#x3C;&#x3C;</span><span style="color:#E1E4E8"> id </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#9ECBFF"> ", Salary: "</span><span style="color:#F97583"> &#x3C;&#x3C;</span><span style="color:#E1E4E8"> salary </span><span style="color:#F97583">&#x3C;&#x3C;</span><span style="color:#9ECBFF"> "</span><span style="color:#79B8FF">\n</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">; }</span></span>
+<span class="line"><span style="color:#E1E4E8">};</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">int</span><span style="color:#B392F0"> main</span><span style="color:#E1E4E8">() {</span></span>
+<span class="line"><span style="color:#E1E4E8">    Employee emp[</span><span style="color:#79B8FF">3</span><span style="color:#E1E4E8">];</span><span style="color:#6A737D"> // Array of 3 Employee objects</span></span>
+<span class="line"><span style="color:#F97583">    for</span><span style="color:#E1E4E8"> (</span><span style="color:#F97583">int</span><span style="color:#E1E4E8"> i </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> 0</span><span style="color:#E1E4E8">; i </span><span style="color:#F97583">&#x3C;</span><span style="color:#79B8FF"> 3</span><span style="color:#E1E4E8">; i</span><span style="color:#F97583">++</span><span style="color:#E1E4E8">) emp[i].</span><span style="color:#B392F0">input</span><span style="color:#E1E4E8">();</span></span>
+<span class="line"><span style="color:#F97583">    for</span><span style="color:#E1E4E8"> (</span><span style="color:#F97583">int</span><span style="color:#E1E4E8"> i </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> 0</span><span style="color:#E1E4E8">; i </span><span style="color:#F97583">&#x3C;</span><span style="color:#79B8FF"> 3</span><span style="color:#E1E4E8">; i</span><span style="color:#F97583">++</span><span style="color:#E1E4E8">) emp[i].</span><span style="color:#B392F0">show</span><span style="color:#E1E4E8">();</span></span>
+<span class="line"><span style="color:#F97583">    return</span><span style="color:#79B8FF"> 0</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<hr>
+<h2 id="important-rtu-exam-questions">Important RTU Exam Questions</h2>
+<ol>
+<li>Differentiate between <strong>Procedural-Oriented Programming (POP)</strong> and <strong>Object-Oriented Programming (OOP)</strong>.</li>
+<li>Explain the core <strong>characteristics of OOP</strong> (Encapsulation, Abstraction, Inheritance, Polymorphism, Dynamic Binding) with examples.</li>
+<li>Differentiate between <strong><code>struct</code> and <code>class</code> in C++</strong> and explain <strong><code>public</code>, <code>private</code>, and <code>protected</code></strong> access specifiers.</li>
+<li>Explain how member functions are defined <strong>inside and outside</strong> a class using the <strong>scope resolution operator (<code>::</code>)</strong>.</li>
+<li>Write a C++ program using an <strong>Array of Objects</strong> to store and display details of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> students or employees.</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <div></div> <a href="/notes/sem-3/oops/unit-2-concept-of-reference/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 2: References, Memory, Functions &amp; Constructors</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-programming-paradigms-pop-vs-oop" class="toc-link depth-2" data-toc-slug="1-programming-paradigms-pop-vs-oop"> 1. Programming Paradigms (POP vs. OOP) </a> </li><li> <a href="#2-characteristics-of-oop" class="toc-link depth-2" data-toc-slug="2-characteristics-of-oop"> 2. Characteristics of OOP </a> </li><li> <a href="#3-class-object-data-members--member-functions" class="toc-link depth-2" data-toc-slug="3-class-object-data-members--member-functions"> 3. Class, Object, Data Members &amp; Member Functions </a> </li><li> <a href="#4-structures-in-c--access-specifiers" class="toc-link depth-2" data-toc-slug="4-structures-in-c--access-specifiers"> 4. Structures in C++ &amp; Access Specifiers </a> </li><li> <a href="#structures-in-c-vs-class" class="toc-link depth-3" data-toc-slug="structures-in-c-vs-class"> Structures in C++ vs. Class </a> </li><li> <a href="#access-specifiers" class="toc-link depth-3" data-toc-slug="access-specifiers"> Access Specifiers </a> </li><li> <a href="#5-defining-member-functions-inside--outside-class" class="toc-link depth-2" data-toc-slug="5-defining-member-functions-inside--outside-class"> 5. Defining Member Functions Inside &amp; Outside Class </a> </li><li> <a href="#6-array-of-objects" class="toc-link depth-2" data-toc-slug="6-array-of-objects"> 6. Array of Objects </a> </li><li> <a href="#important-rtu-exam-questions" class="toc-link depth-2" data-toc-slug="important-rtu-exam-questions"> Important RTU Exam Questions </a> </li> </ul> </aside> </div> </main> <script>
+    (function () {
+      // Mobile unit drawer toggle
+      const mobileToggle = document.getElementById('mobile-unit-toggle');
+      const leftSidebar = document.getElementById('gfg-left-sidebar');
+      if (mobileToggle && leftSidebar) {
+        mobileToggle.addEventListener('click', () => {
+          leftSidebar.classList.toggle('open');
+        });
+      }
+
+      // Download PDF (Print-to-PDF)
+      const pdfBtn = document.getElementById('download-pdf-btn');
+      if (pdfBtn) {
+        pdfBtn.addEventListener('click', () => {
+          window.print();
+        });
+      }
+
+      // Add Copy button to code blocks
+      const prose = document.getElementById('article-prose');
+      if (prose) {
+        prose.querySelectorAll('pre').forEach((pre) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'code-copy-btn';
+          btn.textContent = 'Copy';
+          btn.addEventListener('click', async () => {
+            const code = pre.querySelector('code')?.innerText || pre.innerText;
+            try {
+              await navigator.clipboard.writeText(code);
+              btn.textContent = 'Copied!';
+              setTimeout(() => (btn.textContent = 'Copy'), 1600);
+            } catch {
+              btn.textContent = 'Error';
+            }
+          });
+          pre.appendChild(btn);
+        });
+      }
+
+      // Scroll-spy for right-side TOC
+      const tocLinks = Array.from(document.querySelectorAll('#toc-list .toc-link'));
+      if (tocLinks.length > 0 && 'IntersectionObserver' in window) {
+        const headingEls = tocLinks
+          .map((link) => document.getElementById(link.getAttribute('data-toc-slug')))
+          .filter(Boolean);
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                tocLinks.forEach((l) => l.classList.remove('active'));
+                const activeLink = tocLinks.find(
+                  (l) => l.getAttribute('data-toc-slug') === entry.target.id
+                );
+                if (activeLink) activeLink.classList.add('active');
+                break;
+              }
+            }
+          },
+          { rootMargin: '-80px 0px -65% 0px', threshold: 0.1 }
+        );
+
+        headingEls.forEach((el) => observer.observe(el));
+      }
+    })();
+  </script>  <footer class="footer"> <div class="container footer-content"> <div class="social-icons"> <a href="https://instagram.com/tech_soul_boy" aria-label="Instagram" target="_blank" rel="noopener noreferrer"> <i class="fab fa-instagram"></i> </a> <a href="https://www.linkedin.com/in/yuvraj-pratap-singh-802773256" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"> <i class="fab fa-linkedin-in"></i> </a> </div> <p>
+&copy; <span id="dynamic-year">2026</span> All rights reserved to  <a href="https://dev.rtunotes.in/" target="_blank" rel="noopener noreferrer">
+Yuvraj Pratap Singh
+</a>.
+</p> <a href="/privacy-policy/" class="privacy-policy">Privacy Policy</a> </div> </footer> <script>
+      (function () {
+        const toggle = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+        if (toggle && navLinks) {
+          toggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navLinks.classList.toggle('active');
+          });
+          document.addEventListener('click', (e) => {
+            if (!navLinks.contains(e.target) && !toggle.contains(e.target)) {
+              navLinks.classList.remove('active');
+            }
+          });
+        }
+        const yearEl = document.getElementById('dynamic-year');
+        if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+      })();
+    </script> </body> </html>
