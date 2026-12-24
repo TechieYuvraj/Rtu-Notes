@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 5: UNIX and Linux operating systems - Operating System | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-5/os/unit-5-unix-and-linux-operating-systems/"><meta name="description" content="Comprehensive RTU notes for Unit 5: UNIX and Linux operating systems (Operating System)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 5: UNIX and Linux operating systems - Operating System | RTU Notes"><meta property="og:description" content="Comprehensive RTU notes for Unit 5: UNIX and Linux operating systems (Operating System)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-5/os/unit-5-unix-and-linux-operating-systems/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 5: UNIX, Linux, Real-Time &amp; Mobile Operating Systems - Operating System | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-5/os/unit-5-unix-and-linux-operating-systems/"><meta name="description" content="Complete RTU B.Tech (5IT4-03) Operating System Unit 5 notes: Case Studies of UNIX and Linux Operating Systems, Real-Time Operating Systems (Hard vs Soft RTOS, RMS &#38; EDF), and Case Studies of Mobile OS (Android &#38; iOS Architectures)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 5: UNIX, Linux, Real-Time &#38; Mobile Operating Systems - Operating System | RTU Notes"><meta property="og:description" content="Complete RTU B.Tech (5IT4-03) Operating System Unit 5 notes: Case Studies of UNIX and Linux Operating Systems, Real-Time Operating Systems (Hard vs Soft RTOS, RMS &#38; EDF), and Case Studies of Mobile OS (Android &#38; iOS Architectures)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-5/os/unit-5-unix-and-linux-operating-systems/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
 <link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
@@ -13,13 +13,146 @@ Contact Me
 &gt;
 </span><a class="breadcrumb-item" href="/notes/sem-5/os/"> OS </a><span class="breadcrumb-sep" aria-hidden="true">
 &gt;
-</span><span class="breadcrumb-item active">Unit 5</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> OS Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">OS · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-5/os/unit-1-processor-management/" class="unit-nav-link "> Unit 1: Processor management </a> </li><li> <a href="/notes/sem-5/os/unit-2-deadlock-and-device-management/" class="unit-nav-link "> Unit 2: Deadlock and Device management </a> </li><li> <a href="/notes/sem-5/os/unit-3-memory-management/" class="unit-nav-link "> Unit 3: Memory management </a> </li><li> <a href="/notes/sem-5/os/unit-4-file-management/" class="unit-nav-link "> Unit 4: File management </a> </li><li> <a href="/notes/sem-5/os/unit-5-unix-and-linux-operating-systems/" class="unit-nav-link active"> Unit 5: UNIX and Linux operating systems </a> </li><li> <a href="/notes/sem-5/os/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">OS · Sem 5</span> <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span> </div> <h1>Unit 5: UNIX and Linux operating systems</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 1 min read</span> <span>Updated: 2026-12-21</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
-</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Operating+System&entry.1753262571=Unit+5%3A+UNIX+and+Linux+operating+systems&entry.616813986=3rd+Year+%28Semester+5%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
-</a> </div> </div>  </header> <div class="prose" id="article-prose">  <h2 id="overview">Overview</h2>
-<p>Detailed GeeksforGeeks-style notes for <strong>Unit 5: UNIX and Linux operating systems</strong> in <strong>Operating System</strong> are being prepared and organized topic-by-topic.</p>
-<blockquote>
-<p><strong>Want to contribute or request this unit first?</strong> Use the <strong>Request / Contribute</strong> link in the top bar or footer to let us know!</p>
-</blockquote>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-5/os/unit-4-file-management/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 4: File management</span> </a> <a href="/notes/sem-5/os/solved-pyqs/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Solved PYQs</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#overview" class="toc-link depth-2" data-toc-slug="overview"> Overview </a> </li> </ul> </aside> </div> </main> <script>
+</span><span class="breadcrumb-item active">Unit 5</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> OS Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">OS · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-5/os/unit-1-processor-management/" class="unit-nav-link "> Unit 1: Processor Management </a> </li><li> <a href="/notes/sem-5/os/unit-2-deadlock-and-device-management/" class="unit-nav-link "> Unit 2: Deadlock and Device Management </a> </li><li> <a href="/notes/sem-5/os/unit-3-memory-management/" class="unit-nav-link "> Unit 3: Memory Management </a> </li><li> <a href="/notes/sem-5/os/unit-4-file-management/" class="unit-nav-link "> Unit 4: File Management </a> </li><li> <a href="/notes/sem-5/os/unit-5-unix-and-linux-operating-systems/" class="unit-nav-link active"> Unit 5: UNIX, Linux, Real-Time &amp; Mobile Operating Systems </a> </li><li> <a href="/notes/sem-5/os/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">OS · Sem 5</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 5: UNIX, Linux, Real-Time &amp; Mobile Operating Systems</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 5 min read</span> <span>Updated: 2026-12-24</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Operating+System&entry.1753262571=Unit+5%3A+UNIX%2C+Linux%2C+Real-Time+%26+Mobile+Operating+Systems&entry.616813986=3rd+Year+%28Semester+5%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">UNIX Operating System Case Study</span><span class="topic-chip">Linux Operating System Case Study</span><span class="topic-chip">Real-Time Operating Systems (RTOS)</span><span class="topic-chip">Mobile Operating Systems: Android &amp; iOS</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-unix-operating-system-case-study">1. UNIX Operating System (Case Study)</h2>
+<p>Developed at Bell Labs (1969) by <strong>Ken Thompson</strong> and <strong>Dennis Ritchie</strong> (rewritten in C in 1973), UNIX introduced portability, multitasking, and the philosophy <em>“Everything is a file”</em>.</p>
+<h3 id="layered-architecture">Layered Architecture</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="text"><code><span class="line"><span>+-------------------------------------------------------+</span></span>
+<span class="line"><span>|          User Programs &#x26; Utilities (ls, grep, cc)     |</span></span>
+<span class="line"><span>+-------------------------------------------------------+</span></span>
+<span class="line"><span>|               Shell (sh, csh, ksh, bash)              |</span></span>
+<span class="line"><span>+-------------------------------------------------------+</span></span>
+<span class="line"><span>|   UNIX Kernel (Process, Memory, File System, I/O)     |  &#x3C;-- System Calls</span></span>
+<span class="line"><span>+-------------------------------------------------------+</span></span>
+<span class="line"><span>|                  Computer Hardware                    |</span></span>
+<span class="line"><span>+-------------------------------------------------------+</span></span></code></pre>
+<h3 id="core-subsystems">Core Subsystems</h3>
+<ol>
+<li><strong>Process Management</strong>:
+<ul>
+<li>Processes are created via <strong><code>fork()</code></strong> (duplicates parent process using Copy-on-Write) and <strong><code>exec()</code></strong> (replaces process image with a new program); parent waits via <strong><code>wait()</code></strong>.</li>
+<li><strong>PID 0</strong> (<code>swapper</code>/<code>sched</code>) and <strong>PID 1</strong> (<code>init</code>) are system ancestors.</li>
+<li>Asynchronous notifications via <strong>Signals</strong> (<code>SIGINT</code>, <code>SIGKILL</code>) and inter-process data streams via <strong>Pipes</strong> (<code>|</code>).</li>
+</ul>
+</li>
+<li><strong>UNIX File System (UFS)</strong>:
+<ul>
+<li>Single inverted tree rooted at <strong><code>/</code></strong>.</li>
+<li>Disk partition layout: <strong>Boot Block</strong> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> <strong>Superblock</strong> (filesystem metadata, free blocks/inodes) <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> <strong>Inode List</strong> (permissions, owner, size, direct &#x26; indirect block pointers) <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\to</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> <strong>Data Blocks</strong>.</li>
+<li>Devices are exposed as special files under <code>/dev</code> (character &#x26; block device files).</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="2-linux-operating-system-case-study">2. Linux Operating System (Case Study)</h2>
+<p>Created by <strong>Linus Torvalds (1991)</strong> and paired with GNU tools under the <strong>GPL open-source license</strong>, Linux is a POSIX-compliant, UNIX-like OS powering servers, cloud infrastructure, supercomputers, and Android devices.</p>
+<h3 id="architecture--key-features">Architecture &#x26; Key Features</h3>
+<ul>
+<li><strong>Monolithic Modular Kernel</strong>: Runs in a single kernel address space for speed, but supports <strong>Loadable Kernel Modules (LKMs)</strong> (<code>insmod</code>, <code>modprobe</code>) to load/unload device drivers and filesystems dynamically at runtime.</li>
+<li><strong>Unified Process &#x26; Thread Model (<code>task_struct</code>)</strong>: Linux treats both processes and kernel threads as tasks created via <strong><code>clone()</code></strong> with configurable sharing flags (<code>CLONE_VM</code>, <code>CLONE_FILES</code>).</li>
+<li><strong>Scheduling — Completely Fair Scheduler (CFS)</strong>: Uses a <strong>Red-Black Tree</strong> ordered by <strong>virtual runtime (<code>vruntime</code>)</strong> so every runnable task gets a fair share of CPU time (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>log</mi><mo>⁡</mo><mi>N</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(\log N)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mclose">)</span></span></span></span> selection).</li>
+<li><strong>Virtual File System (VFS)</strong>: A kernel abstraction layer providing a uniform <code>open/read/write</code> interface across diverse filesystems (<code>ext4</code>, <code>XFS</code>, <code>Btrfs</code>, <code>FAT32</code>, <code>NFS</code>), plus virtual pseudo-filesystems (<code>/proc</code> for process info, <code>/sys</code> for hardware/kernel objects).</li>
+</ul>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Feature</th>
+<th align="left">Traditional UNIX</th>
+<th align="left">Modern Linux</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Licensing</strong></td>
+<td align="left">Proprietary (AT&#x26;T / BSD derivatives)</td>
+<td align="left">Open Source (GNU GPL)</td>
+</tr>
+<tr>
+<td align="left"><strong>Kernel Model</strong></td>
+<td align="left">Monolithic</td>
+<td align="left">Monolithic with dynamic <strong>LKMs</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Scheduler</strong></td>
+<td align="left">Multilevel Feedback Queue</td>
+<td align="left"><strong>CFS</strong> + Real-Time (<code>SCHED_FIFO</code>, <code>SCHED_RR</code>)</td>
+</tr>
+<tr>
+<td align="left"><strong>File Systems</strong></td>
+<td align="left">UFS, JFS, ZFS</td>
+<td align="left"><code>ext4</code>, XFS, Btrfs via <strong>VFS</strong></td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+<h2 id="3-real-time-operating-systems-rtos--time-os">3. Real-Time Operating Systems (RTOS / Time OS)</h2>
+<p>A <strong>Real-Time Operating System (RTOS)</strong> is designed for time-critical applications where correctness depends not only on logical results, but also on <strong>meeting strict timing deadlines</strong>.</p>
+<h3 id="hard-vs-soft-rtos">Hard vs. Soft RTOS</h3>
+<ul>
+<li><strong>Hard RTOS</strong>: Missing a single deadline causes <strong>catastrophic system failure</strong> (e.g., car airbag controller, pacemaker, flight control, nuclear reactor). Examples: <strong>VxWorks, QNX, FreeRTOS, RTLinux</strong>.</li>
+<li><strong>Soft RTOS</strong>: Occasional missed deadlines degrade Quality of Service (QoS) without total failure (e.g., live video/audio streaming, gaming).</li>
+</ul>
+<h3 id="key-characteristics--scheduling">Key Characteristics &#x26; Scheduling</h3>
+<ul>
+<li><strong>Determinism</strong>: Bounded, predictable <strong>interrupt latency</strong> and <strong>context-switch (dispatch) latency</strong>.</li>
+<li><strong>Priority-Based Preemptive Scheduling</strong>:
+<ol>
+<li><strong>Rate Monotonic Scheduling (RMS)</strong>: Static-priority algorithm assigning higher priority to tasks with <strong>shorter periods</strong> (optimal among fixed-priority policies).</li>
+<li><strong>Earliest Deadline First (EDF)</strong>: Dynamic-priority algorithm assigning highest priority to the task with the <strong>nearest absolute deadline</strong> (achieves up to <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">100\%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">100%</span></span></span></span> CPU utilization).</li>
+</ol>
+</li>
+<li><strong>Priority Inversion</strong>: A high-priority task waits for a lock held by a low-priority task while a medium-priority task preempts the low-priority one. Solved using <strong>Priority Inheritance Protocol</strong> (temporarily elevates the low-priority holder to the waiting high priority).</li>
+</ul>
+<hr>
+<h2 id="4-mobile-operating-systems-case-studies-android--ios">4. Mobile Operating Systems (Case Studies: Android &#x26; iOS)</h2>
+<p>Mobile OSes are tailored for battery-powered handhelds with touchscreens, wireless radios, sensors (GPS, accelerometer), and strict security sandboxing.</p>
+<h3 id="case-study-a-android-google--open-handset-alliance">Case Study A: Android (Google / Open Handset Alliance)</h3>
+<ol>
+<li><strong>Linux Kernel</strong>: Handles hardware drivers (display, camera, Wi-Fi), <strong>Binder IPC</strong>, and aggressive power management (wakelocks, Doze mode).</li>
+<li><strong>Hardware Abstraction Layer (HAL)</strong>: Standard C/C++ interfaces separating Android framework from vendor hardware drivers.</li>
+<li><strong>Android Runtime (ART) &#x26; Native Libraries</strong>: Executes app bytecode (<code>.dex</code>) using <strong>Ahead-of-Time (AOT)</strong> and <strong>JIT</strong> compilation, alongside C/C++ libraries (SQLite, OpenGL ES/Vulkan, WebKit).</li>
+<li><strong>Application Framework</strong>: Provides Activity Manager, Window Manager, Content Providers, and Notification Manager.</li>
+<li><strong>Security</strong>: Each app runs in its own sandbox with a <strong>unique Linux UID</strong> and <strong>SELinux</strong> mandatory access control.</li>
+</ol>
+<h3 id="case-study-b-ios-apple">Case Study B: iOS (Apple)</h3>
+<ol>
+<li><strong>Core OS (XNU Hybrid Kernel)</strong>: Built on Darwin — combines the <strong>Mach microkernel</strong> (IPC, threads, virtual memory) with a <strong>BSD layer</strong> (POSIX, networking, security), plus hardware-enforced <strong>Secure Enclave</strong> encryption.</li>
+<li><strong>Core Services</strong>: SQLite, Core Location, iCloud, Grand Central Dispatch (GCD).</li>
+<li><strong>Media Layer</strong>: Metal (graphics), Core Audio, Core Animation.</li>
+<li><strong>Cocoa Touch</strong>: High-level UI and app lifecycle layer (<strong>UIKit</strong>, <strong>SwiftUI</strong>).</li>
+</ol>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Feature</th>
+<th align="left">Android</th>
+<th align="left">iOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Kernel</strong></td>
+<td align="left">Modified <strong>Linux Kernel</strong></td>
+<td align="left"><strong>XNU Hybrid Kernel</strong> (Mach + BSD)</td>
+</tr>
+<tr>
+<td align="left"><strong>Primary Languages</strong></td>
+<td align="left">Kotlin, Java (+ C/C++ NDK)</td>
+<td align="left">Swift, Objective-C</td>
+</tr>
+<tr>
+<td align="left"><strong>Runtime</strong></td>
+<td align="left"><strong>ART</strong> (AOT + JIT)</td>
+<td align="left">Native compiled ARM64 binaries</td>
+</tr>
+<tr>
+<td align="left"><strong>Ecosystem</strong></td>
+<td align="left">Open source (AOSP), multi-vendor</td>
+<td align="left">Proprietary, tightly integrated Apple hardware</td>
+</tr>
+</tbody>
+</table></div>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-5/os/unit-4-file-management/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 4: File Management</span> </a> <a href="/notes/sem-5/os/solved-pyqs/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Solved PYQs</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-unix-operating-system-case-study" class="toc-link depth-2" data-toc-slug="1-unix-operating-system-case-study"> 1. UNIX Operating System (Case Study) </a> </li><li> <a href="#layered-architecture" class="toc-link depth-3" data-toc-slug="layered-architecture"> Layered Architecture </a> </li><li> <a href="#core-subsystems" class="toc-link depth-3" data-toc-slug="core-subsystems"> Core Subsystems </a> </li><li> <a href="#2-linux-operating-system-case-study" class="toc-link depth-2" data-toc-slug="2-linux-operating-system-case-study"> 2. Linux Operating System (Case Study) </a> </li><li> <a href="#architecture--key-features" class="toc-link depth-3" data-toc-slug="architecture--key-features"> Architecture &amp; Key Features </a> </li><li> <a href="#3-real-time-operating-systems-rtos--time-os" class="toc-link depth-2" data-toc-slug="3-real-time-operating-systems-rtos--time-os"> 3. Real-Time Operating Systems (RTOS / Time OS) </a> </li><li> <a href="#hard-vs-soft-rtos" class="toc-link depth-3" data-toc-slug="hard-vs-soft-rtos"> Hard vs. Soft RTOS </a> </li><li> <a href="#key-characteristics--scheduling" class="toc-link depth-3" data-toc-slug="key-characteristics--scheduling"> Key Characteristics &amp; Scheduling </a> </li><li> <a href="#4-mobile-operating-systems-case-studies-android--ios" class="toc-link depth-2" data-toc-slug="4-mobile-operating-systems-case-studies-android--ios"> 4. Mobile Operating Systems (Case Studies: Android &amp; iOS) </a> </li><li> <a href="#case-study-a-android-google--open-handset-alliance" class="toc-link depth-3" data-toc-slug="case-study-a-android-google--open-handset-alliance"> Case Study A: Android (Google / Open Handset Alliance) </a> </li><li> <a href="#case-study-b-ios-apple" class="toc-link depth-3" data-toc-slug="case-study-b-ios-apple"> Case Study B: iOS (Apple) </a> </li> </ul> </aside> </div> </main> <script>
     (function () {
       // Mobile unit drawer toggle
       const mobileToggle = document.getElementById('mobile-unit-toggle');
