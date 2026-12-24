@@ -1,0 +1,242 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 4: 8085 Peripheral Interfacing (8255, 8254, 8279) - Microprocessor &amp; Interfaces (CSE) | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-4/mpi-cse/unit-4-8085-microprocessor-interfacing/"><meta name="description" content="Complete RTU 4th Sem (4CS3-04) MPI Unit 4 notes: I/O Interfacing (I/O-Mapped vs Memory-Mapped), 8255 Programmable Peripheral Interface (PPI), 8254 Programmable Interval Timer (6 Modes), and 8279 Keyboard/Display Interface."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 4: 8085 Peripheral Interfacing (8255, 8254, 8279) - Microprocessor &#38; Interfaces (CSE) | RTU Notes"><meta property="og:description" content="Complete RTU 4th Sem (4CS3-04) MPI Unit 4 notes: I/O Interfacing (I/O-Mapped vs Memory-Mapped), 8255 Programmable Peripheral Interface (PPI), 8254 Programmable Interval Timer (6 Modes), and 8279 Keyboard/Display Interface."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-4/mpi-cse/unit-4-8085-microprocessor-interfacing/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
+Request / Contribute
+</a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
+Contact Me
+</a> </li> </ul> <div class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation menu"> <i class="fas fa-bars"></i> </div> </div> </nav> <div class="container"> <nav class="breadcrumb" aria-label="Breadcrumb"> <a class="breadcrumb-item" href="/"> Home </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/"> Notes </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/year-2/"> 2nd Year </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/year-2/sem-4/"> Sem 4 </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><a class="breadcrumb-item" href="/notes/sem-4/mpi-cse/"> MPI_CSE </a><span class="breadcrumb-sep" aria-hidden="true">
+&gt;
+</span><span class="breadcrumb-item active">Unit 4</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> MPI_CSE Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">MPI_CSE · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-4/mpi-cse/unit-1-introduction-to-microprocessor/" class="unit-nav-link "> Unit 1: 8085 Microprocessor Architecture, Buses &amp; Memory </a> </li><li> <a href="/notes/sem-4/mpi-cse/unit-2-software-architectureof-the-microprocessor/" class="unit-nav-link "> Unit 2: 8085 Instruction Set, Addressing Modes &amp; Timing </a> </li><li> <a href="/notes/sem-4/mpi-cse/unit-3-assembly-language-programming/" class="unit-nav-link "> Unit 3: Advanced Assembly, Interrupts, Stack &amp; Memory Interfacing </a> </li><li> <a href="/notes/sem-4/mpi-cse/unit-4-8085-microprocessor-interfacing/" class="unit-nav-link active"> Unit 4: 8085 Peripheral Interfacing (8255, 8254, 8279) </a> </li><li> <a href="/notes/sem-4/mpi-cse/unit-5-microprocessor-application/" class="unit-nav-link "> Unit 5: Microprocessor Applications &amp; Serial/Parallel Interfaces </a> </li><li> <a href="/notes/sem-4/mpi-cse/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">MPI_CSE · Sem 4</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 4: 8085 Peripheral Interfacing (8255, 8254, 8279)</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 5 min read</span> <span>Updated: 2026-12-23</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Microprocessor+%26+Interfaces+%28CSE%29&entry.1753262571=Unit+4%3A+8085+Peripheral+Interfacing+%288255%2C+8254%2C+8279%29&entry.616813986=2nd+Year+%28Semester+4%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">I/O Interfacing (Isolated vs Memory-Mapped)</span><span class="topic-chip">8255 PPI Architecture &amp; Modes</span><span class="topic-chip">8254 PIT &amp; Operating Modes</span><span class="topic-chip">8279 Keyboard &amp; Display Interface</span> </div> </header> <div class="prose" id="article-prose">  <h2 id="1-interfacing-of-inputoutput-devices">1. Interfacing of Input/Output Devices</h2>
+<p>An 8085 communicates with I/O devices using either <strong>I/O-Mapped I/O</strong> or <strong>Memory-Mapped I/O</strong>:</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Feature</th>
+<th align="left">I/O-Mapped I/O (Isolated I/O)</th>
+<th align="left">Memory-Mapped I/O</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Address Width</strong></td>
+<td align="left">8-bit (<code>00H–FFH</code>, max 256 ports)</td>
+<td align="left">16-bit (<code>0000H–FFFFH</code>, shares 64 KB space)</td>
+</tr>
+<tr>
+<td align="left"><strong>Control Signal</strong></td>
+<td align="left"><code>IO/</code><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mtext>M</mtext><mo stretchy="true">‾</mo></mover><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\overline{\text{M}} = 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8833em;"></span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">M</span></span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mtext>IOR</mtext><mo stretchy="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\overline{\text{IOR}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8833em;"></span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">IOR</span></span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mtext>IOW</mtext><mo stretchy="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\overline{\text{IOW}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8833em;"></span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">IOW</span></span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span>)</td>
+<td align="left"><code>IO/</code><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mtext>M</mtext><mo stretchy="true">‾</mo></mover><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\overline{\text{M}} = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8833em;"></span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">M</span></span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mtext>MEMR</mtext><mo stretchy="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\overline{\text{MEMR}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8833em;"></span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">MEMR</span></span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mtext>MEMW</mtext><mo stretchy="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\overline{\text{MEMW}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8833em;"></span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">MEMW</span></span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span>)</td>
+</tr>
+<tr>
+<td align="left"><strong>Instructions Used</strong></td>
+<td align="left"><code>IN port</code>, <code>OUT port</code> only</td>
+<td align="left">Any memory instruction (<code>LDA</code>, <code>STA</code>, <code>MOV A, M</code>, <code>ADD M</code>)</td>
+</tr>
+<tr>
+<td align="left"><strong>Decoding Hardware</strong></td>
+<td align="left">Simpler (8 address lines)</td>
+<td align="left">Larger (16 address lines)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Data Transfer Schemes</strong>: <em>Programmed I/O</em> (CPU polls status), <em>Interrupt-Driven I/O</em> (peripheral interrupts CPU when ready), and <em>DMA</em> (peripheral transfers blocks directly to/from RAM via <code>HOLD</code>/<code>HLDA</code>).</li>
+</ul>
+<hr>
+<h2 id="2-8255-programmable-peripheral-interface-ppi">2. 8255 Programmable Peripheral Interface (PPI)</h2>
+<p>The <strong>Intel 8255A</strong> is a general-purpose parallel I/O IC providing <strong>24 programmable I/O pins</strong> organized into three 8-bit ports: <strong>Port A (<code>PA7–PA0</code>)</strong>, <strong>Port B (<code>PB7–PB0</code>)</strong>, and <strong>Port C (<code>PC7–PC0</code>, split into <code>PC_upper</code> and <code>PC_lower</code>)</strong>.</p>
+<h3 id="port-addressing-a1-a0">Port Addressing (<code>A1, A0</code>)</h3>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="center"><code>A1</code></th>
+<th align="center"><code>A0</code></th>
+<th align="left">Selected Register</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><code>0</code></td>
+<td align="center"><code>0</code></td>
+<td align="left"><strong>Port A</strong></td>
+</tr>
+<tr>
+<td align="center"><code>0</code></td>
+<td align="center"><code>1</code></td>
+<td align="left"><strong>Port B</strong></td>
+</tr>
+<tr>
+<td align="center"><code>1</code></td>
+<td align="center"><code>0</code></td>
+<td align="left"><strong>Port C</strong></td>
+</tr>
+<tr>
+<td align="center"><code>1</code></td>
+<td align="center"><code>1</code></td>
+<td align="left"><strong>Control Word Register (CWR)</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="operating-modes-of-8255">Operating Modes of 8255</h3>
+<ol>
+<li><strong>BSR Mode (Bit Set/Reset, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>7</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D_7 = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">7</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span>)</strong>: Used only for <strong>Port C</strong> to set or reset individual bits (<code>PC0–PC7</code>) without disturbing other bits (useful for control/handshake signals).</li>
+<li><strong>I/O Mode (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>7</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D_7 = 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">7</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>)</strong>:
+<ul>
+<li><strong>Mode 0 (Simple / Basic I/O)</strong>: Each port (<code>A</code>, <code>B</code>, <code>C_upper</code>, <code>C_lower</code>) acts as a simple latched input or output port with no handshaking.</li>
+<li><strong>Mode 1 (Strobed / Handshake I/O)</strong>: Ports A and B transfer data using handshake signals (<code>STB</code>, <code>IBF</code>, <code>OBF</code>, <code>INTR</code>) borrowed from Port C.</li>
+<li><strong>Mode 2 (Bidirectional Bus)</strong>: Only <strong>Port A</strong> can both send and receive data on the same 8 lines using 5 handshake pins from Port C.</li>
+</ul>
+</li>
+</ol>
+<h3 id="control-word-format-io-mode-d71d_7--1d71">Control Word Format (I/O Mode, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>7</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D_7 = 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">7</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>)</h3>
+<p><code>[D7=1 | D6 D5: Mode A | D4: PA (1=In,0=Out) | D3: PCu | D2: Mode B | D1: PB | D0: PCl]</code></p>
+<ul>
+<li><em>Example</em>: Configure all ports as Output in Mode 0 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>  </mtext><mo>⟹</mo><mtext>  </mtext></mrow><annotation encoding="application/x-tex">\implies</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.549em;vertical-align:-0.024em;"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">⟹</span><span class="mspace" style="margin-right:0.2778em;"></span></span></span></span> Control Word = <code>1000 0000</code> = <strong><code>80H</code></strong>.
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="asm"><code><span class="line"><span style="color:#E1E4E8">MVI A, </span><span style="color:#79B8FF">80H</span></span>
+<span class="line"><span style="color:#F97583">OUT</span><span style="color:#79B8FF"> 83H</span><span style="color:#6A737D">      ; Write 80H to CWR (assuming CWR at port 83H)</span></span></code></pre>
+</li>
+</ul>
+<hr>
+<h2 id="3-8254-programmable-interval-timer-pit">3. 8254 Programmable Interval Timer (PIT)</h2>
+<p>The <strong>Intel 8254</strong> generates accurate hardware time delays, event counts, and square-wave clocks, relieving the CPU from software delay loops.</p>
+<h3 id="architecture--addressing">Architecture &#x26; Addressing</h3>
+<ul>
+<li>Contains <strong>three independent 16-bit down-counters (<code>Counter 0</code>, <code>Counter 1</code>, <code>Counter 2</code>)</strong>, each with <strong><code>CLK</code></strong>, <strong><code>GATE</code></strong> (enable/trigger), and <strong><code>OUT</code></strong> pins.</li>
+<li><strong>Addressing (<code>A1, A0</code>)</strong>: <code>00</code> = Counter 0, <code>01</code> = Counter 1, <code>10</code> = Counter 2, <code>11</code> = Control Word Register.</li>
+<li><strong>Control Word Format</strong>: <code>[SC1 SC0 (Select Counter) | RW1 RW0 (Read/Write) | M2 M1 M0 (Mode) | BCD (0=Bin, 1=BCD)]</code>.</li>
+</ul>
+<h3 id="six-operating-modes-of-8254">Six Operating Modes of 8254</h3>
+<ol>
+<li><strong>Mode 0 — Interrupt on Terminal Count</strong>: <code>OUT</code> starts LOW; goes HIGH when counter reaches <code>0</code> (used as an event counter / one-shot interrupt).</li>
+<li><strong>Mode 1 — Hardware Retriggerable One-Shot</strong>: Rising edge on <code>GATE</code> pulls <code>OUT</code> LOW for <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span> clock cycles, then returns HIGH.</li>
+<li><strong>Mode 2 — Rate Generator</strong>: Periodic divide-by-<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span> pulse generator (<code>OUT</code> is HIGH for <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N-1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> cycles, LOW for 1 cycle).</li>
+<li><strong>Mode 3 — Square Wave Generator</strong>: Produces a symmetric square wave (HIGH for <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">N/2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mord">/2</span></span></span></span>, LOW for <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">N/2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mord">/2</span></span></span></span>) — commonly used for <strong>baud-rate generation</strong>.</li>
+<li><strong>Mode 4 — Software Triggered Strobe</strong>: Loading count starts countdown; <code>OUT</code> pulses LOW for 1 clock cycle at terminal count.</li>
+<li><strong>Mode 5 — Hardware Triggered Strobe</strong>: Similar to Mode 4, but triggered by a rising edge on <code>GATE</code>.</li>
+</ol>
+<hr>
+<h2 id="4-8279-programmable-keyboard--display-interface">4. 8279 Programmable Keyboard / Display Interface</h2>
+<p>The <strong>Intel 8279</strong> simultaneously interfaces a <strong>matrix keyboard</strong> and a <strong>multiplexed LED display</strong> to the 8085 without CPU polling overhead.</p>
+<h3 id="major-functional-sections">Major Functional Sections</h3>
+<ol>
+<li><strong>Keyboard Section</strong>:
+<ul>
+<li>Scans up to an <strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>×</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">8 \times 8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span> (64-key) matrix</strong> using scan lines <code>SL0–SL3</code> and return lines <code>RL0–RL7</code>.</li>
+<li>Built-in hardware <strong>key debouncing</strong> (~10 ms).</li>
+<li><strong>8-byte FIFO / Sensor RAM</strong>: Stores pressed key codes and asserts <strong><code>IRQ</code></strong> to interrupt the 8085.</li>
+<li><strong>2-Key Lockout</strong> (ignores simultaneous second key until first is released) vs. <strong>N-Key Rollover</strong> (records multiple simultaneous key presses in FIFO order).</li>
+</ul>
+</li>
+<li><strong>Display Section</strong>:
+<ul>
+<li>Drives up to <strong>16 7-segment LEDs</strong> (or 16 digits) via <strong>16-byte Display RAM</strong> and segment outputs <code>OUT A0–A3</code> and <code>OUT B0–B3</code>.</li>
+<li>Supports <strong>Left Entry</strong> (typewriter style) and <strong>Right Entry</strong> (calculator style) display modes.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="5-rtu-exam-important-questions-unit-4">5. RTU Exam Important Questions (Unit 4)</h2>
+<ol>
+<li>Compare <strong>I/O-Mapped I/O</strong> and <strong>Memory-Mapped I/O</strong> in 8085.</li>
+<li>Draw the internal block diagram of <strong>8255 PPI</strong>. Explain <strong>BSR mode</strong> and <strong>Modes 0, 1, and 2</strong> with control word format.</li>
+<li>Draw the block diagram of <strong>8254 PIT</strong> and explain all <strong>6 operating modes</strong>.</li>
+<li>Explain the architecture, keyboard scanning (<strong>2-key lockout vs. N-key rollover</strong>), and display section of <strong>8279</strong>.</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-4/mpi-cse/unit-3-assembly-language-programming/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 3: Advanced Assembly, Interrupts, Stack &amp; Memory Interfacing</span> </a> <a href="/notes/sem-4/mpi-cse/unit-5-microprocessor-application/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 5: Microprocessor Applications &amp; Serial/Parallel Interfaces</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-interfacing-of-inputoutput-devices" class="toc-link depth-2" data-toc-slug="1-interfacing-of-inputoutput-devices"> 1. Interfacing of Input/Output Devices </a> </li><li> <a href="#2-8255-programmable-peripheral-interface-ppi" class="toc-link depth-2" data-toc-slug="2-8255-programmable-peripheral-interface-ppi"> 2. 8255 Programmable Peripheral Interface (PPI) </a> </li><li> <a href="#port-addressing-a1-a0" class="toc-link depth-3" data-toc-slug="port-addressing-a1-a0"> Port Addressing (A1, A0) </a> </li><li> <a href="#operating-modes-of-8255" class="toc-link depth-3" data-toc-slug="operating-modes-of-8255"> Operating Modes of 8255 </a> </li><li> <a href="#control-word-format-io-mode-d71d_7--1d71" class="toc-link depth-3" data-toc-slug="control-word-format-io-mode-d71d_7--1d71"> Control Word Format (I/O Mode, D7=1D_7 = 1D7​=1) </a> </li><li> <a href="#3-8254-programmable-interval-timer-pit" class="toc-link depth-2" data-toc-slug="3-8254-programmable-interval-timer-pit"> 3. 8254 Programmable Interval Timer (PIT) </a> </li><li> <a href="#architecture--addressing" class="toc-link depth-3" data-toc-slug="architecture--addressing"> Architecture &amp; Addressing </a> </li><li> <a href="#six-operating-modes-of-8254" class="toc-link depth-3" data-toc-slug="six-operating-modes-of-8254"> Six Operating Modes of 8254 </a> </li><li> <a href="#4-8279-programmable-keyboard--display-interface" class="toc-link depth-2" data-toc-slug="4-8279-programmable-keyboard--display-interface"> 4. 8279 Programmable Keyboard / Display Interface </a> </li><li> <a href="#major-functional-sections" class="toc-link depth-3" data-toc-slug="major-functional-sections"> Major Functional Sections </a> </li><li> <a href="#5-rtu-exam-important-questions-unit-4" class="toc-link depth-2" data-toc-slug="5-rtu-exam-important-questions-unit-4"> 5. RTU Exam Important Questions (Unit 4) </a> </li> </ul> </aside> </div> </main> <script>
+    (function () {
+      // Mobile unit drawer toggle
+      const mobileToggle = document.getElementById('mobile-unit-toggle');
+      const leftSidebar = document.getElementById('gfg-left-sidebar');
+      if (mobileToggle && leftSidebar) {
+        mobileToggle.addEventListener('click', () => {
+          leftSidebar.classList.toggle('open');
+        });
+      }
+
+      // Download PDF (Print-to-PDF)
+      const pdfBtn = document.getElementById('download-pdf-btn');
+      if (pdfBtn) {
+        pdfBtn.addEventListener('click', () => {
+          window.print();
+        });
+      }
+
+      // Add Copy button to code blocks
+      const prose = document.getElementById('article-prose');
+      if (prose) {
+        prose.querySelectorAll('pre').forEach((pre) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'code-copy-btn';
+          btn.textContent = 'Copy';
+          btn.addEventListener('click', async () => {
+            const code = pre.querySelector('code')?.innerText || pre.innerText;
+            try {
+              await navigator.clipboard.writeText(code);
+              btn.textContent = 'Copied!';
+              setTimeout(() => (btn.textContent = 'Copy'), 1600);
+            } catch {
+              btn.textContent = 'Error';
+            }
+          });
+          pre.appendChild(btn);
+        });
+      }
+
+      // Scroll-spy for right-side TOC
+      const tocLinks = Array.from(document.querySelectorAll('#toc-list .toc-link'));
+      if (tocLinks.length > 0 && 'IntersectionObserver' in window) {
+        const headingEls = tocLinks
+          .map((link) => document.getElementById(link.getAttribute('data-toc-slug')))
+          .filter(Boolean);
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                tocLinks.forEach((l) => l.classList.remove('active'));
+                const activeLink = tocLinks.find(
+                  (l) => l.getAttribute('data-toc-slug') === entry.target.id
+                );
+                if (activeLink) activeLink.classList.add('active');
+                break;
+              }
+            }
+          },
+          { rootMargin: '-80px 0px -65% 0px', threshold: 0.1 }
+        );
+
+        headingEls.forEach((el) => observer.observe(el));
+      }
+    })();
+  </script>  <footer class="footer"> <div class="container footer-content"> <div class="social-icons"> <a href="https://instagram.com/tech_soul_boy" aria-label="Instagram" target="_blank" rel="noopener noreferrer"> <i class="fab fa-instagram"></i> </a> <a href="https://www.linkedin.com/in/yuvraj-pratap-singh-802773256" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"> <i class="fab fa-linkedin-in"></i> </a> </div> <p>
+&copy; <span id="dynamic-year">2026</span> All rights reserved to  <a href="https://dev.rtunotes.in/" target="_blank" rel="noopener noreferrer">
+Yuvraj Pratap Singh
+</a>.
+</p> <a href="/privacy-policy/" class="privacy-policy">Privacy Policy</a> </div> </footer> <script>
+      (function () {
+        const toggle = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+        if (toggle && navLinks) {
+          toggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navLinks.classList.toggle('active');
+          });
+          document.addEventListener('click', (e) => {
+            if (!navLinks.contains(e.target) && !toggle.contains(e.target)) {
+              navLinks.classList.remove('active');
+            }
+          });
+        }
+        const yearEl = document.getElementById('dynamic-year');
+        if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+      })();
+    </script> </body> </html>
