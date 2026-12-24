@@ -37,7 +37,7 @@ updatedAt: "2026-12-23"
 
 ## 2. Linear Measurements & Tape Corrections
 
-- **Instruments**: Chains ($20\text{ m}, 30\text{ m}$), Tapes (Linen, Metallic, Steel, **Invar**—lowest thermal expansion), Ranging Rods ($2\text{–}3\text{ m}$), Arrows, Pegs, Cross-Staff / Optical Square (for $90^\circ$ offsets).
+- **Instruments**: Chains ($20\text{ m}, 30\text{ m}$), Tapes (Linen, Metallic, Steel, **Invar**—lowest thermal expansion), Ranging Rods ($2\text{-}3\text{ m}$), Arrows, Pegs, Cross-Staff / Optical Square (for $90^\circ$ offsets).
 - **Ranging**: Aligning intermediate points on a straight survey line—**Direct Ranging** (ends intervisible) vs. **Indirect / Reciprocal Ranging** (hill/obstruction blocks line of sight).
 - **Measurements on Sloping Ground**:
   - *Direct*: **Stepping Method** (measuring short horizontal segments).

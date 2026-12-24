@@ -43,7 +43,7 @@ A **Steam Boiler** (steam generator) is a closed metallic vessel in which water 
 3. **According to Method of Water Circulation**:
    - *Natural Circulation*: Density difference between hot and cold water (e.g., *Babcock & Wilcox*).
    - *Forced Circulation*: Uses a centrifugal pump (e.g., *LaMont, Benson, Velox*).
-4. **According to Pressure**: Low pressure ($< 15\text{ bar}$), Medium pressure ($15\text{–}80\text{ bar}$), High pressure ($> 80\text{ bar}$), Supercritical ($> 221.2\text{ bar}$).
+4. **According to Pressure**: Low pressure ($< 15\text{ bar}$), Medium pressure ($15\text{-}80\text{ bar}$), High pressure ($> 80\text{ bar}$), Supercritical ($> 221.2\text{ bar}$).
 5. **According to Furnace Position**: Internally fired (*Cochran, Lancashire*) vs. Externally fired (*Babcock & Wilcox*).
 
 ### Fire-Tube vs. Water-Tube Boilers
@@ -60,7 +60,7 @@ A **Steam Boiler** (steam generator) is a closed metallic vessel in which water 
 ### Important Types of Boilers
 - **Cochran Boiler**: Vertical, multi-tubular, internally fired, natural-circulation fire-tube boiler. Compact; used for small steam demands (process industries).
 - **Lancashire Boiler**: Horizontal, stationary, internally fired, natural-circulation fire-tube boiler with **two internal flue tubes**. Reliable, handles fluctuating loads well.
-- **Babcock & Wilcox Boiler**: Horizontal, externally fired, natural-circulation **water-tube** boiler with inclined water tubes ($10^\circ\text{–}15^\circ$) connected to uptake/downtake headers and a steam-and-water drum. Widely used in power generation.
+- **Babcock & Wilcox Boiler**: Horizontal, externally fired, natural-circulation **water-tube** boiler with inclined water tubes ($10^\circ\text{-}15^\circ$) connected to uptake/downtake headers and a steam-and-water drum. Widely used in power generation.
 - **Benson Boiler**: High-pressure, drumless, forced-circulation, once-through **supercritical** water-tube boiler ($> 221.2\text{ bar}$), avoiding bubble formation.
 
 ### Boiler Mountings vs. Accessories

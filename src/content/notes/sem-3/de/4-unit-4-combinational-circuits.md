@@ -63,10 +63,10 @@ Uses 4 Full Adders with XOR gates on each $B_i$ input controlled by a Mode bit $
 
 ## 4. BCD Adder
 
-A **BCD Adder** adds two 4-bit BCD digits ($0000_2\text{–}1001_2$) plus a carry-in $C_{in}$ and produces a valid 4-bit BCD sum ($0\text{–}9$) and a decimal carry-out $C_{out}$.
+A **BCD Adder** adds two 4-bit BCD digits ($0000_2\text{-}1001_2$) plus a carry-in $C_{in}$ and produces a valid 4-bit BCD sum ($0\text{-}9$) and a decimal carry-out $C_{out}$.
 
 - **Stage 1**: Add the two BCD inputs using a 4-bit binary adder to get intermediate sum $Z_8 Z_4 Z_2 Z_1$ and binary carry $K$.
-- **Correction Condition**: A correction is needed if the sum exceeds $9$ ($1010\text{–}1111$) **or** if $K = 1$:
+- **Correction Condition**: A correction is needed if the sum exceeds $9$ ($1010\text{-}1111$) **or** if $K = 1$:
   $$C_{out} = K + Z_8 Z_4 + Z_8 Z_2$$
 - **Stage 2**: Feed $C_{out}$ to a second 4-bit binary adder to add **$0110_2$ ($6$)** when $C_{out} = 1$ (or $0000_2$ when $C_{out} = 0$).
 
@@ -84,11 +84,11 @@ Performs the inverse of a decoder: converts $2^n$ active input lines into an $n$
 - **Priority Encoder**: Resolves ambiguity when multiple inputs are `1` simultaneously by encoding the **highest-priority active input**, and outputs a **Valid bit ($V$)** indicating at least one input is active.
 
 ### BCD to 7-Segment Decoder (IC 7447 / 7448)
-Converts a 4-bit BCD digit ($0\text{–}9$) into 7 output signals ($a, b, c, d, e, f, g$) to drive a 7-segment LED display:
+Converts a 4-bit BCD digit ($0\text{-}9$) into 7 output signals ($a, b, c, d, e, f, g$) to drive a 7-segment LED display:
 - **Common Cathode (CC, e.g., 7448)**: Cathodes tied to GND; segments turn ON with **active-HIGH (`1`)**.
 - **Common Anode (CA, e.g., 7447)**: Anodes tied to $+V_{CC}$; segments turn ON with **active-LOW (`0`)**.
 
-| BCD Digit | Active Segments ($a\text{–}g$) | BCD Digit | Active Segments ($a\text{–}g$) |
+| BCD Digit | Active Segments ($a\text{-}g$) | BCD Digit | Active Segments ($a\text{-}g$) |
 | :---: | :--- | :---: | :--- |
 | **0** | $a, b, c, d, e, f$ | **5** | $a, c, d, f, g$ |
 | **1** | $b, c$ | **6** | $a, c, d, e, f, g$ |

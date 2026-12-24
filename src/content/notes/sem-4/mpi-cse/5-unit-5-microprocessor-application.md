@@ -38,7 +38,7 @@ A **$4 \times 4$ Matrix Keyboard** (16 keys) uses only **8 I/O lines** (4 Rows a
 
 ### Scanning Algorithm
 1. **Detect Key Press**: Output `0000` on all 4 rows and read columns. If any column reads `0`, a key is pressed.
-2. **Debounce**: Wait **$10–20\text{ ms}$** and re-check to ignore mechanical contact bounce.
+2. **Debounce**: Wait **$10-20\text{ ms}$** and re-check to ignore mechanical contact bounce.
 3. **Identify Key**: Ground **one row at a time** (`1110`, `1101`, `1011`, `0111`) and read the column lines to locate the exact `(row, column)` intersection, then fetch the key code from a lookup table.
 
 ---
@@ -47,7 +47,7 @@ A **$4 \times 4$ Matrix Keyboard** (16 keys) uses only **8 I/O lines** (4 Rows a
 
 Designing a complete 8085-based Microprocessor Unit (MPU) involves four hardware blocks:
 1. **Clock & Reset**: $6\text{ MHz}$ crystal across $X_1, X_2$ (giving $3\text{ MHz}$ clock) + `RC` power-on reset circuit at $\overline{\text{RESET IN}}$.
-2. **Bus Demultiplexing & Buffering**: `74LS373` latch clocked by `ALE` separates $A_7–A_0$ from $AD_7–AD_0$; bidirectional buffer `74LS245` boosts drive capability.
+2. **Bus Demultiplexing & Buffering**: `74LS373` latch clocked by `ALE` separates $A_7-A_0$ from $AD_7-AD_0$; bidirectional buffer `74LS245` boosts drive capability.
 3. **Memory Subsystem**: `74LS138` 3-to-8 decoder generates $\overline{\text{CS}}$ for EPROM (`0000H` onward) and SRAM.
 4. **I/O & Interrupts**: `8255` (parallel I/O), `8251` (serial), and `8259` (interrupts) interfaced via I/O-mapped or memory-mapped decoding.
 

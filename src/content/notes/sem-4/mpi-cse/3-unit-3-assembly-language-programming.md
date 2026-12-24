@@ -108,12 +108,12 @@ WAIT:  DCR C
 ## 5. Memory Interfacing
 
 To interface a memory chip (RAM or EPROM) of size $2^k$ bytes with the 8085:
-1. **Address Lines**: Connect the lower $k$ demultiplexed address lines ($A_{k-1}–A_0$) directly to the memory chip's address pins.
-2. **Data Lines**: Connect $D_7–D_0$ to the memory chip's data pins.
+1. **Address Lines**: Connect the lower $k$ demultiplexed address lines ($A_{k-1}-A_0$) directly to the memory chip's address pins.
+2. **Data Lines**: Connect $D_7-D_0$ to the memory chip's data pins.
 3. **Control Signals**: Connect $\overline{\text{RD}}$ to $\overline{\text{OE}}$ (Output Enable) and $\overline{\text{WR}}$ to $\overline{\text{WE}}$ (Write Enable, for RAM only).
-4. **Chip Select ($\overline{\text{CS}}$) Decoding**: Combine the remaining upper address lines ($A_{15}–A_k$) with `IO/`$\overline{\text{M}}$ (`= 0`) using NAND gates or a **3-to-8 Decoder (`74LS138`)** to activate $\overline{\text{CS}}$ only within the assigned address range.
+4. **Chip Select ($\overline{\text{CS}}$) Decoding**: Combine the remaining upper address lines ($A_{15}-A_k$) with `IO/`$\overline{\text{M}}$ (`= 0`) using NAND gates or a **3-to-8 Decoder (`74LS138`)** to activate $\overline{\text{CS}}$ only within the assigned address range.
 
-*Example*: For an **$8\text{ KB}$ ($2^{13}$) RAM** at **`2000H–3FFFH`**, $A_{12}–A_0$ go to the chip, while $A_{15}, A_{14}, A_{13}$ (`001` binary) + `IO/`$\overline{\text{M}} = 0$ drive output `Y1` of a `74LS138` to enable $\overline{\text{CS}}$.
+*Example*: For an **$8\text{ KB}$ ($2^{13}$) RAM** at **`2000H–3FFFH`**, $A_{12}-A_0$ go to the chip, while $A_{15}, A_{14}, A_{13}$ (`001` binary) + `IO/`$\overline{\text{M}} = 0$ drive output `Y1` of a `74LS138` to enable $\overline{\text{CS}}$.
 
 ---
 

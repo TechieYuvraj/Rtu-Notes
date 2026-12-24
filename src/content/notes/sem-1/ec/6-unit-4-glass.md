@@ -34,7 +34,7 @@ For continuous large-scale production, a **Regenerative Tank Furnace** is used:
 4. **Decolorizers / Colorants**: $\text{MnO}_2$ (removes green tint of $\text{Fe}^{2+}$), $\text{CoO}$ (blue), $\text{Cr}_2\text{O}_3$ (green).
 
 ### Manufacturing Steps
-1. **Melting** ($1400^\circ\text{–}1500^\circ\text{C}$): The batch is fed continuously into the **melting end** of the rectangular refractory tank heated by producer gas/oil flames (with regenerators recovering waste heat):
+1. **Melting** ($1400^\circ\text{-}1500^\circ\text{C}$): The batch is fed continuously into the **melting end** of the rectangular refractory tank heated by producer gas/oil flames (with regenerators recovering waste heat):
    $$\text{Na}_2\text{CO}_3 + \text{SiO}_2 \longrightarrow \text{Na}_2\text{SiO}_3 + \text{CO}_2\uparrow$$
    $$\text{CaCO}_3 + \text{SiO}_2 \longrightarrow \text{CaSiO}_3 + \text{CO}_2\uparrow$$
 2. **Refining (Fining)**: Molten glass flows to the **working end** through a submerged throat; gas bubbles ($\text{CO}_2, \text{SO}_2$) escape, leaving clear bubble-free molten glass.
@@ -58,5 +58,5 @@ When hot shaped glass cools rapidly in open air, the **outer surface cools and s
 | **Soft Glass (Soda-Lime)** | $\text{Na}_2\text{O}\cdot\text{CaO}\cdot 6\text{SiO}_2$ | Low melting point, easy to work, low thermal shock resistance, attacked by strong alkalis | Window panes, bottles, jars, electric bulbs |
 | **Hard Glass (Potash-Lime)** | $\text{K}_2\text{O}\cdot\text{CaO}\cdot 6\text{SiO}_2$ | Higher softening temperature, better chemical & thermal resistance than soft glass | Combustion tubes, high-temp lab glassware |
 | **Borosilicate Glass (Pyrex / Jena)** | $\text{SiO}_2\ (80\%) + \text{B}_2\text{O}_3\ (13\%) + \text{Na}_2\text{O} + \text{Al}_2\text{O}_3$ | **Very low thermal expansion**, high thermal shock & chemical resistance | Lab flasks/beakers, ovenware, pharmaceutical vials |
-| **Glass Wool** | Fine, fibrous entangled glass threads ($5\text{–}10\ \mu\text{m}$) | Extremely low thermal conductivity (traps air), fireproof, sound-absorbing, acid-resistant | Thermal insulation (ovens, pipes, roofs), acoustic panels |
+| **Glass Wool** | Fine, fibrous entangled glass threads ($5\text{-}10\ \mu\text{m}$) | Extremely low thermal conductivity (traps air), fireproof, sound-absorbing, acid-resistant | Thermal insulation (ovens, pipes, roofs), acoustic panels |
 | **Safety Glass** | **Laminated**: Two glass sheets bonded with PVB plastic interlayer.<br>**Toughened**: Heat-treated & rapidly air-quenched. | Does **not shatter into sharp splinters** on impact (laminated sticks to plastic; toughened crumbles into dull pebbles) | Automobile windshields, bulletproof glass, doors, skylights |

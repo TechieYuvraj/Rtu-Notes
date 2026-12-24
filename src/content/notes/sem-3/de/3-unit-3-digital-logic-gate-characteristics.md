@@ -84,7 +84,7 @@ Combines a **PMOS Pull-Up Network (PUN)** (conducts when gate input $= 0$) and a
 - **CMOS NAND (2-input)**: PMOS in **parallel** (pull-up), NMOS in **series** (pull-down).
 - **CMOS NOR (2-input)**: PMOS in **series** (pull-up), NMOS in **parallel** (pull-down).
 
-**CMOS Advantages**: Near-zero **static power dissipation** (one network is always OFF in steady state), wide supply range ($3\text{–}15\text{ V}$ or $1.8\text{–}5\text{ V}$), very high **fan-out** ($> 50$), and highest **noise margin** ($\approx 45\%$ of $V_{DD}$).
+**CMOS Advantages**: Near-zero **static power dissipation** (one network is always OFF in steady state), wide supply range ($3\text{-}15\text{ V}$ or $1.8\text{-}5\text{ V}$), very high **fan-out** ($> 50$), and highest **noise margin** ($\approx 45\%$ of $V_{DD}$).
 
 ---
 
@@ -93,7 +93,7 @@ Combines a **PMOS Pull-Up Network (PUN)** (conducts when gate input $= 0$) and a
 - **RTL (Resistor–Transistor Logic)**: Inputs connect via base resistors to parallel NPN transistors sharing a common collector resistor $\to$ **NOR** gate. *(Obsolete: poor noise margin, low fan-out, slow.)*
 - **DTL (Diode–Transistor Logic)**: Input diodes form an AND gate followed by level-shifting diodes and an inverting BJT $\to$ **NAND** gate. *(Precursor to TTL; better noise margin than RTL.)*
 - **ECL (Emitter-Coupled Logic)**: Uses a **differential amplifier** input stage + emitter-follower outputs with negative supply ($V_{EE} = -5.2\text{ V}$).
-  - Transistors operate strictly in the **active/cutoff region (never saturated)** $\implies$ **fastest logic family** ($t_{pd} \approx 0.5\text{–}2\text{ ns}$).
+  - Transistors operate strictly in the **active/cutoff region (never saturated)** $\implies$ **fastest logic family** ($t_{pd} \approx 0.5\text{-}2\text{ ns}$).
   - Provides **complementary outputs simultaneously (OR and NOR)**.
   - *Drawback*: Highest power dissipation and low noise margin.
 
@@ -105,10 +105,10 @@ Combines a **PMOS Pull-Up Network (PUN)** (conducts when gate input $= 0$) and a
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Basic Gate** | NOR | NAND | NAND | OR / NOR | NAND / NOR |
 | **Active Devices** | Resistors + BJTs | Diodes + BJTs | BJTs | Non-sat. BJTs | PMOS + NMOS |
-| **Propagation Delay** | $\sim 12\text{ ns}$ | $\sim 30\text{ ns}$ | $\sim 10\text{ ns}$ | **$\sim 1\text{–}2\text{ ns}$ (Fastest)** | $\sim 10\text{–}25\text{ ns}$ (classic) |
-| **Static Power / Gate** | $12\text{ mW}$ | $10\text{ mW}$ | $10\text{ mW}$ | $40\text{–}55\text{ mW}$ | **$< 0.01\text{ mW}$ (Lowest)** |
+| **Propagation Delay** | $\sim 12\text{ ns}$ | $\sim 30\text{ ns}$ | $\sim 10\text{ ns}$ | **$\sim 1\text{-}2\text{ ns}$ (Fastest)** | $\sim 10\text{-}25\text{ ns}$ (classic) |
+| **Static Power / Gate** | $12\text{ mW}$ | $10\text{ mW}$ | $10\text{ mW}$ | $40\text{-}55\text{ mW}$ | **$< 0.01\text{ mW}$ (Lowest)** |
 | **Noise Immunity** | Poor | Fair | Good | Poor | **Excellent** |
-| **Fan-out** | $4\text{–}5$ | $8$ | $10$ | $25$ | **$> 50$** |
+| **Fan-out** | $4\text{-}5$ | $8$ | $10$ | $25$ | **$> 50$** |
 
 ---
 

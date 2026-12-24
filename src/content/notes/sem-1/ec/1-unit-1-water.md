@@ -21,7 +21,7 @@ updatedAt: "2026-12-23"
 Natural water contains four main types of impurities:
 1. **Suspended Impurities**: Sand, clay, silt, organic matter (removed by sedimentation/filtration).
 2. **Dissolved Impurities**: Bicarbonates, chlorides, sulfates of $\text{Ca, Mg, Na}$; dissolved gases ($\text{O}_2, \text{CO}_2, \text{H}_2\text{S}$).
-3. **Colloidal Impurities**: Finely divided silica, clay, humic acids ($1\text{–}1000\text{ nm}$).
+3. **Colloidal Impurities**: Finely divided silica, clay, humic acids ($1\text{-}1000\text{ nm}$).
 4. **Biological Impurities**: Bacteria, algae, viruses, protozoa.
 
 ### Hardness of Water
@@ -46,14 +46,14 @@ $$1\text{ ppm} = 1\text{ mg/L} = 0.1^\circ\text{Fr (French)} = 0.07^\circ\text{C
 
 ## 2. Determination of Hardness by EDTA (Complexometric) Method
 
-**Principle**: **Ethylene Diamine Tetraacetic Acid (EDTA)** (used as its disodium salt $\text{Na}_2\text{H}_2\text{Y}$) forms stable $1:1$ colorless soluble complexes with $\text{Ca}^{2+}$ and $\text{Mg}^{2+}$ ions at **$\text{pH } 9\text{–}10$** (maintained by an $\text{NH}_4\text{Cl–NH}_4\text{OH}$ buffer).
+**Principle**: **Ethylene Diamine Tetraacetic Acid (EDTA)** (used as its disodium salt $\text{Na}_2\text{H}_2\text{Y}$) forms stable $1:1$ colorless soluble complexes with $\text{Ca}^{2+}$ and $\text{Mg}^{2+}$ ions at **$\text{pH } 9\text{-}10$** (maintained by an $\text{NH}_4\text{Cl-NH}_4\text{OH}$ buffer).
 
 **Indicator**: **Eriochrome Black-T (EBT)**.
-1. When EBT is added to hard water at $\text{pH } 9\text{–}10$, it forms an unstable **wine-red** metal–EBT complex:
-   $$\text{M}^{2+} + \text{EBT} \longrightarrow [\text{M–EBT}] \text{ (Wine Red)}$$
-2. During titration with standard EDTA, EDTA displaces EBT from the metal ions to form a more stable colorless $[\text{M–EDTA}]$ complex.
+1. When EBT is added to hard water at $\text{pH } 9\text{-}10$, it forms an unstable **wine-red** metal–EBT complex:
+   $$\text{M}^{2+} + \text{EBT} \longrightarrow [\text{M-EBT}] \text{ (Wine Red)}$$
+2. During titration with standard EDTA, EDTA displaces EBT from the metal ions to form a more stable colorless $[\text{M-EDTA}]$ complex.
 3. At the **endpoint**, all $\text{M}^{2+}$ ions are complexed by EDTA, releasing free EBT indicator, which turns the solution **steel blue**:
-   $$[\text{M–EBT}] \text{ (Wine Red)} + \text{EDTA} \longrightarrow [\text{M–EDTA}] \text{ (Colorless)} + \text{EBT} \text{ (Steel Blue)}$$
+   $$[\text{M-EBT}] \text{ (Wine Red)} + \text{EDTA} \longrightarrow [\text{M-EDTA}] \text{ (Colorless)} + \text{EBT} \text{ (Steel Blue)}$$
 
 ### Procedure & Calculations
 - **Total Hardness**: Titrate $V\text{ mL}$ of raw water sample with $M$-molar EDTA $\to$ volume $V_1\text{ mL}$.
@@ -79,7 +79,7 @@ $$\text{Total Hardness (ppm)} = \frac{V_1 \times M_{\text{EDTA}} \times 100 \tim
    - *Boiling*, *UV radiation*, *Ozonation* ($\text{O}_3$), *Bleaching powder* ($\text{CaOCl}_2$), *Chloramines* ($\text{NH}_2\text{Cl}$), or **Chlorination** ($\text{Cl}_2 + \text{H}_2\text{O} \to \text{HCl} + \text{HOCl}$; hypochlorous acid $\text{HOCl}$ is the active germicide).
 
 ### Breakpoint Chlorination
-Adding chlorine just sufficient to oxidize organic matter, reducing agents ($\text{Fe}^{2+}, \text{H}_2\text{S}$), and ammonia/chloramines, leaving a slight **free residual chlorine** ($0.2\text{–}0.5\text{ ppm}$) for continued protection against re-contamination.
+Adding chlorine just sufficient to oxidize organic matter, reducing agents ($\text{Fe}^{2+}, \text{H}_2\text{S}$), and ammonia/chloramines, leaving a slight **free residual chlorine** ($0.2\text{-}0.5\text{ ppm}$) for continued protection against re-contamination.
 - **Curve Behavior**: Residual chlorine rises initially (chloramines form) $\to$ drops to a **minimum (breakpoint)** as chloramines and organics are oxidized $\to$ rises linearly afterwards as **free available chlorine** ($\text{HOCl}/\text{OCl}^-$).
 
 ---
@@ -95,7 +95,7 @@ Using hard/impure water directly in steam boilers causes severe operational haza
 
 **Internal Treatment Methods** (conditioning water *inside* the boiler):
 - **Colloidal Conditioning**: Adding organic colloids (tannin, agar-agar) to coat scale crystals so they stay as loose sludge.
-- **Phosphate Conditioning**: Adding sodium phosphates ($\text{Na}_3\text{PO}_4$) at $\text{pH } 9.5\text{–}10.5$ to precipitate $\text{Ca}^{2+}$ as soft, non-adherent calcium phosphate sludge:
+- **Phosphate Conditioning**: Adding sodium phosphates ($\text{Na}_3\text{PO}_4$) at $\text{pH } 9.5\text{-}10.5$ to precipitate $\text{Ca}^{2+}$ as soft, non-adherent calcium phosphate sludge:
   $$3\text{CaCl}_2 + 2\text{Na}_3\text{PO}_4 \longrightarrow \text{Ca}_3(\text{PO}_4)_2\downarrow + 6\text{NaCl}$$
 - **Calgon Conditioning**: Adding **sodium hexametaphosphate** ($\text{Na}_2[\text{Na}_4(\text{PO}_3)_6]$) which complexes $\text{Ca}^{2+}$ into a soluble, harmless complex $[\text{Na}_2\text{Ca}_2(\text{PO}_3)_6]$.
 - **Carbonate Conditioning**: Adding $\text{Na}_2\text{CO}_3$ in low-pressure boilers to precipitate $\text{CaSO}_4$ as loose $\text{CaCO}_3$.
@@ -121,8 +121,8 @@ Decay of boiler steel due to chemical/electrochemical attack by:
 
 ### A. Lime-Soda Process
 Chemically converts soluble $\text{Ca}^{2+}$ and $\text{Mg}^{2+}$ salts into insoluble precipitates ($\text{CaCO}_3$ and $\text{Mg(OH)}_2$) using **Slaked Lime ($\text{Ca(OH)}_2$)** and **Soda Ash ($\text{Na}_2\text{CO}_3$)**.
-- **Cold Lime-Soda**: Operated at room temperature with a coagulant (Alum/$\text{NaAlO}_2$); residual hardness $\approx 50\text{–}60\text{ ppm}$.
-- **Hot Lime-Soda**: Operated at $94^\circ\text{–}100^\circ\text{C}$; faster reaction, no coagulant needed, removes dissolved gases; residual hardness $\approx 15\text{–}30\text{ ppm}$.
+- **Cold Lime-Soda**: Operated at room temperature with a coagulant (Alum/$\text{NaAlO}_2$); residual hardness $\approx 50\text{-}60\text{ ppm}$.
+- **Hot Lime-Soda**: Operated at $94^\circ\text{-}100^\circ\text{C}$; faster reaction, no coagulant needed, removes dissolved gases; residual hardness $\approx 15\text{-}30\text{ ppm}$.
 
 **Stoichiometric Formulas** (all quantities in **$\text{CaCO}_3$ equivalents** in $\text{mg/L}$ or $\text{ppm}$, for $V\text{ Liters}$ of water):
 $$\text{Lime required (kg)} = \frac{74}{100} \left[\text{Temp Ca}^{2+} + 2(\text{Temp Mg}^{2+}) + \text{Perm Mg}^{2+} + \text{CO}_2 + \text{H}^+ + \text{HCO}_3^- + \text{Fe}^{2+}/\text{Al}^{3+} - \text{NaAlO}_2\right] \times \frac{V}{10^6}$$
@@ -188,6 +188,6 @@ Removes **all cations and anions** to produce ultra-pure deionized water (hardne
 ## Quick Exam Revision Checklist
 
 - **Hardness**: $\text{CaCO}_3$ eq $= \text{mass} \times \frac{100}{\text{MW}}$; $1\text{ ppm} = 1\text{ mg/L} = 0.1^\circ\text{Fr} = 0.07^\circ\text{Cl}$.
-- **EDTA**: $\text{pH } 9\text{–}10$ ($\text{NH}_4\text{Cl–NH}_4\text{OH}$ buffer), **EBT indicator** (Wine Red $\to$ Steel Blue).
+- **EDTA**: $\text{pH } 9\text{-}10$ ($\text{NH}_4\text{Cl-NH}_4\text{OH}$ buffer), **EBT indicator** (Wine Red $\to$ Steel Blue).
 - **Boiler Troubles**: Scale vs Sludge; Phosphate & Calgon conditioning; Priming vs Foaming; Caustic Embrittlement ($\text{NaOH}$).
 - **Softening**: **Lime-Soda** ($74/100$ & $106/100$); **Zeolite** (regenerated by $10\%\ \text{NaCl}$); **Ion-Exchange** (regenerated by $\text{HCl/H}_2\text{SO}_4$ and $\text{NaOH}$).

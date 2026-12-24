@@ -95,4 +95,4 @@ Minimize $f(x_1, x_2) = (x_1 - 3)^2 + (x_2 - 2)^2$ subject to $g_1: x_1 + x_2 - 
 1. Find and classify the stationary points (maxima, minima, saddle points) of a 2-variable or 3-variable function using the **Hessian Matrix / $rt - s^2$ test**.
 2. State the **Lagrange Multiplier Method** and solve a constrained optimization problem (e.g., $\min x^2 + y^2 + z^2$ subject to $x + 2y + 3z = 14$).
 3. State all four **Kuhn–Tucker (KKT) conditions** for inequality-constrained optimization (both minimization and maximization forms).
-4. Solve a nonlinear programming problem with $2$ variables and $1\text{–}2$ inequality constraints using **Kuhn–Tucker conditions**.
+4. Solve a nonlinear programming problem with $2$ variables and $1\text{-}2$ inequality constraints using **Kuhn–Tucker conditions**.

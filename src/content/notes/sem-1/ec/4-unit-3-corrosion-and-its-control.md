@@ -37,9 +37,9 @@ $$\frac{n}{2}\text{O}_2 + 2ne^- \longrightarrow n\text{O}^{2-} \quad (\text{Redu
 $$2\text{M} + \frac{n}{2}\text{O}_2 \longrightarrow \text{M}_2\text{O}_n \quad (\text{Metal oxide scale})$$
 
 **Nature of the Oxide Film — Pilling–Bedworth Rule**:
-$$\text{Pilling–Bedworth Ratio} = \frac{\text{Volume of metal oxide formed}}{\text{Volume of metal consumed}}$$
+$$\text{Pilling-Bedworth Ratio} = \frac{\text{Volume of metal oxide formed}}{\text{Volume of metal consumed}}$$
 1. **Porous / Non-Protective Film** ($\text{Ratio} < 1$): Film is smaller than the metal consumed $\to$ cracks/pores form, allowing continuous $\text{O}_2$ penetration and rapid corrosion (e.g., $\text{Na, K, Mg, Ca}$).
-2. **Non-Porous / Protective Film** ($\text{Ratio} \ge 1$): Film adheres tightly and blocks further oxidation (e.g., $\text{Al}_2\text{O}_3$ on Al, $\text{Cr}_2\text{O}_3$ on Cr, Cu). *(If ratio is much $> 2\text{–}3$, internal stress causes flaking.)*
+2. **Non-Porous / Protective Film** ($\text{Ratio} \ge 1$): Film adheres tightly and blocks further oxidation (e.g., $\text{Al}_2\text{O}_3$ on Al, $\text{Cr}_2\text{O}_3$ on Cr, Cu). *(If ratio is much $> 2\text{-}3$, internal stress causes flaking.)*
 3. **Volatile Oxide Film**: Oxide evaporates immediately, exposing fresh metal (e.g., $\text{MoO}_3$).
 4. **Unstable Oxide Film**: Decomposes back to metal + $\text{O}_2$, so no corrosion occurs (e.g., noble metals $\text{Ag, Au, Pt}$).
 
@@ -104,7 +104,7 @@ A **localized, accelerated attack** resulting in small, deep holes (**pits**) wh
 | **Toxicity** | Toxic with acidic foods | **Non-toxic** |
 | **Applications** | Roofing sheets, buckets, wires, pipes, nuts/bolts | Food/beverage cans, milk containers, cooking utensils |
 
-*Process*: Clean iron by **pickling** (dil. $\text{H}_2\text{SO}_4$) $\to$ dip in molten $\text{Zn}$ ($425^\circ\text{–}430^\circ\text{C}$) or molten $\text{Sn}$ ($240^\circ\text{C}$) with $\text{ZnCl}_2$ flux $\to$ pass through rollers.
+*Process*: Clean iron by **pickling** (dil. $\text{H}_2\text{SO}_4$) $\to$ dip in molten $\text{Zn}$ ($425^\circ\text{-}430^\circ\text{C}$) or molten $\text{Sn}$ ($240^\circ\text{C}$) with $\text{ZnCl}_2$ flux $\to$ pass through rollers.
 
 ---
 

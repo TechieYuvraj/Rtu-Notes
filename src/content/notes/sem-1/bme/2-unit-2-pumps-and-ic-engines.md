@@ -107,7 +107,7 @@ An **Internal Combustion (IC) Engine** is a heat engine in which **combustion of
 - **TDC (Top Dead Center)**: Extreme top position of the piston in the cylinder.
 - **BDC (Bottom Dead Center)**: Extreme bottom position of the piston.
 - **Stroke ($L$)**: Distance travelled by the piston between TDC and BDC ($L = 2r$).
-- **Compression Ratio ($r_c$)**: Ratio of total cylinder volume to clearance volume ($r_c = \frac{V_s + V_c}{V_c}$). Typically $6\text{–}10$ for SI and $14\text{–}22$ for CI engines.
+- **Compression Ratio ($r_c$)**: Ratio of total cylinder volume to clearance volume ($r_c = \frac{V_s + V_c}{V_c}$). Typically $6\text{-}10$ for SI and $14\text{-}22$ for CI engines.
 
 ---
 
@@ -122,7 +122,7 @@ Completes one thermodynamic cycle in **4 piston strokes** ($720^\circ$ or **2 re
 ### B. Working of 4-Stroke Diesel (CI) Engine (Diesel Cycle)
 Differs from the SI engine in two key ways:
 - **Suction**: Only **fresh air** is drawn into the cylinder.
-- **Compression & Ignition**: Air is compressed to a much higher ratio ($14\text{–}22$), raising its temperature above the self-ignition temperature of diesel ($\sim 500^\circ\text{C}$). Near TDC, the **fuel injector** sprays atomized diesel, which **auto-ignites** without a spark plug.
+- **Compression & Ignition**: Air is compressed to a much higher ratio ($14\text{-}22$), raising its temperature above the self-ignition temperature of diesel ($\sim 500^\circ\text{C}$). Near TDC, the **fuel injector** sprays atomized diesel, which **auto-ignites** without a spark plug.
 
 ### C. Working of 2-Stroke Engine
 Completes one cycle in **2 piston strokes** ($360^\circ$ or **1 revolution** of the crankshaft). Uses **ports** (Inlet, Transfer, Exhaust) instead of valves, controlled by piston movement:
@@ -161,4 +161,4 @@ Completes one cycle in **2 piston strokes** ($360^\circ$ or **1 revolution** of 
 - **Centrifugal Pump**: Rotodynamic, requires **priming**, volute casing converts kinetic energy to pressure energy, high discharge/low-to-medium head.
 - **IC Engine Components**: Piston rings (compression + oil control), connecting rod, crankshaft, **flywheel** (stores energy during power stroke), camshaft (runs at half crankshaft speed).
 - **4-Stroke vs 2-Stroke**: $720^\circ$ (2 rev) with valves vs $360^\circ$ (1 rev) with ports & scavenging.
-- **SI vs CI**: Otto cycle + Spark plug ($r_c = 6\text{–}10$) vs Diesel cycle + Fuel injector ($r_c = 14\text{–}22$).
+- **SI vs CI**: Otto cycle + Spark plug ($r_c = 6\text{-}10$) vs Diesel cycle + Fuel injector ($r_c = 14\text{-}22$).

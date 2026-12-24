@@ -43,7 +43,7 @@ A **language-independent** size metric computed from **5 Information Domain** co
 5. **External Interface Files (EIF)** — external files shared with other systems.
 
 $$FP = UFP \times \left(0.65 + 0.01 \sum_{i=1}^{14} F_i\right)$$
-where $UFP =$ Unadjusted Function Points and $\sum F_i =$ sum of $14$ General System Characteristics (each rated $0\text{–}5$).
+where $UFP =$ Unadjusted Function Points and $\sum F_i =$ sum of $14$ General System Characteristics (each rated $0\text{-}5$).
 
 ---
 
@@ -56,8 +56,8 @@ Estimates **Effort ($E$)**, **Development Time ($D$)**, and **Average Staffing (
 
 | Project Mode | Characteristics | $a_b$ | $b_b$ | $c_b$ | $d_b$ |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Organic** | Small, simple, experienced team, flexible requirements ($2\text{–}50$ KLOC) | $2.4$ | $1.05$ | $2.5$ | $0.38$ |
-| **Semi-Detached** | Medium size, mixed experience & rigid/non-rigid constraints ($50\text{–}300$ KLOC) | $3.0$ | $1.12$ | $2.5$ | $0.35$ |
+| **Organic** | Small, simple, experienced team, flexible requirements ($2\text{-}50$ KLOC) | $2.4$ | $1.05$ | $2.5$ | $0.38$ |
+| **Semi-Detached** | Medium size, mixed experience & rigid/non-rigid constraints ($50\text{-}300$ KLOC) | $3.0$ | $1.12$ | $2.5$ | $0.35$ |
 | **Embedded** | Complex, tight hardware/real-time/regulatory constraints ($>300$ KLOC) | $3.6$ | $1.20$ | $2.5$ | $0.32$ |
 
 ### COCOMO Hierarchy

@@ -22,9 +22,9 @@ A positional number system with **radix (base) $r$** uses $r$ distinct digits $\
 | Number System | Base ($r$) | Digits Used | Example |
 | :--- | :---: | :--- | :--- |
 | **Binary** | $2$ | $0, 1$ | $(1011.1)_2$ |
-| **Octal** | $8$ | $0\text{–}7$ | $(73.4)_8$ |
-| **Decimal** | $10$ | $0\text{–}9$ | $(125.75)_{10}$ |
-| **Hexadecimal** | $16$ | $0\text{–}9, A(10)\text{–}F(15)$ | $(2A.F)_{16}$ |
+| **Octal** | $8$ | $0\text{-}7$ | $(73.4)_8$ |
+| **Decimal** | $10$ | $0\text{-}9$ | $(125.75)_{10}$ |
+| **Hexadecimal** | $16$ | $0\text{-}9, A(10)\text{-}F(15)$ | $(2A.F)_{16}$ |
 
 ### Conversion Rules
 1. **Any Base $r \to$ Decimal**: Multiply each digit by $r^i$ (where $i$ is position relative to the radix point) and sum:
@@ -65,7 +65,7 @@ In general, for base $r$ and $n$ integer digits:
 
 ### Classification of Binary Codes
 1. **Weighted Codes**: Each bit position has a fixed weight.
-   - **BCD (8421)**: Each decimal digit ($0\text{–}9$) is represented by its 4-bit binary equivalent ($1010\text{–}1111$ are invalid).
+   - **BCD (8421)**: Each decimal digit ($0\text{-}9$) is represented by its 4-bit binary equivalent ($1010\text{-}1111$ are invalid).
    - **2421 & 5211 Codes**: Weighted self-complementing codes (9's complement = bitwise 1's complement).
 2. **Non-Weighted Codes**:
    - **Excess-3 (XS-3)**: Obtained by adding $3$ ($0011_2$) to each 8421 BCD digit. It is **self-complementing** (9's complement of decimal digit = 1's complement of XS-3 code).

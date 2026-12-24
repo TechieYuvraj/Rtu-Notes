@@ -131,7 +131,7 @@ Atmospheric $\text{N}_2$ (78%) cannot be used directly by plants and must be con
 | **E. coli / Thermotolerant Coliforms** | Absent ($0 / 100\text{ mL}$) | No relaxation | Indicator of fecal contamination |
 
 Key wastewater strength parameters:
-- **DO (Dissolved Oxygen)**: Minimum $4\text{–}5\text{ mg/L}$ required to sustain aquatic life.
+- **DO (Dissolved Oxygen)**: Minimum $4\text{-}5\text{ mg/L}$ required to sustain aquatic life.
 - **BOD (Biochemical Oxygen Demand)**: Oxygen consumed by microorganisms to decompose biodegradable organics (typically measured over 5 days at $20^\circ\text{C}$, $\text{BOD}_5$).
 - **COD (Chemical Oxygen Demand)**: Total oxygen required to chemically oxidize both biodegradable and non-biodegradable organics ($\text{COD} \ge \text{BOD}$).
 

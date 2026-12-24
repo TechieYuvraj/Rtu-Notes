@@ -25,10 +25,10 @@ Computer networks are classified by **transmission technology** and **geographic
   - *Broadcast Links*: Single shared communication channel; packets sent by one machine are received by all others (e.g., Wi-Fi, Ethernet bus).
   - *Point-to-Point Links*: Direct connections between pairs of individual machines (e.g., leased lines, router-to-router links).
 - **Scale**:
-  - **PAN (Personal Area Network)**: $\sim 1–10\text{ m}$ (Bluetooth, USB).
-  - **LAN (Local Area Network)**: $\sim 10\text{ m}–1\text{ km}$ (Room, building, campus; high speed, low error rate).
+  - **PAN (Personal Area Network)**: $\sim 1-10\text{ m}$ (Bluetooth, USB).
+  - **LAN (Local Area Network)**: $\sim 10\text{ m}-1\text{ km}$ (Room, building, campus; high speed, low error rate).
   - **MAN (Metropolitan Area Network)**: $\sim 10\text{ km}$ (City-wide cable/fiber networks).
-  - **WAN (Wide Area Network)**: $\sim 100–1000+\text{ km}$ (Country/continent; connects LANs via routers and ISP backbones).
+  - **WAN (Wide Area Network)**: $\sim 100-1000+\text{ km}$ (Country/continent; connects LANs via routers and ISP backbones).
 
 ### Network Software
 Modern networks are structured as a **hierarchy of layers (protocol stack)** to reduce complexity:
@@ -145,9 +145,9 @@ The **TCP/IP (DoD) Model** has 4 layers: **Link (Network Access)**, **Internet**
 3. **Fiber-Optic Cable**: Transmits light pulses via **total internal reflection** in a glass core/cladding; immune to EMI, huge bandwidth, longest distance (*Single-mode* vs. *Multi-mode*).
 
 ### Unguided (Wireless) Media
-- **Radio Waves** ($3\text{ kHz}–1\text{ GHz}$, omnidirectional, penetrates walls — Wi-Fi, FM).
-- **Microwaves** ($1–300\text{ GHz}$, directional line-of-sight — satellite, cellular backhaul).
-- **Infrared** ($300\text{ GHz}–400\text{ THz}$, short-range line-of-sight, blocked by walls).
+- **Radio Waves** ($3\text{ kHz}-1\text{ GHz}$, omnidirectional, penetrates walls — Wi-Fi, FM).
+- **Microwaves** ($1-300\text{ GHz}$, directional line-of-sight — satellite, cellular backhaul).
+- **Infrared** ($300\text{ GHz}-400\text{ THz}$, short-range line-of-sight, blocked by walls).
 
 ### Digital Transmission System (Multiplexing & Switching)
 - **Multiplexing**: Sharing one physical link among multiple signals via **FDM** (frequency slots), **WDM** (optical wavelengths), or **TDM** (time slots).

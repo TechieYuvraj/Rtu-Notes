@@ -25,8 +25,8 @@ The **Software Architecture (Programmer's Model)** consists of the registers and
 
 ### Signals Used During Instruction Execution
 - **`IO/`$\overline{\text{M}}$**, **$S_1, S_0$**: Identify the current machine cycle (`1,1` Opcode Fetch, `1,0` Read, `0,1` Write).
-- **`ALE`**: Latches lower address $A_7–A_0$ during $T_1$.
-- **$\overline{\text{RD}}$ / $\overline{\text{WR}}$**: Active-low read/write strobes during $T_2–T_3$.
+- **`ALE`**: Latches lower address $A_7-A_0$ during $T_1$.
+- **$\overline{\text{RD}}$ / $\overline{\text{WR}}$**: Active-low read/write strobes during $T_2-T_3$.
 
 ---
 

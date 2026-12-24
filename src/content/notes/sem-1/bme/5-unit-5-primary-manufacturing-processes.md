@@ -24,13 +24,13 @@ A **Pattern** is a physical replica of the object to be cast, slightly modified 
 - **Types of Patterns**: Single-piece (solid), Split (two-piece — cope & drag), Match-plate (mass production), Loose-piece, Cope & Drag, Sweep pattern (symmetrical circular shapes).
 - **Pattern Allowances**:
   1. **Shrinkage (Contraction) Allowance**: Compensates for metal shrinkage during cooling/solidification (positive allowance).
-  2. **Draft (Taper) Allowance**: Slight taper ($1^\circ\text{–}3^\circ$) on vertical faces for easy pattern withdrawal without damaging the sand mold.
-  3. **Machining (Finish) Allowance**: Extra material ($1.5\text{–}6\text{ mm}$) left on surfaces requiring post-casting machining.
+  2. **Draft (Taper) Allowance**: Slight taper ($1^\circ\text{-}3^\circ$) on vertical faces for easy pattern withdrawal without damaging the sand mold.
+  3. **Machining (Finish) Allowance**: Extra material ($1.5\text{-}6\text{ mm}$) left on surfaces requiring post-casting machining.
   4. **Distortion (Camber) Allowance**: Intentional opposite bend for U/V/T-shaped castings prone to warping.
   5. **Shake (Rapping) Allowance**: Negative allowance to account for mold cavity enlargement when rapping the pattern loose.
 
 ### B. Molding & Gating System
-- **Molding Sand**: Consists of **Silica sand** ($80\text{–}85\%$), **Clay/Bentonite binder** ($8\text{–}12\%$), **Moisture** ($3\text{–}6\%$), and additives (coal dust, wood flour).
+- **Molding Sand**: Consists of **Silica sand** ($80\text{-}85\%$), **Clay/Bentonite binder** ($8\text{-}12\%$), **Moisture** ($3\text{-}6\%$), and additives (coal dust, wood flour).
 - **Key Properties of Molding Sand**: *Permeability* (allows gases/steam to escape), *Cohesiveness/Strength*, *Refractoriness* (withstands molten metal heat), *Collapsibility* (breaks down during solidification shrinkage).
 - **Mold Parts**: **Cope** (top flask), **Drag** (bottom flask), **Core** (sand insert forming hollow cavities), **Gating System** (*Pouring basin $\to$ Sprue $\to$ Runner $\to$ Gate*), and **Riser** (reservoir feeding molten metal to compensate for liquid shrinkage).
 

@@ -64,10 +64,10 @@ The **Intel 8085** is an **8-bit** NMOS microprocessor (`8` = 8-bit data bus, `5
    - **$V_{CC}$ (Pin 40)** & **$V_{SS}$ (Pin 20)**: $+5\text{ V}$ supply and Ground.
    - **$X_1, X_2$ (Pins 1, 2)**: Crystal oscillator input (typically $6\text{ MHz}$ crystal $\div 2 = 3\text{ MHz}$ internal clock); **`CLK OUT` (Pin 37)**.
 2. **Address & Data Buses**:
-   - **$A_{15}–A_8$ (Pins 21–28)**: Unidirectional upper 8 bits of the 16-bit address bus.
-   - **$AD_7–AD_0$ (Pins 12–19)**: **Multiplexed** lower 8 address bits ($A_7–A_0$) and bidirectional 8-bit data bus ($D_7–D_0$).
+   - **$A_{15}-A_8$ (Pins 21–28)**: Unidirectional upper 8 bits of the 16-bit address bus.
+   - **$AD_7-AD_0$ (Pins 12–19)**: **Multiplexed** lower 8 address bits ($A_7-A_0$) and bidirectional 8-bit data bus ($D_7-D_0$).
 3. **Control & Status Signals**:
-   - **`ALE` (Pin 30)**: Address Latch Enable (`1` during $T_1$ when $AD_7–AD_0$ carries address).
+   - **`ALE` (Pin 30)**: Address Latch Enable (`1` during $T_1$ when $AD_7-AD_0$ carries address).
    - **$\overline{\text{RD}}$ (Pin 32)** & **$\overline{\text{WR}}$ (Pin 31)**: Active-low Read and Write strobes.
    - **`IO/`$\overline{\text{M}}$ (Pin 34)**: `1` = I/O operation; `0` = Memory operation.
    - **$S_1, S_0$ (Pins 33, 29)**: Status pins indicating machine cycle (`1,1`=Opcode Fetch, `1,0`=Read, `0,1`=Write, `0,0`=Halt).
@@ -88,14 +88,14 @@ The 8085 uses a three-bus architecture:
 - **Data Bus (8-bit, Bidirectional)**: Transfers instructions and data between $\mu$P and memory/I/O.
 - **Control Bus**: Carries timing/control signals (`ALE`, $\overline{\text{RD}}$, $\overline{\text{WR}}$, `IO/`$\overline{\text{M}}$).
 
-### Why Multiplex & How to De-Multiplex ($AD_7–AD_0$)
-To fit within a **40-pin** package, Intel multiplexed the lower address lines ($A_7–A_0$) and data lines ($D_7–D_0$) onto the same 8 pins ($AD_7–AD_0$):
-- During clock cycle **$T_1$**: $AD_7–AD_0$ carries $A_7–A_0$ and **`ALE` goes HIGH (`1`)**.
-- During **$T_2$ and $T_3$**: `ALE` goes LOW (`0`), and $AD_7–AD_0$ switches to carry data $D_7–D_0$.
+### Why Multiplex & How to De-Multiplex ($AD_7-AD_0$)
+To fit within a **40-pin** package, Intel multiplexed the lower address lines ($A_7-A_0$) and data lines ($D_7-D_0$) onto the same 8 pins ($AD_7-AD_0$):
+- During clock cycle **$T_1$**: $AD_7-AD_0$ carries $A_7-A_0$ and **`ALE` goes HIGH (`1`)**.
+- During **$T_2$ and $T_3$**: `ALE` goes LOW (`0`), and $AD_7-AD_0$ switches to carry data $D_7-D_0$.
 
-**De-Multiplexing Circuit**: Connect $AD_7–AD_0$ to an **8-bit D-Latch (`74LS373`)** clocked by **`ALE`**:
-- When `ALE = 1` ($T_1$), the latch is transparent and captures $A_7–A_0$.
-- When `ALE = 0` ($T_2, T_3$), the latch holds $A_7–A_0$ steady on its outputs while $AD_7–AD_0$ transfers data.
+**De-Multiplexing Circuit**: Connect $AD_7-AD_0$ to an **8-bit D-Latch (`74LS373`)** clocked by **`ALE`**:
+- When `ALE = 1` ($T_1$), the latch is transparent and captures $A_7-A_0$.
+- When `ALE = 0` ($T_2, T_3$), the latch holds $A_7-A_0$ steady on its outputs while $AD_7-AD_0$ transfers data.
 
 ---
 
@@ -129,5 +129,5 @@ The 8085 has a **$64\text{ KB}$** address space (**`0000H` to `FFFFH`**). A **Me
 1. Differentiate between a **Microprocessor** and a **Microcontroller**.
 2. Draw the neat **internal architecture of Intel 8085** and explain all **5 Flags** in the Flag Register.
 3. Describe the **8085 pin diagram** and explain `ALE`, `IO/`$\overline{\text{M}}$, `READY`, `HOLD`/`HLDA`, and `TRAP`.
-4. Explain **Multiplexing and De-multiplexing** of the $AD_7–AD_0$ bus using **`74LS373` and `ALE`**.
+4. Explain **Multiplexing and De-multiplexing** of the $AD_7-AD_0$ bus using **`74LS373` and `ALE`**.
 5. Compare **SRAM vs. DRAM**, list **types of ROM**, and explain how a **Memory Map** is designed for 8085.

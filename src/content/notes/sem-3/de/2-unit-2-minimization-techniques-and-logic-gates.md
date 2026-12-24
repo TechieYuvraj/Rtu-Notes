@@ -78,7 +78,7 @@ A **K-Map** is a graphical truth table arranged in **Gray code order** ($00, 01,
 
 ## 4. Don't Care Conditions ($d$ / $X$)
 
-In many circuits (e.g., 4-bit BCD where inputs $1010\text{–}1111$ never occur), certain output values do not matter and are marked as **Don't Care ($d$ or $X$)**.
+In many circuits (e.g., 4-bit BCD where inputs $1010\text{-}1111$ never occur), certain output values do not matter and are marked as **Don't Care ($d$ or $X$)**.
 
 - **In SOP minimization**: Treat $d$ as `1` **only if** it helps form a larger group of `1`s; otherwise treat it as `0`.
 - **In POS minimization**: Treat $d$ as `0` **only if** it helps form a larger group of `0`s; otherwise treat it as `1`.

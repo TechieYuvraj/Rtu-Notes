@@ -52,8 +52,8 @@ The most widely used refrigeration system in domestic refrigerators, water coole
 ### B. Vapor Absorption Refrigeration System (VARS)
 A **heat-operated** system that replaces the mechanical compressor with an **absorber, liquid pump, and generator**.
 - **Working Pairs**:
-  - **Ammonia–Water ($\text{NH}_3\text{–H}_2\text{O}$)**: Ammonia = refrigerant, Water = absorbent (used for temperatures below $0^\circ\text{C}$, e.g., ice plants, cold storage).
-  - **Water–Lithium Bromide ($\text{H}_2\text{O–LiBr}$)**: Water = refrigerant, LiBr = absorbent (used for air conditioning $> 0^\circ\text{C}$).
+  - **Ammonia–Water ($\text{NH}_3\text{-H}_2\text{O}$)**: Ammonia = refrigerant, Water = absorbent (used for temperatures below $0^\circ\text{C}$, e.g., ice plants, cold storage).
+  - **Water–Lithium Bromide ($\text{H}_2\text{O-LiBr}$)**: Water = refrigerant, LiBr = absorbent (used for air conditioning $> 0^\circ\text{C}$).
 - **Working**: Low-pressure $\text{NH}_3$ vapor from the evaporator is absorbed in cold water inside the **absorber** $\to$ strong solution is pumped by a small **liquid pump** to the **generator** $\to$ external heat (steam, gas, or solar) boils off high-pressure $\text{NH}_3$ vapor $\to$ passes through condenser, expansion valve, and evaporator.
 
 ### VCRS vs. VARS
@@ -91,7 +91,7 @@ A **heat-operated** system that replaces the mechanical compressor with an **abs
 ### Basic Psychrometric Terms
 - **Dry Bulb Temperature (DBT)**: Air temperature measured by an ordinary thermometer.
 - **Wet Bulb Temperature (WBT)**: Temperature measured by a thermometer covered with a wet wick in moving air (indicates moisture content).
-- **Relative Humidity (RH)**: Ratio of actual water vapor pressure to saturation vapor pressure at the same DBT ($\text{comfort range: } 40\%\text{–}60\%\text{ RH}$, $22^\circ\text{C–}25^\circ\text{C}$).
+- **Relative Humidity (RH)**: Ratio of actual water vapor pressure to saturation vapor pressure at the same DBT ($\text{comfort range: } 40\%\text{-}60\%\text{ RH}$, $22^\circ\text{C-}25^\circ\text{C}$).
 - **Dew Point Temperature (DPT)**: Temperature at which moisture begins to condense when air is cooled at constant pressure.
 
 ### Classification of Air Conditioning Systems
@@ -106,9 +106,9 @@ A **heat-operated** system that replaces the mechanical compressor with an **abs
 - **Year-Round AC**: Combines both heating/cooling and humidification/dehumidification controls for all seasons.
 
 #### 3. According to Arrangement of Equipment
-- **Window AC**: Single self-contained unit housing compressor, condenser, evaporator, and fan; mounted in a window/wall opening. Low cost, noisier, suitable for small rooms ($0.75\text{–}2\text{ TR}$).
+- **Window AC**: Single self-contained unit housing compressor, condenser, evaporator, and fan; mounted in a window/wall opening. Low cost, noisier, suitable for small rooms ($0.75\text{-}2\text{ TR}$).
 - **Split AC**: Divided into an **Indoor Unit** (evaporator + blower — quiet) and an **Outdoor Unit** (compressor + condenser + fan) connected by insulated copper refrigerant pipes. Better aesthetics and quieter operation.
-- **Packaged AC**: Medium-capacity ($3\text{–}20\text{ TR}$) factory-assembled unit serving halls, restaurants, and small offices via short ducts.
+- **Packaged AC**: Medium-capacity ($3\text{-}20\text{ TR}$) factory-assembled unit serving halls, restaurants, and small offices via short ducts.
 - **Central AC**: Large-scale plant ($> 20\text{ TR}$, often chilled-water VCRS/VARS) located in a plant room, distributing conditioned air through insulated **ducts** and Air Handling Units (AHUs) to entire malls, hospitals, airports, and high-rise buildings.
 
 ---
@@ -135,7 +135,7 @@ A **heat-operated** system that replaces the mechanical compressor with an **abs
 
 - **$1\text{ TR}$**: $3.517\text{ kW} \approx 210\text{ kJ/min}$; $\text{COP} = Q_L / W$.
 - **VCRS**: Compressor $\to$ Condenser $\to$ Expansion Valve $\to$ Evaporator (work-operated, high COP).
-- **VARS**: Absorber + Pump + Generator replace compressor ($\text{NH}_3\text{–H}_2\text{O}$ or $\text{H}_2\text{O–LiBr}$, heat-operated).
+- **VARS**: Absorber + Pump + Generator replace compressor ($\text{NH}_3\text{-H}_2\text{O}$ or $\text{H}_2\text{O-LiBr}$, heat-operated).
 - **Air Refrigeration**: Bell-Coleman cycle, used in **aircraft** cooling.
 - **AC Controls 4 Parameters**: Temperature, Humidity, Cleanliness, Air Motion.
 - **Summer AC** = Cooling + Dehumidification; **Winter AC** = Heating + Humidification; **Window vs Split vs Central AC**.

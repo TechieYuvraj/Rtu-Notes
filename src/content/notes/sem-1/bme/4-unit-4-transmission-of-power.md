@@ -30,7 +30,7 @@ Power transmission elements are broadly divided into:
 A **Belt Drive** transmits power between two shafts by friction between a flexible belt and pulleys mounted on the shafts (except timing belts, which use teeth).
 
 ### Types of Belts
-1. **Flat Belt**: Rectangular cross-section; used for moderate power over long center distances (up to $8\text{–}10\text{ m}$).
+1. **Flat Belt**: Rectangular cross-section; used for moderate power over long center distances (up to $8\text{-}10\text{ m}$).
 2. **V-Belt**: Trapezoidal cross-section running in V-grooved pulleys; wedging action increases friction, allowing **higher power** over **short center distances** with minimal slip.
 3. **Circular / Round Belt**: Circular cross-section for light loads (sewing machines, small instruments).
 4. **Timing (Toothed) Belt**: Has teeth on the inner surface meshing with toothed pulleys; **positive drive** with **zero slip** (camshaft drives, printers, CNC machines).

@@ -35,9 +35,9 @@ $$\text{Wood} \longrightarrow \text{Peat} \longrightarrow \text{Lignite} \longri
 
 ### Proximate Analysis of Coal & Significance
 Determines four empirical constituents:
-1. **Moisture**: Weight loss at $105^\circ\text{–}110^\circ\text{C}$ for 1 hr. *Lower is better* (moisture wastes heat as steam).
+1. **Moisture**: Weight loss at $105^\circ\text{-}110^\circ\text{C}$ for 1 hr. *Lower is better* (moisture wastes heat as steam).
 2. **Volatile Matter (VM)**: Weight loss when moisture-free coal is heated at $925^\circ \pm 20^\circ\text{C}$ for 7 min in a covered crucible. High VM gives a long smoky flame and lower CV.
-3. **Ash**: Non-combustible residue after heating at $725^\circ\text{–}750^\circ\text{C}$ in an open crucible. *Lower is better* (reduces CV, forms clinkers).
+3. **Ash**: Non-combustible residue after heating at $725^\circ\text{-}750^\circ\text{C}$ in an open crucible. *Lower is better* (reduces CV, forms clinkers).
 4. **Fixed Carbon (FC)**:
    $$\%\text{FC} = 100 - (\%\text{Moisture} + \%\text{VM} + \%\text{Ash})$$
    *Higher FC means higher calorific value and better fuel quality.*
@@ -53,7 +53,7 @@ Determines elemental composition (**C, H, N, S, O**):
 $$\text{GCV} = \frac{1}{100}\left[8080\,C + 34500\left(H - \frac{O}{8}\right) + 2240\,S\right]\text{ kcal/kg}$$
 
 ### Bomb Calorimeter (CV of Solid / Non-Volatile Liquid Fuels)
-A known mass $m$ of fuel is burnt completely in a strong stainless-steel **bomb** filled with $\text{O}_2$ at $25\text{–}30\text{ atm}$, immersed in a copper calorimeter containing water of mass $W$ (with water equivalent $w$):
+A known mass $m$ of fuel is burnt completely in a strong stainless-steel **bomb** filled with $\text{O}_2$ at $25\text{-}30\text{ atm}$, immersed in a copper calorimeter containing water of mass $W$ (with water equivalent $w$):
 $$\text{GCV} = \frac{(W + w)(T_2 - T_1)}{m}\text{ kcal/kg}$$
 *(With corrections: $\text{GCV} = \frac{(W+w)(T_2 - T_1 + T_c) - (C_F + C_A)}{m}$, subtracting fuse-wire and acid corrections.)*
 
@@ -61,11 +61,11 @@ $$\text{GCV} = \frac{(W + w)(T_2 - T_1)}{m}\text{ kcal/kg}$$
 
 ## 3. Metallurgical Coke & Otto-Hoffmann By-Product Oven
 
-**Metallurgical Coke** is pure, hard, porous, smokeless carbon obtained by **destructive distillation (carbonization)** of bituminous coal at high temperature ($1000^\circ\text{–}1200^\circ\text{C}$) in the absence of air.
+**Metallurgical Coke** is pure, hard, porous, smokeless carbon obtained by **destructive distillation (carbonization)** of bituminous coal at high temperature ($1000^\circ\text{-}1200^\circ\text{C}$) in the absence of air.
 
 ### Otto-Hoffmann By-Product Oven Method
 - Consists of narrow silica-brick **coking chambers** alternating with **heating flues**, plus **regenerators** underneath to preheat air and fuel gas using waste flue heat (saving fuel).
-- Coal is heated to $\sim 1100^\circ\text{C}$ for $14\text{–}20\text{ hours}$ in the absence of air.
+- Coal is heated to $\sim 1100^\circ\text{C}$ for $14\text{-}20\text{ hours}$ in the absence of air.
 - **By-Products Recovered**:
   1. **Coal Tar** (condensed at $150^\circ\text{C}$ — source of benzene, phenol, naphthalene).
   2. **Ammonia ($\text{NH}_3$)** (scrubbed with water/$\text{H}_2\text{SO}_4$ to produce $(\text{NH}_4)_2\text{SO}_4$ fertilizer).
@@ -82,16 +82,16 @@ $$\text{GCV} = \frac{(W + w)(T_2 - T_1)}{m}\text{ kcal/kg}$$
 ### Mining, Refining & Composition of Petroleum
 - **Composition**: Complex mixture of hydrocarbons — paraffins ($\text{C}_n\text{H}_{2n+2}$), naphthenes, and aromatics, plus minor S, N, O compounds.
 - **Refining (Fractional Distillation)**: Crude oil (after desalting) is heated to $400^\circ\text{C}$ and fed into a **fractionating column** with bubble-cap trays. Fractions condense at different boiling ranges:
-  - *Uncondensed gases* ($<30^\circ\text{C}$: LPG) $\to$ *Petroleum ether* ($30^\circ\text{–}70^\circ\text{C}$) $\to$ *Gasoline/Petrol* ($40^\circ\text{–}120^\circ\text{C}$) $\to$ *Naphtha* ($120^\circ\text{–}180^\circ\text{C}$) $\to$ *Kerosene* ($180^\circ\text{–}250^\circ\text{C}$) $\to$ *Diesel/Gas Oil* ($250^\circ\text{–}320^\circ\text{C}$) $\to$ *Heavy Oil / Lubricating Oil / Asphalt* ($>320^\circ\text{C}$).
+  - *Uncondensed gases* ($<30^\circ\text{C}$: LPG) $\to$ *Petroleum ether* ($30^\circ\text{-}70^\circ\text{C}$) $\to$ *Gasoline/Petrol* ($40^\circ\text{-}120^\circ\text{C}$) $\to$ *Naphtha* ($120^\circ\text{-}180^\circ\text{C}$) $\to$ *Kerosene* ($180^\circ\text{-}250^\circ\text{C}$) $\to$ *Diesel/Gas Oil* ($250^\circ\text{-}320^\circ\text{C}$) $\to$ *Heavy Oil / Lubricating Oil / Asphalt* ($>320^\circ\text{C}$).
 
 ### Cracking, Reforming & Synthetic Petrol
 - **Cracking**: Breaking high-boiling heavy hydrocarbons into lower-boiling petrol-range hydrocarbons.
   - *Thermal Cracking* (liquid-phase or vapor-phase at high $T, P$).
   - *Catalytic Cracking* (**Fluidized Bed Catalytic Cracking — FCC** using zeolite/alumina-silica catalyst at $500^\circ\text{C}$): gives higher yield and **higher Octane number** petrol.
-- **Reforming**: Rearranging straight-chain alkanes into **branched-chain / aromatic hydrocarbons** using $\text{Pt/Al}_2\text{O}_3$ catalyst at $470^\circ\text{–}530^\circ\text{C}$ to boost Octane number.
+- **Reforming**: Rearranging straight-chain alkanes into **branched-chain / aromatic hydrocarbons** using $\text{Pt/Al}_2\text{O}_3$ catalyst at $470^\circ\text{-}530^\circ\text{C}$ to boost Octane number.
 - **Synthetic Petrol**:
-  - *Fischer–Tropsch Process*: $\text{CO} + \text{H}_2$ (water gas) passed over $\text{Co/Fe}$ catalyst at $200^\circ\text{–}300^\circ\text{C}$ gives liquid hydrocarbons.
-  - *Bergius Process*: Hydrogenation of powdered coal at $450^\circ\text{C}$ and $200\text{–}250\text{ atm}$.
+  - *Fischer–Tropsch Process*: $\text{CO} + \text{H}_2$ (water gas) passed over $\text{Co/Fe}$ catalyst at $200^\circ\text{-}300^\circ\text{C}$ gives liquid hydrocarbons.
+  - *Bergius Process*: Hydrogenation of powdered coal at $450^\circ\text{C}$ and $200\text{-}250\text{ atm}$.
 
 ### Knocking, Octane Number & Cetane Number
 - **Knocking (SI Engine)**: Sharp metallic rattling sound caused by premature auto-ignition of the end-gas ahead of the spark flame front. Knocking tendency order:
@@ -109,7 +109,7 @@ $$\text{GCV} = \frac{(W + w)(T_2 - T_1)}{m}\text{ kcal/kg}$$
 | Gaseous Fuel | Manufacturing Method | Typical Composition | Approx. CV |
 | :--- | :--- | :--- | :---: |
 | **Coal Gas** | Carbonization of bituminous coal at $1000^\circ\text{C}$ | $\text{H}_2\ (47\%)$, $\text{CH}_4\ (32\%)$, $\text{CO}\ (7\%)$, $\text{C}_2\text{H}_4/\text{N}_2/\text{CO}_2$ | $\sim 4900\text{ kcal/m}^3$ |
-| **Oil Gas** | Thermal cracking of kerosene oil in a red-hot cast-iron retort | $\text{CH}_4\ (25\text{–}30\%)$, $\text{H}_2\ (50\text{–}55\%)$, $\text{CO}\ (10\text{–}12\%)$, $\text{CO}_2$ | $\sim 4500\text{–}5400\text{ kcal/m}^3$ |
+| **Oil Gas** | Thermal cracking of kerosene oil in a red-hot cast-iron retort | $\text{CH}_4\ (25\text{-}30\%)$, $\text{H}_2\ (50\text{-}55\%)$, $\text{CO}\ (10\text{-}12\%)$, $\text{CO}_2$ | $\sim 4500\text{-}5400\text{ kcal/m}^3$ |
 
 ### Junker's Gas Calorimeter (CV of Gaseous Fuels)
 A known volume $V$ of gas (at STP or measured $T, P$) is burnt at a constant rate inside a vertical combustion chamber surrounded by flowing cooling water of mass $W$:

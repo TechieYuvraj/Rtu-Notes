@@ -35,7 +35,7 @@ A **Lubricant** is a substance introduced between two moving/sliding metallic su
 
 ### 1. Fluid-Film / Hydrodynamic (Thick-Film) Lubrication
 - A **thick continuous oil film** ($\ge 1000\text{ \AA}$) completely separates the two sliding surfaces, preventing metal-to-metal contact.
-- Friction arises purely from **internal fluid viscosity** (very low $\mu \approx 0.001\text{–}0.03$).
+- Friction arises purely from **internal fluid viscosity** (very low $\mu \approx 0.001\text{-}0.03$).
 - *Conditions*: High speed, light-to-moderate load, continuous oil supply (e.g., journal bearings, watches, sewing machines).
 
 ### 2. Boundary (Thin-Film) Lubrication
@@ -59,7 +59,7 @@ A **Lubricant** is a substance introduced between two moving/sliding metallic su
 
 ### 2. Flash Point and Fire Point
 - **Flash Point**: Lowest temperature at which an oil gives off enough vapor to **ignite momentarily (flash)** when a tiny test flame is brought near it.
-- **Fire Point**: Lowest temperature at which the oil vapors **burn continuously for at least $5\text{ seconds}$** (usually $5^\circ\text{–}10^\circ\text{C}$ above flash point).
+- **Fire Point**: Lowest temperature at which the oil vapors **burn continuously for at least $5\text{ seconds}$** (usually $5^\circ\text{-}10^\circ\text{C}$ above flash point).
 - *Significance*: Measured by **Pensky–Martens** (closed cup) or **Cleveland** (open cup) apparatus. A good lubricant must have a flash point **well above its operating temperature** to prevent fire hazards.
 
 ### 3. Cloud Point and Pour Point
