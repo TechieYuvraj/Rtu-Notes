@@ -3,7 +3,7 @@ title: "Unit 5: Organic Reactions & Introduction of Drugs"
 subject: "EC"
 semester: 1
 year: 1
-unitNumber: 8
+unitNumber: 5
 description: "Complete RTU 1st Year (1FY2-03/2FY2-03) Engineering Chemistry Unit 5 notes: Organic Reaction Mechanisms (SN1, SN2, Electrophilic Aromatic Substitution, Free Radical Halogenation, Elimination E1/E2 & Dehydration, Electrophilic/Free Radical/Nucleophilic Addition, Carbocation & Free Radical Rearrangements) and Drugs (Synthesis, Properties & Uses of Aspirin and Paracetamol)."
 topics:
   - "Substitution Reactions (SN1, SN2, EAS, Free Radical)"
