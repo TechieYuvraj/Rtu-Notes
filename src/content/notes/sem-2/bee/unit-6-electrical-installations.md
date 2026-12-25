@@ -1,5 +1,5 @@
 ---
-title: "Unit: 6 - Electrical Installations"
+title: "Unit 6: Electrical Installations"
 subject: "BEE"
 semester: 2
 year: 1

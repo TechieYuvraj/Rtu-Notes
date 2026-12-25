@@ -1,5 +1,5 @@
 ---
-title: "Unit 3: Buildings, Planning, R.C.C. & Foundations"
+title: "Unit 3: Buildings"
 subject: "BCE"
 semester: 1
 year: 1

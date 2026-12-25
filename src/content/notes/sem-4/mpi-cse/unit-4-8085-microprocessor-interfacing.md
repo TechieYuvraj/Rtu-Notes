@@ -1,5 +1,5 @@
 ---
-title: "Unit 4: 8085 Peripheral Interfacing (8255, 8254, 8279)"
+title: "Unit 4: 8085 Microprocessor Interfacing"
 subject: "MPI_CSE"
 semester: 4
 year: 2

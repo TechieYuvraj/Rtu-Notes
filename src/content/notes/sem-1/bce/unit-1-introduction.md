@@ -1,5 +1,5 @@
 ---
-title: "Unit 1: Introduction to Civil Engineering"
+title: "Unit 1: Introduction"
 subject: "BCE"
 semester: 1
 year: 1

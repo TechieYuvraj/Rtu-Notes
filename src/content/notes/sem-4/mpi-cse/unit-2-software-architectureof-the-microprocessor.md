@@ -1,5 +1,5 @@
 ---
-title: "Unit 2: 8085 Instruction Set, Addressing Modes & Timing"
+title: "Unit 2: Software Architecture, Registers, Signals & Instructions"
 subject: "MPI_CSE"
 semester: 4
 year: 2

@@ -1,5 +1,5 @@
 ---
-title: "Unit 1: 8085 Microprocessor Architecture, Buses & Memory"
+title: "Unit 1: Introduction to Microprocessors & 8085 Architecture"
 subject: "MPI_CSE"
 semester: 4
 year: 2
