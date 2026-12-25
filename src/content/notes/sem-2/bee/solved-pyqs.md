@@ -4,12 +4,12 @@ subject: "BEE"
 semester: 2
 year: 1
 unitNumber: 99
-description: "Complete Solved Previous Year Question Papers (PYQs) for Basic Electrical Engineering (RTU 1FY3-08 / 2FY3-08) — 2025, Jan-2026, 2023, and 2024 with step-by-step numericals and derivations."
+description: "Complete Solved Previous Year Question Papers (PYQs) for Basic Electrical Engineering (RTU 1FY3-08 / 2FY3-08) — Jan-2026, 2025, 2024, and 2023 in descending chronological order with step-by-step numericals and derivations."
 topics:
-  - "RTU 1E3108 (2025) Solved Paper"
   - "RTU 1E3108 (Jan-2026) Solved Paper"
-  - "RTU 1E3108 (2023) Solved Paper"
+  - "RTU 1E3108 (2025) Solved Paper"
   - "RTU 2E3209 (2024) Solved Paper"
+  - "RTU 1E3108 (2023) Solved Paper"
 status: "published"
 updatedAt: "2026-12-26"
 ---
@@ -18,7 +18,60 @@ updatedAt: "2026-12-26"
 
 ---
 
-## Paper 1: B.Tech. I-Sem (Main/Back) Exam — 2025 (`1E3108`)
+## Paper 1: B.Tech. I-Sem (Main/Back/Re-back) Exam — Jan-2026 (`1E3108`)
+
+### PART – A (10 × 2 = 20 Marks)
+
+1. **Kirchhoff's Current Law (KCL):** Algebraic sum of currents entering a node equals zero ($\sum I = 0$), based on conservation of charge.
+2. **Resonance in AC Circuit:** Condition where inductive and capacitive reactances cancel ($X_L = X_C$), making impedance purely resistive ($Z = R$) and power factor unity.
+3. **Efficiency of Transformer:** $\eta = \frac{\text{Output Power}}{\text{Input Power}} = \frac{V_2 I_2 \cos\phi}{V_2 I_2 \cos\phi + P_i + P_{cu}}$; maximum when $P_{cu} = P_i$.
+4. **Kirchhoff's Voltage Law (KVL):** Algebraic sum of all voltages around any closed loop equals zero ($\sum V = 0$), based on conservation of energy.
+5. **Voltage Regulation of Transformer:** Fractional change in secondary terminal voltage from no-load to full-load at constant primary voltage: $\%VR = \frac{E_2 - V_2}{E_2} \times 100$.
+6. **MCB:** Miniature Circuit Breaker — automatic electromechanical switch protecting against overload and short circuits.
+7. **Real vs. Reactive Power:** Real power $P = VI\cos\phi$ (W) does useful work; Reactive power $Q = VI\sin\phi$ (VAR) sustains magnetic/electric fields.
+8. **Transformer EMF Equation:** $E = 4.44 f N \Phi_m$.
+9. **Peak vs. RMS Value:** Peak ($V_m$) is maximum instantaneous amplitude; RMS ($V_{\text{rms}} = V_m/\sqrt{2}$ for sinusoids) is the equivalent DC value producing the same heat.
+10. **Voltage vs. Current Source:** Ideal voltage source maintains constant terminal voltage regardless of load ($R_s = 0$); ideal current source supplies constant current regardless of load ($R_p = \infty$).
+
+---
+
+### PART – B (5 × 4 = 20 Marks)
+
+1. **Maximum Power Transfer Theorem:** A DC source with Thevenin equivalent $(V_{th}, R_{th})$ delivers maximum power to load $R_L$ when **$R_L = R_{th}$**, giving $P_{\max} = \frac{V_{th}^2}{4 R_{th}}$. For AC circuits, $Z_L = Z_{th}^*$ (complex conjugate).
+2. **Power in $12\,\Omega$ Resistor by Superposition Theorem:**
+   - **Case 1 ($32\text{ V}$ active, $4\text{ A}$ open):** Right $6\,\Omega + 9\,\Omega = 15\,\Omega$ in parallel with $12\,\Omega \implies R_p = \frac{12 \times 15}{27} = \frac{20}{3}\,\Omega$. Total $R = 4 + \frac{20}{3} = \frac{32}{3}\,\Omega$. Source current $I = \frac{32}{32/3} = 3\text{ A}$. Current in $12\,\Omega$:
+     $$I_{12}' = 3 \times \frac{15}{12 + 15} = \frac{5}{3}\text{ A (downward)}$$
+   - **Case 2 ($4\text{ A}$ active, $32\text{ V}$ shorted):** Left side is $(12 \parallel 4) + 6 = 3 + 6 = 9\,\Omega$, in parallel with right $9\,\Omega$. So $4\text{ A}$ splits equally ($2\text{ A}$ left through $6\,\Omega$), then divides between $12\,\Omega$ and $4\,\Omega$:
+     $$I_{12}'' = 2 \times \frac{4}{12 + 4} = 0.5\text{ A (downward)}$$
+   - **Total Current & Power:** $I_{12} = \frac{5}{3} + 0.5 = \frac{13}{6}\text{ A}$.
+     $$P_{12\Omega} = \left(\frac{13}{6}\right)^2 \times 12 = \frac{169}{3} \approx \mathbf{56.33\text{ W}}$$
+3. **Ideal vs. Practical Transformer:** Ideal has zero winding resistance, zero core loss, infinite permeability, and no leakage flux ($\eta = 100\%$); Practical has winding $R_1, R_2$, leakage reactances $X_1, X_2$, core losses $P_i$, and finite magnetizing current.
+4. **Torque-Slip Characteristic of 3-Phase Induction Motor:** Plot $T$ vs. $s$ ($s=0$ at synchronous speed, $s=1$ at standstill): linear rise for $0 < s < s_m$, peak $T_{\max}$ at $s_m = R_2/X_2$, and $T \propto 1/s$ drop for $s > s_m$.
+5. **Single-Phase Rectifier with R Load:** Half-wave (1 diode, $V_{dc} = V_m/\pi$, ripple $1.21$) and Full-wave Bridge (4 diodes, $V_{dc} = 2V_m/\pi$, ripple $0.482$) waveforms and working.
+6. **Synchronous Generators:** Stator armature with 3-phase windings; Salient-pole or Cylindrical rotor with DC excitation rotating at $N_s = 120f/P$ induces balanced 3-phase EMFs in the stator.
+7. **$100\text{ V}, 80\text{ W}$ Lamp on $230\text{ V}, 50\text{ Hz}$ Supply:**
+   - Rated lamp current: $I = \frac{80}{100} = 0.8\text{ A}$.
+   - Inductor drop: $V_L = \sqrt{230^2 - 100^2} = \sqrt{42900} \approx 207.12\text{ V}$.
+   - **Series Inductance:** $X_L = \frac{207.12}{0.8} \approx 258.90\,\Omega \implies L = \frac{258.90}{2\pi(50)} \approx \mathbf{0.824\text{ H}}$.
+   - **Parallel Capacitor for Unity PF:** $I_C = I \sin\phi = 0.8 \times \frac{207.12}{230} \approx 0.7204\text{ A}$.
+     $$X_C = \frac{230}{0.7204} \approx 319.26\,\Omega \implies C = \frac{1}{2\pi(50)(319.26)} \approx \mathbf{9.97\,\mu\text{F}}$$
+
+---
+
+### PART – C (3 × 10 = 30 Marks)
+
+1. **Star ($Y$) and Delta ($\Delta$) Relations:**
+   - *Star:* $I_L = I_{ph}$, $V_L = \sqrt{3} V_{ph}$ (line voltage leads phase voltage by $30^\circ$).
+   - *Delta:* $V_L = V_{ph}$, $I_L = \sqrt{3} I_{ph}$ (line current lags phase current by $30^\circ$).
+   - *3-Phase Power (both):* $P = \sqrt{3} V_L I_L \cos\phi$, $Q = \sqrt{3} V_L I_L \sin\phi$, $S = \sqrt{3} V_L I_L$.
+2. **Single-Phase Inverter:** Half-bridge (2 switches + split DC source, $V_o = \pm V_{dc}/2$) and Full-bridge (4 switches $S_1$–$S_4$ + antiparallel feedback diodes, $V_o = \pm V_{dc}$ square wave or PWM AC output).
+3. **Equivalent Circuit of Transformer:** Exact equivalent circuit ($R_1, jX_1$, shunt branch $R_0 \parallel jX_m$, ideal transformer, $R_2, jX_2$) and approximate circuit referred to primary ($R_{01} = R_1 + R_2'$, $X_{01} = X_1 + X_2'$).
+4. **Single-Phase Induction Motor:** Stator has main + auxiliary winding; single-phase supply creates a **pulsating** (not rotating) field, which by **Double Revolving Field Theory** splits into forward and backward rotating fields (zero net starting torque). Split-phase / Capacitor-start auxiliary winding creates $90^\circ$ phase shift for self-starting.
+5. **Types of Earthing:** Plate Earthing, Pipe Earthing (most common, 38 mm GI pipe with charcoal & salt layers), Rod Earthing, and Strip/Wire Earthing — protects humans and equipment by providing a low-resistance path for fault current.
+
+---
+
+## Paper 2: B.Tech. I-Sem (Main/Back) Exam — 2025 (`1E3108`)
 
 ### PART – A (10 × 2 = 20 Marks)
 
@@ -158,113 +211,7 @@ Top-left node $A$ is at $50\text{ V}$ and top-right node $B$ is at $10\text{ V}$
 
 ---
 
-## Paper 2: B.Tech. I-Sem (Main/Back/Re-back) Exam — Jan-2026 (`1E3108`)
-
-### PART – A (10 × 2 = 20 Marks)
-
-1. **Kirchhoff's Current Law (KCL):** Algebraic sum of currents entering a node equals zero ($\sum I = 0$), based on conservation of charge.
-2. **Resonance in AC Circuit:** Condition where inductive and capacitive reactances cancel ($X_L = X_C$), making impedance purely resistive ($Z = R$) and power factor unity.
-3. **Efficiency of Transformer:** $\eta = \frac{\text{Output Power}}{\text{Input Power}} = \frac{V_2 I_2 \cos\phi}{V_2 I_2 \cos\phi + P_i + P_{cu}}$; maximum when $P_{cu} = P_i$.
-4. **Kirchhoff's Voltage Law (KVL):** Algebraic sum of all voltages around any closed loop equals zero ($\sum V = 0$), based on conservation of energy.
-5. **Voltage Regulation of Transformer:** Fractional change in secondary terminal voltage from no-load to full-load at constant primary voltage: $\%VR = \frac{E_2 - V_2}{E_2} \times 100$.
-6. **MCB:** Miniature Circuit Breaker — automatic electromechanical switch protecting against overload and short circuits.
-7. **Real vs. Reactive Power:** Real power $P = VI\cos\phi$ (W) does useful work; Reactive power $Q = VI\sin\phi$ (VAR) sustains magnetic/electric fields.
-8. **Transformer EMF Equation:** $E = 4.44 f N \Phi_m$.
-9. **Peak vs. RMS Value:** Peak ($V_m$) is maximum instantaneous amplitude; RMS ($V_{\text{rms}} = V_m/\sqrt{2}$ for sinusoids) is the equivalent DC value producing the same heat.
-10. **Voltage vs. Current Source:** Ideal voltage source maintains constant terminal voltage regardless of load ($R_s = 0$); ideal current source supplies constant current regardless of load ($R_p = \infty$).
-
----
-
-### PART – B (5 × 4 = 20 Marks)
-
-1. **Maximum Power Transfer Theorem:** A DC source with Thevenin equivalent $(V_{th}, R_{th})$ delivers maximum power to load $R_L$ when **$R_L = R_{th}$**, giving $P_{\max} = \frac{V_{th}^2}{4 R_{th}}$. For AC circuits, $Z_L = Z_{th}^*$ (complex conjugate).
-2. **Power in $12\,\Omega$ Resistor by Superposition Theorem:**
-   - **Case 1 ($32\text{ V}$ active, $4\text{ A}$ open):** Right $6\,\Omega + 9\,\Omega = 15\,\Omega$ in parallel with $12\,\Omega \implies R_p = \frac{12 \times 15}{27} = \frac{20}{3}\,\Omega$. Total $R = 4 + \frac{20}{3} = \frac{32}{3}\,\Omega$. Source current $I = \frac{32}{32/3} = 3\text{ A}$. Current in $12\,\Omega$:
-     $$I_{12}' = 3 \times \frac{15}{12 + 15} = \frac{5}{3}\text{ A (downward)}$$
-   - **Case 2 ($4\text{ A}$ active, $32\text{ V}$ shorted):** Left side is $(12 \parallel 4) + 6 = 3 + 6 = 9\,\Omega$, in parallel with right $9\,\Omega$. So $4\text{ A}$ splits equally ($2\text{ A}$ left through $6\,\Omega$), then divides between $12\,\Omega$ and $4\,\Omega$:
-     $$I_{12}'' = 2 \times \frac{4}{12 + 4} = 0.5\text{ A (downward)}$$
-   - **Total Current & Power:** $I_{12} = \frac{5}{3} + 0.5 = \frac{13}{6}\text{ A}$.
-     $$P_{12\Omega} = \left(\frac{13}{6}\right)^2 \times 12 = \frac{169}{3} \approx \mathbf{56.33\text{ W}}$$
-3. **Ideal vs. Practical Transformer:** Ideal has zero winding resistance, zero core loss, infinite permeability, and no leakage flux ($\eta = 100\%$); Practical has winding $R_1, R_2$, leakage reactances $X_1, X_2$, core losses $P_i$, and finite magnetizing current.
-4. **Torque-Slip Characteristic of 3-Phase Induction Motor:** Plot $T$ vs. $s$ ($s=0$ at synchronous speed, $s=1$ at standstill): linear rise for $0 < s < s_m$, peak $T_{\max}$ at $s_m = R_2/X_2$, and $T \propto 1/s$ drop for $s > s_m$.
-5. **Single-Phase Rectifier with R Load:** Half-wave (1 diode, $V_{dc} = V_m/\pi$, ripple $1.21$) and Full-wave Bridge (4 diodes, $V_{dc} = 2V_m/\pi$, ripple $0.482$) waveforms and working.
-6. **Synchronous Generators:** Same as 2025 Part C Q.1 (Stator armature, Salient/Cylindrical rotor with DC excitation, $N_s = 120f/P$).
-7. **$100\text{ V}, 80\text{ W}$ Lamp on $230\text{ V}, 50\text{ Hz}$ Supply:**
-   - Rated lamp current: $I = \frac{80}{100} = 0.8\text{ A}$.
-   - Inductor drop: $V_L = \sqrt{230^2 - 100^2} = \sqrt{42900} \approx 207.12\text{ V}$.
-   - **Series Inductance:** $X_L = \frac{207.12}{0.8} \approx 258.90\,\Omega \implies L = \frac{258.90}{2\pi(50)} \approx \mathbf{0.824\text{ H}}$.
-   - **Parallel Capacitor for Unity PF:** $I_C = I \sin\phi = 0.8 \times \frac{207.12}{230} \approx 0.7204\text{ A}$.
-     $$X_C = \frac{230}{0.7204} \approx 319.26\,\Omega \implies C = \frac{1}{2\pi(50)(319.26)} \approx \mathbf{9.97\,\mu\text{F}}$$
-
----
-
-### PART – C (3 × 10 = 30 Marks)
-
-1. **Star ($Y$) and Delta ($\Delta$) Relations:**
-   - *Star:* $I_L = I_{ph}$, $V_L = \sqrt{3} V_{ph}$ (line voltage leads phase voltage by $30^\circ$).
-   - *Delta:* $V_L = V_{ph}$, $I_L = \sqrt{3} I_{ph}$ (line current lags phase current by $30^\circ$).
-   - *3-Phase Power (both):* $P = \sqrt{3} V_L I_L \cos\phi$, $Q = \sqrt{3} V_L I_L \sin\phi$, $S = \sqrt{3} V_L I_L$.
-2. **Single-Phase Inverter:** Half-bridge (2 switches + split DC source, $V_o = \pm V_{dc}/2$) and Full-bridge (4 switches $S_1$–$S_4$ + antiparallel feedback diodes, $V_o = \pm V_{dc}$ square wave or PWM AC output).
-3. **Equivalent Circuit of Transformer:** Exact equivalent circuit ($R_1, jX_1$, shunt branch $R_0 \parallel jX_m$, ideal transformer, $R_2, jX_2$) and approximate circuit referred to primary ($R_{01} = R_1 + R_2'$, $X_{01} = X_1 + X_2'$).
-4. **Single-Phase Induction Motor:** Stator has main + auxiliary winding; single-phase supply creates a **pulsating** (not rotating) field, which by **Double Revolving Field Theory** splits into forward and backward rotating fields (zero net starting torque). Split-phase / Capacitor-start auxiliary winding creates $90^\circ$ phase shift for self-starting.
-5. **Types of Earthing:** Plate Earthing, Pipe Earthing (most common, 38 mm GI pipe with charcoal & salt layers), Rod Earthing, and Strip/Wire Earthing — protects humans and equipment by providing a low-resistance path for fault current.
-
----
-
-## Paper 3: B.Tech. I-Sem (Main/Back) Exam — 2023 (`1E3108`)
-
-### PART – A (10 × 2 = 20 Marks)
-1. **Phasor Representation of Power:** Complex power $\mathbf{S} = \mathbf{V}\mathbf{I}^* = P + jQ$, forming the power triangle ($S^2 = P^2 + Q^2$).
-2. **KVL:** $\sum V = 0$ around any closed loop.
-3. **Fuse:** Thin sacrificial metal wire that melts under overcurrent to break the circuit.
-4. **Torque-Slip Characteristics:** $T \propto s$ (low slip), peak at $s_m = R_2/X_2$, $T \propto 1/s$ (high slip).
-5. **Transformer EMF Equation:** $E = 4.44 f N \Phi_m$.
-6. **Transformer Losses:** Core losses (Hysteresis + Eddy current) and Copper losses ($I^2 R$).
-7. **BJT:** Bipolar Junction Transistor — 3-terminal (E, B, C) current-controlled semiconductor device (NPN/PNP) using both electrons and holes.
-8. **Induction Motor Working Principle:** Rotating stator magnetic field cuts stationary rotor conductors, inducing rotor EMF and current (Faraday's & Lenz's laws), producing electromagnetic torque chasing synchronous speed.
-9. **MCB:** Miniature Circuit Breaker for automatic overload and short-circuit protection.
-10. **Resonance:** Condition where $X_L = X_C$, $Z = R$ (minimum in series), and power factor is unity ($f_r = \frac{1}{2\pi\sqrt{LC}}$).
-
----
-
-### PART – B (5 × 4 = 20 Marks)
-
-1. **Maximum Power Transfer Theorem:** $R_L = R_{th}$, $P_{\max} = \frac{V_{th}^2}{4 R_{th}}$.
-2. **Find $V_{CE}$ and $V_{AG}$:**
-   - Branch `B-H` is a single bridge with no return path, so $I_{BH} = 0\text{ A}$.
-   - Left loop current: $I_1 = \frac{20}{6 + 5 + 9} = 1\text{ A} \implies V_{BC} = 5\text{ V}$, $V_{CD} = 9\text{ V}$.
-   - Right loop current: $I_2 = \frac{40}{8 + 5 + 7} = 2\text{ A} \implies V_{EH} = 10\text{ V}$, $V_{HG} = 14\text{ V}$.
-   - Taking $V_H = 0\text{ V}$ and $V_B - V_H = 10\text{ V}$ (`+` on `B` side):
-     $V_B = 10\text{ V}$, $V_C = 10 - 5 = 5\text{ V}$, $V_D = 5 - 9 = -4\text{ V}$, $V_A = -4 + 20 = 16\text{ V}$; $V_E = 10\text{ V}$, $V_G = -14\text{ V}$.
-   - **$V_{CE} = V_C - V_E = 5 - 10 = \mathbf{-5\text{ V}}$**
-   - **$V_{AG} = V_A - V_G = 16 - (-14) = \mathbf{30\text{ V}}$**
-3. **For $v = 230 \sin(314t)$:**
-   - Frequency: $f = \frac{\omega}{2\pi} = \frac{314}{2\pi} \approx \mathbf{50\text{ Hz}}$
-   - Maximum value: $V_m = \mathbf{230\text{ V}}$
-   - Average value: $V_{\text{avg}} = \frac{2 V_m}{\pi} = \frac{460}{\pi} \approx \mathbf{146.42\text{ V}}$
-   - RMS value: $V_{\text{rms}} = \frac{V_m}{\sqrt{2}} = \frac{230}{\sqrt{2}} \approx \mathbf{162.63\text{ V}}$
-4. **Construction of Single-Phase Transformer:** Laminated silicon-steel Core (Core-type vs. Shell-type), Primary & Secondary copper windings, Insulating oil & Conservator tank, Breather (silica gel), Buchholz relay, Bushings.
-5. **DC Machine Construction & Working:** Same as 2025 Part B Q.3.
-6. **IGBT (Insulated Gate Bipolar Transistor):** Combines MOSFET's high-impedance voltage-controlled **gate** with BJT's low on-state conduction loss. 4-layer PNPN structure (Collector, Emitter, Gate); used in motor drives, EVs, and inverters.
-7. **Energy Consumption Calculations:** $\text{Energy (kWh)} = \frac{\text{Wattage} \times \text{Hours} \times \text{Days}}{1000}$, multiplied by per-unit slab tariff + fixed charges (e.g., a $1000\text{ W}$ heater used 2 hrs/day for 30 days = $60\text{ kWh}$).
-
----
-
-### PART – C (3 × 10 = 30 Marks)
-1. **Superposition Theorem in $40\,\Omega$:** Identical to 2025 Part C Q.3 $\implies I_{40} = \frac{12}{17} \approx \mathbf{0.706\text{ A}}$.
-2. **Star & Delta 3-Phase Balanced Circuits:** Same as Jan-2026 Part C Q.1.
-3. **Tests on Single-Phase Transformer & Equivalent Circuit:**
-   - **Open-Circuit (OC) Test (on LV side, HV open):** Measures **Core Loss ($P_i = W_0$)** and shunt parameters $R_0 = \frac{V_0}{I_w}$, $X_m = \frac{V_0}{I_\mu}$.
-   - **Short-Circuit (SC) Test (on HV side, LV shorted at reduced voltage):** Measures **Full-load Copper Loss ($P_{cu} = W_{sc}$)** and series parameters $R_{02} = \frac{W_{sc}}{I_{sc}^2}$, $Z_{02} = \frac{V_{sc}}{I_{sc}}$, $X_{02} = \sqrt{Z_{02}^2 - R_{02}^2}$.
-4. **Characteristics of DC Motors:**
-   - *Shunt Motor:* Constant flux $\implies$ nearly constant speed ($T \propto I_a$); used in lathes, fans.
-   - *Series Motor:* $\Phi \propto I_a \implies T \propto I_a^2$ (very high starting torque, dangerous at no-load); used in traction, cranes.
-   - *Compound Motor:* Cumulative & Differential; combines high starting torque with safe no-load speed.
-5. **Types of Earthing:** Plate, Pipe, Rod, and Strip earthing with neat diagrams.
-
----
-
-## Paper 4: B.Tech. II-Sem (Main/Back) Exam — 2024 (`2E3209`)
+## Paper 3: B.Tech. II-Sem (Main/Back) Exam — 2024 (`2E3209`)
 
 ### PART – A (10 × 2 = 20 Marks)
 1. **Kirchhoff's Laws:** KCL ($\sum I = 0$ at node) & KVL ($\sum V = 0$ in loop).
@@ -311,6 +258,59 @@ Top-left node $A$ is at $50\text{ V}$ and top-right node $B$ is at $10\text{ V}$
    - **(b) MCCB (Molded Case Circuit Breaker):** Heavy-duty breaker (up to 1000+ A) with adjustable thermal-magnetic trip settings.
    - **(c) ELCB:** Earth Leakage Circuit Breaker preventing electric shock by tripping on earth-fault currents.
    - **(d) Types of Earthing:** Plate, Pipe, Rod, and Strip earthing.
-3. **IGBT Construction, Working & Characteristics:** Same as 2023 Part B Q.6.
+3. **IGBT Construction, Working & Characteristics:** Combines MOSFET's high-impedance voltage-controlled **gate** with BJT's low on-state conduction loss. 4-layer PNPN structure (Collector, Emitter, Gate); used in motor drives, EVs, and inverters.
 4. **Choke Coil + $100\,\Omega$ Resistor:** Identical to 2025 Part C Q.2 $\implies P_{\text{coil}} = \mathbf{150\text{ W}}$, $\text{PF}_{\text{coil}} = \mathbf{0.25\text{ lag}}$, $\text{PF}_{\text{circuit}} = \mathbf{0.6875\text{ lag}}$.
 5. **Three-Phase Synchronous Motor:** Stator produces rotating magnetic field at $N_s = 120f/P$; rotor (DC-excited) locks onto the stator field via magnetic attraction, running at **constant synchronous speed** ($N = N_s$, zero slip) from no-load to full-load. Not inherently self-starting (requires damper/amortisseur winding or pony motor).
+
+---
+
+## Paper 4: B.Tech. I-Sem (Main/Back) Exam — 2023 (`1E3108`)
+
+### PART – A (10 × 2 = 20 Marks)
+1. **Phasor Representation of Power:** Complex power $\mathbf{S} = \mathbf{V}\mathbf{I}^* = P + jQ$, forming the power triangle ($S^2 = P^2 + Q^2$).
+2. **KVL:** $\sum V = 0$ around any closed loop.
+3. **Fuse:** Thin sacrificial metal wire that melts under overcurrent to break the circuit.
+4. **Torque-Slip Characteristics:** $T \propto s$ (low slip), peak at $s_m = R_2/X_2$, $T \propto 1/s$ (high slip).
+5. **Transformer EMF Equation:** $E = 4.44 f N \Phi_m$.
+6. **Transformer Losses:** Core losses (Hysteresis + Eddy current) and Copper losses ($I^2 R$).
+7. **BJT:** Bipolar Junction Transistor — 3-terminal (E, B, C) current-controlled semiconductor device (NPN/PNP) using both electrons and holes.
+8. **Induction Motor Working Principle:** Rotating stator magnetic field cuts stationary rotor conductors, inducing rotor EMF and current (Faraday's & Lenz's laws), producing electromagnetic torque chasing synchronous speed.
+9. **MCB:** Miniature Circuit Breaker for automatic overload and short-circuit protection.
+10. **Resonance:** Condition where $X_L = X_C$, $Z = R$ (minimum in series), and power factor is unity ($f_r = \frac{1}{2\pi\sqrt{LC}}$).
+
+---
+
+### PART – B (5 × 4 = 20 Marks)
+
+1. **Maximum Power Transfer Theorem:** $R_L = R_{th}$, $P_{\max} = \frac{V_{th}^2}{4 R_{th}}$.
+2. **Find $V_{CE}$ and $V_{AG}$:**
+   - Branch `B-H` is a single bridge with no return path, so $I_{BH} = 0\text{ A}$.
+   - Left loop current: $I_1 = \frac{20}{6 + 5 + 9} = 1\text{ A} \implies V_{BC} = 5\text{ V}$, $V_{CD} = 9\text{ V}$.
+   - Right loop current: $I_2 = \frac{40}{8 + 5 + 7} = 2\text{ A} \implies V_{EH} = 10\text{ V}$, $V_{HG} = 14\text{ V}$.
+   - Taking $V_H = 0\text{ V}$ and $V_B - V_H = 10\text{ V}$ (`+` on `B` side):
+     $V_B = 10\text{ V}$, $V_C = 10 - 5 = 5\text{ V}$, $V_D = 5 - 9 = -4\text{ V}$, $V_A = -4 + 20 = 16\text{ V}$; $V_E = 10\text{ V}$, $V_G = -14\text{ V}$.
+   - **$V_{CE} = V_C - V_E = 5 - 10 = \mathbf{-5\text{ V}}$**
+   - **$V_{AG} = V_A - V_G = 16 - (-14) = \mathbf{30\text{ V}}$**
+3. **For $v = 230 \sin(314t)$:**
+   - Frequency: $f = \frac{\omega}{2\pi} = \frac{314}{2\pi} \approx \mathbf{50\text{ Hz}}$
+   - Maximum value: $V_m = \mathbf{230\text{ V}}$
+   - Average value: $V_{\text{avg}} = \frac{2 V_m}{\pi} = \frac{460}{\pi} \approx \mathbf{146.42\text{ V}}$
+   - RMS value: $V_{\text{rms}} = \frac{V_m}{\sqrt{2}} = \frac{230}{\sqrt{2}} \approx \mathbf{162.63\text{ V}}$
+4. **Construction of Single-Phase Transformer:** Laminated silicon-steel Core (Core-type vs. Shell-type), Primary & Secondary copper windings, Insulating oil & Conservator tank, Breather (silica gel), Buchholz relay, Bushings.
+5. **DC Machine Construction & Working:** Same as 2025 Part B Q.3.
+6. **IGBT in Detail:** Same as 2024 Part C Q.3 (MOSFET gate + BJT collector-emitter, 4-layer PNPN, high efficiency).
+7. **Energy Consumption Calculations:** $\text{Energy (kWh)} = \frac{\text{Wattage} \times \text{Hours} \times \text{Days}}{1000}$, multiplied by per-unit slab tariff + fixed charges (e.g., a $1000\text{ W}$ heater used 2 hrs/day for 30 days = $60\text{ kWh}$).
+
+---
+
+### PART – C (3 × 10 = 30 Marks)
+1. **Superposition Theorem in $40\,\Omega$:** Identical to 2025 Part C Q.3 $\implies I_{40} = \frac{12}{17} \approx \mathbf{0.706\text{ A}}$.
+2. **Star & Delta 3-Phase Balanced Circuits:** Same as Jan-2026 Part C Q.1.
+3. **Tests on Single-Phase Transformer & Equivalent Circuit:**
+   - **Open-Circuit (OC) Test (on LV side, HV open):** Measures **Core Loss ($P_i = W_0$)** and shunt parameters $R_0 = \frac{V_0}{I_w}$, $X_m = \frac{V_0}{I_\mu}$.
+   - **Short-Circuit (SC) Test (on HV side, LV shorted at reduced voltage):** Measures **Full-load Copper Loss ($P_{cu} = W_{sc}$)** and series parameters $R_{02} = \frac{W_{sc}}{I_{sc}^2}$, $Z_{02} = \frac{V_{sc}}{I_{sc}}$, $X_{02} = \sqrt{Z_{02}^2 - R_{02}^2}$.
+4. **Characteristics of DC Motors:**
+   - *Shunt Motor:* Constant flux $\implies$ nearly constant speed ($T \propto I_a$); used in lathes, fans.
+   - *Series Motor:* $\Phi \propto I_a \implies T \propto I_a^2$ (very high starting torque, dangerous at no-load); used in traction, cranes.
+   - *Compound Motor:* Cumulative & Differential; combines high starting torque with safe no-load speed.
+5. **Types of Earthing:** Plate, Pipe, Rod, and Strip earthing with neat diagrams.
