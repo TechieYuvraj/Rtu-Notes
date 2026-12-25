@@ -1,5 +1,5 @@
 ---
-title: "Unit 2: Syntax Analysis, CFG & Parsers"
+title: "Unit 2: Review of CFG Ambiguity of Grammars"
 subject: "CD"
 semester: 5
 year: 3

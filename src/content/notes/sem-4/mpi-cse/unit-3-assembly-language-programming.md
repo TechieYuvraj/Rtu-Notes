@@ -1,5 +1,5 @@
 ---
-title: "Unit 3: Advanced Assembly, Interrupts, Stack & Memory Interfacing"
+title: "Unit 3: Advanced Assembly Language Programming, Interrupts & Stack"
 subject: "MPI_CSE"
 semester: 4
 year: 2

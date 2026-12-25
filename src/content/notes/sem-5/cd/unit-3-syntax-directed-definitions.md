@@ -1,5 +1,5 @@
 ---
-title: "Unit 3: Syntax-Directed Definitions & Intermediate Code"
+title: "Unit 3: Syntax Directed Definitions"
 subject: "CD"
 semester: 5
 year: 3

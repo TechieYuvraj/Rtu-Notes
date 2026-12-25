@@ -1,5 +1,5 @@
 ---
-title: "Unit: 6 - Introduction to Electromagnetism"
+title: "Unit 6: Introduction to Electromagnetism"
 subject: "EP"
 semester: 2
 year: 1

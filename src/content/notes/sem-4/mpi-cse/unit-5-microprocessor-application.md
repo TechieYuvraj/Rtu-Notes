@@ -1,5 +1,5 @@
 ---
-title: "Unit 5: Microprocessor Applications & Serial/Parallel Interfaces"
+title: "Unit 5: Microprocessor Applications"
 subject: "MPI_CSE"
 semester: 4
 year: 2

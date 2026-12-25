@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 2: Programming The Basic Computer - Computer Architecture and Organization | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-6/cao/unit-2-programming-the-basic-computer/"><meta name="description" content="Comprehensive RTU notes for Unit 2: Programming The Basic Computer (Computer Architecture and Organization)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 2: Programming The Basic Computer - Computer Architecture and Organization | RTU Notes"><meta property="og:description" content="Comprehensive RTU notes for Unit 2: Programming The Basic Computer (Computer Architecture and Organization)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-6/cao/unit-2-programming-the-basic-computer/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 2: Programming The Basic Computer - Computer Architecture and Organization | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-6/cao/unit-2-programming-the-basic-computer/"><meta name="description" content="Complete RTU B.Tech (6IT4-04) Computer Architecture &#38; Organization Unit 2 notes: Machine &#38; assembly language, two-pass assembler, program loops, arithmetic &#38; logic programming, subroutines (BSA), I/O programming, and microprogrammed control (control memory, address sequencing, microprogram example &#38; control unit design)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 2: Programming The Basic Computer - Computer Architecture and Organization | RTU Notes"><meta property="og:description" content="Complete RTU B.Tech (6IT4-04) Computer Architecture &#38; Organization Unit 2 notes: Machine &#38; assembly language, two-pass assembler, program loops, arithmetic &#38; logic programming, subroutines (BSA), I/O programming, and microprogrammed control (control memory, address sequencing, microprogram example &#38; control unit design)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-6/cao/unit-2-programming-the-basic-computer/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
 <link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
@@ -13,13 +13,225 @@ Contact Me
 &gt;
 </span><a class="breadcrumb-item" href="/notes/sem-6/cao/"> CAO </a><span class="breadcrumb-sep" aria-hidden="true">
 &gt;
-</span><span class="breadcrumb-item active">Unit 2</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> CAO Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">CAO · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-6/cao/unit-1-1-computer-data-representation/" class="unit-nav-link "> Unit 1.1: Computer Data Representation </a> </li><li> <a href="/notes/sem-6/cao/unit-1-2-computer-data-representation/" class="unit-nav-link "> Unit 1.2: Computer Data Representation </a> </li><li> <a href="/notes/sem-6/cao/unit-1-3-computer-data-representation/" class="unit-nav-link "> Unit 1.3: Computer Data Representation </a> </li><li> <a href="/notes/sem-6/cao/unit-2-programming-the-basic-computer/" class="unit-nav-link active"> Unit 2: Programming The Basic Computer </a> </li><li> <a href="/notes/sem-6/cao/unit-3-central-processing-unit/" class="unit-nav-link "> Unit 3: Central Processing Unit </a> </li><li> <a href="/notes/sem-6/cao/unit-4-computer-arithmetic/" class="unit-nav-link "> Unit 4: Computer Arithmetic </a> </li><li> <a href="/notes/sem-6/cao/unit-5-memory-organization/" class="unit-nav-link "> Unit 5: Memory Organization </a> </li><li> <a href="/notes/sem-6/cao/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">CAO · Sem 6</span> <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span> </div> <h1>Unit 2: Programming The Basic Computer</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 1 min read</span> <span>Updated: 2026-12-21</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</span><span class="breadcrumb-item active">Unit 2</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> CAO Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">CAO · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-6/cao/unit-1-computer-data-representation/" class="unit-nav-link "> Unit 1: Computer Data Representation </a> </li><li> <a href="/notes/sem-6/cao/unit-2-programming-the-basic-computer/" class="unit-nav-link active"> Unit 2: Programming The Basic Computer </a> </li><li> <a href="/notes/sem-6/cao/unit-3-central-processing-unit/" class="unit-nav-link "> Unit 3: Central Processing Unit </a> </li><li> <a href="/notes/sem-6/cao/unit-4-computer-arithmetic/" class="unit-nav-link "> Unit 4: Computer Arithmetic </a> </li><li> <a href="/notes/sem-6/cao/unit-5-memory-organization/" class="unit-nav-link "> Unit 5: Memory Organization </a> </li><li> <a href="/notes/sem-6/cao/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">CAO · Sem 6</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 2: Programming The Basic Computer</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 8 min read</span> <span>Updated: 2026-12-26</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
 </button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Computer+Architecture+and+Organization&entry.1753262571=Unit+2%3A+Programming+The+Basic+Computer&entry.616813986=3rd+Year+%28Semester+6%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
-</a> </div> </div>  </header> <div class="prose" id="article-prose">  <h2 id="overview">Overview</h2>
-<p>Detailed GeeksforGeeks-style notes for <strong>Unit 2: Programming The Basic Computer</strong> in <strong>Computer Architecture and Organization</strong> are being prepared and organized topic-by-topic.</p>
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">Machine Language, Assembly Language &amp; Two-Pass Assembler</span><span class="topic-chip">Program Loops &amp; Arithmetic/Logic Programming</span><span class="topic-chip">Subroutines &amp; Input-Output Programming</span><span class="topic-chip">Microprogrammed Control &amp; Control Memory</span><span class="topic-chip">Address Sequencing &amp; Microprogram Example</span><span class="topic-chip">Design of Microprogrammed Control Unit</span> </div> </header> <div class="prose" id="article-prose">  <h1 id="unit-2-programming-the-basic-computer">Unit 2: Programming The Basic Computer</h1>
 <blockquote>
-<p><strong>Want to contribute or request this unit first?</strong> Use the <strong>Request / Contribute</strong> link in the top bar or footer to let us know!</p>
-</blockquote>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-6/cao/unit-1-3-computer-data-representation/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 1.3: Computer Data Representation</span> </a> <a href="/notes/sem-6/cao/unit-3-central-processing-unit/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 3: Central Processing Unit</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#overview" class="toc-link depth-2" data-toc-slug="overview"> Overview </a> </li> </ul> </aside> </div> </main> <script>
+<p><strong>RTU Syllabus (<code>6IT4-04: Computer Architecture and Organization</code> — SN 3, 07 Hours):</strong><br>
+<em>Programming The Basic Computer: Introduction, Machine Language, Assembly Language, assembler, Program loops, Programming Arithmetic and logic operations, subroutines, I-O Programming. Micro programmed Control: Control Memory, Address sequencing, Microprogram Example, design of control Unit.</em></p>
+</blockquote>
+<hr>
+<h2 id="1-machine-language-assembly-language--assembler">1. Machine Language, Assembly Language &#x26; Assembler</h2>
+<h3 id="11-programming-levels">1.1 Programming Levels</h3>
+<ul>
+<li><strong>Machine Language:</strong> Binary (or hexadecimal) 16-bit instruction codes directly executed by the hardware (e.g., <code>0010 0000 0000 0100</code> = <code>2004H</code> for <code>LDA 004</code>). Difficult to write and debug.</li>
+<li><strong>Assembly Language:</strong> Uses human-readable <strong>mnemonics</strong> (<code>LDA</code>, <code>ADD</code>, <code>STA</code>), symbolic addresses (<code>NUM1</code>), and <strong>pseudo-instructions</strong> (assembler directives not translated into machine instructions):
+<ul>
+<li><code>ORG N</code>: Sets starting memory address (<code>LC = N</code>).</li>
+<li><code>END</code>: Marks end of source program.</li>
+<li><code>DEC N</code> / <code>HEX N</code>: Reserves a word initialized with signed decimal or hexadecimal data.</li>
+</ul>
+</li>
+</ul>
+<h3 id="12-two-pass-assembler">1.2 Two-Pass Assembler</h3>
+<p>An <strong>assembler</strong> translates assembly source code into binary machine code. Because forward-reference labels (e.g., <code>BUN EXIT</code> before <code>EXIT</code> is defined) cannot be resolved in one scan, Mano’s Basic Computer uses a <strong>Two-Pass Assembler</strong> with a <strong>Location Counter (<code>LC</code>)</strong>:</p>
+<ol>
+<li><strong>First Pass (Builds Address Symbol Table):</strong>
+<ul>
+<li>Initialize <code>LC = 0</code>.</li>
+<li>Scan each line: if a <strong>label</strong> (<code>SYM,</code>) is present, store <code>(SYM, LC)</code> in the <strong>Address Symbol Table</strong>.</li>
+<li>If <code>ORG N</code>, set <code>LC = N</code>. If <code>END</code>, proceed to Pass 2. Otherwise increment <code>LC = LC + 1</code>.</li>
+</ul>
+</li>
+<li><strong>Second Pass (Generates Machine Code):</strong>
+<ul>
+<li>Reset <code>LC = 0</code>.</li>
+<li>Look up each instruction in three tables: <strong>Pseudo-Instruction Table</strong>, <strong>MRI Table</strong> (Memory-Reference), and <strong>Non-MRI Table</strong> (Register/I/O).</li>
+<li>Resolve symbolic operand addresses from the <strong>Address Symbol Table</strong>, set bit 15 (<code>I = 1</code>) if indirect, and output the 16-bit binary word.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="2-program-loops-arithmetic--logic-programming">2. Program Loops, Arithmetic &#x26; Logic Programming</h2>
+<h3 id="21-program-loops-using-isz">2.1 Program Loops (Using <code>ISZ</code>)</h3>
+<p>In Mano’s Basic Computer, loops use a <strong>negative count</strong> (e.g., <code>-10</code>) incremented by <strong><code>ISZ</code> (Increment and Skip if Zero)</strong> until it reaches <code>0</code>.</p>
+<p><em>Example: Sum 10 numbers stored from <code>150H</code> onward and store sum at <code>SUM</code>.</em></p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="text"><code><span class="line"><span>        ORG 100</span></span>
+<span class="line"><span>        LDA ADS      / Load pointer (150H) into AC</span></span>
+<span class="line"><span>        STA PTR      / Store in PTR</span></span>
+<span class="line"><span>        LDA NBR      / Load -10 into AC</span></span>
+<span class="line"><span>        STA CTR      / Store in counter CTR</span></span>
+<span class="line"><span>        CLA          / Clear AC (running sum = 0)</span></span>
+<span class="line"><span>LOP,    ADD PTR I    / AC &#x3C;- AC + M[M[PTR]] (indirect)</span></span>
+<span class="line"><span>        ISZ PTR      / Increment pointer</span></span>
+<span class="line"><span>        ISZ CTR      / Increment counter; skip next if CTR == 0</span></span>
+<span class="line"><span>        BUN LOP      / Repeat loop</span></span>
+<span class="line"><span>        STA SUM      / Store final sum</span></span>
+<span class="line"><span>        HLT</span></span>
+<span class="line"><span>ADS,    HEX 150</span></span>
+<span class="line"><span>PTR,    HEX 0</span></span>
+<span class="line"><span>NBR,    DEC -10</span></span>
+<span class="line"><span>CTR,    HEX 0</span></span>
+<span class="line"><span>SUM,    HEX 0</span></span>
+<span class="line"><span>        END</span></span></code></pre>
+<h3 id="22-programming-arithmetic--logic-operations">2.2 Programming Arithmetic &#x26; Logic Operations</h3>
+<p>Mano’s Basic Computer has <code>ADD</code> and <code>AND</code>, but <strong>no <code>SUB</code>, <code>MUL</code>, or <code>OR</code></strong> instructions—they are programmed in software:</p>
+<ol>
+<li><strong>Subtraction (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>−</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A - B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> using 2’s Complement):</strong>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="text"><code><span class="line"><span>LDA B        / AC &#x3C;- B</span></span>
+<span class="line"><span>CMA          / AC &#x3C;- B' (1's complement)</span></span>
+<span class="line"><span>INC          / AC &#x3C;- B' + 1 (2's complement = -B)</span></span>
+<span class="line"><span>ADD A        / AC &#x3C;- A + (-B)</span></span>
+<span class="line"><span>STA DIFF     / Store A - B</span></span></code></pre>
+</li>
+<li><strong>Logical OR (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>∨</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A \lor B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∨</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> using De Morgan’s Law <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mrow><mover accent="true"><mi>A</mi><mo stretchy="true">‾</mo></mover><mo>∧</mo><mover accent="true"><mi>B</mi><mo stretchy="true">‾</mo></mover></mrow><mo stretchy="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\overline{\overline{A} \land \overline{B}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0833em;"></span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.0833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">A</span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∧</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span><span style="top:-4.0033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span>):</strong>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="text"><code><span class="line"><span>LDA A</span></span>
+<span class="line"><span>CMA          / AC &#x3C;- A'</span></span>
+<span class="line"><span>STA TMP      / TMP &#x3C;- A'</span></span>
+<span class="line"><span>LDA B</span></span>
+<span class="line"><span>CMA          / AC &#x3C;- B'</span></span>
+<span class="line"><span>AND TMP      / AC &#x3C;- A' AND B'</span></span>
+<span class="line"><span>CMA          / AC &#x3C;- (A' AND B')' = A OR B</span></span></code></pre>
+</li>
+<li><strong>Multiplication:</strong> Implemented via a <strong>shift-and-add loop</strong> (<code>CLE</code>, <code>CIR</code> to test LSB in <code>E</code>, <code>SZE</code> to skip addition if <code>E = 0</code>, <code>CIL</code> to shift multiplicand left, and <code>ISZ CTR</code> for <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn></mrow><annotation encoding="application/x-tex">16</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">16</span></span></span></span> iterations).</li>
+</ol>
+<hr>
+<h2 id="3-subroutines--io-programming">3. Subroutines &#x26; I/O Programming</h2>
+<h3 id="31-subroutines-bsa--indirect-bun">3.1 Subroutines (<code>BSA</code> &#x26; Indirect <code>BUN</code>)</h3>
+<ul>
+<li><strong><code>BSA SUB</code></strong> (Branch and Save Return Address): Stores <code>PC</code> (return address) at <code>M[SUB]</code> and jumps to <code>SUB + 1</code>.</li>
+<li><strong>Returning from Subroutine:</strong> Execute <strong><code>BUN SUB I</code></strong> (indirect branch), which loads <code>M[SUB]</code> back into <code>PC</code>.</li>
+</ul>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="text"><code><span class="line"><span>        LDA X</span></span>
+<span class="line"><span>        BSA SH4      / Call 4-bit left-shift subroutine</span></span>
+<span class="line"><span>        STA Y</span></span>
+<span class="line"><span>        HLT</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>SH4,    HEX 0        / Return address stored here by BSA</span></span>
+<span class="line"><span>        CIL          / Circular shift left 4 times (with CLE if logical)</span></span>
+<span class="line"><span>        CIL</span></span>
+<span class="line"><span>        CIL</span></span>
+<span class="line"><span>        CIL</span></span>
+<span class="line"><span>        AND MSK      / Mask lower 4 bits</span></span>
+<span class="line"><span>        BUN SH4 I    / Return to caller</span></span>
+<span class="line"><span>MSK,    HEX FFF0</span></span></code></pre>
+<h3 id="32-inputoutput-programming">3.2 Input–Output Programming</h3>
+<ol>
+<li><strong>Programmed I/O (Polling):</strong>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="text"><code><span class="line"><span>CIF, SKI         / Skip next instruction if input flag FGI == 1</span></span>
+<span class="line"><span>     BUN CIF     / Wait in loop</span></span>
+<span class="line"><span>     INP         / Read character into AC(0-7)</span></span></code></pre>
+<em>(Output uses <code>SKO</code> and <code>OUT</code> similarly.)</em></li>
+<li><strong>Interrupt-Driven I/O:</strong> Enable interrupts with <code>ION</code>. When an interrupt occurs, the hardware saves <code>PC</code> at address <code>0</code> and jumps to <code>1</code> (<code>BUN SRV</code>). The service routine <code>SRV</code> must <strong>save <code>AC</code> and <code>E</code></strong> (<code>STA SAC</code>, <code>CIR</code>, <code>STA SE</code>), service I/O (<code>SKI</code>/<code>INP</code>, <code>SKO</code>/<code>OUT</code>), <strong>restore <code>E</code> and <code>AC</code></strong>, execute <code>ION</code>, and return via <code>BUN 0 I</code>.</li>
+</ol>
+<hr>
+<h2 id="4-microprogrammed-control">4. Microprogrammed Control</h2>
+<p>In a <strong>Hardwired Control Unit</strong>, control signals are generated by fixed combinational logic gates (fast, but inflexible). In a <strong>Microprogrammed Control Unit</strong> (Maurice Wilkes, 1951), control signals are stored as <strong>microinstructions</strong> in a special high-speed <strong>Control Memory (ROM)</strong>.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Feature</th>
+<th align="left">Hardwired Control</th>
+<th align="left">Microprogrammed Control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Signal Generation</strong></td>
+<td align="left">Logic gates, flip-flops, decoders</td>
+<td align="left">Binary words in <strong>Control Memory (ROM)</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Speed</strong></td>
+<td align="left"><strong>Very fast</strong> (gate delay only)</td>
+<td align="left">Slightly slower (ROM read time)</td>
+</tr>
+<tr>
+<td align="left"><strong>Flexibility</strong></td>
+<td align="left">Hard to modify (requires rewiring)</td>
+<td align="left"><strong>Easy to update</strong> (change microcode)</td>
+</tr>
+<tr>
+<td align="left"><strong>Best Suited For</strong></td>
+<td align="left"><strong>RISC</strong> processors</td>
+<td align="left"><strong>CISC</strong> processors with complex instructions</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="41-microinstruction-format-20-bit-example">4.1 Microinstruction Format (20-bit Example)</h3>
+<p>A typical microinstruction word contains:</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="center"><code>F1</code> (3 bits)</th>
+<th align="center"><code>F2</code> (3 bits)</th>
+<th align="center"><code>F3</code> (3 bits)</th>
+<th align="center"><code>CD</code> (2 bits)</th>
+<th align="center"><code>BR</code> (2 bits)</th>
+<th align="center"><code>AD</code> (7 bits)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Micro-op 1</td>
+<td align="center">Micro-op 2</td>
+<td align="center">Micro-op 3</td>
+<td align="center">Condition</td>
+<td align="center">Branch</td>
+<td align="center">Next Address</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong><code>F1, F2, F3</code>:</strong> Three 3-bit fields, each encoding up to <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn></mrow><annotation encoding="application/x-tex">7</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">7</span></span></span></span> mutually exclusive micro-operations (<code>000</code> = <code>NOP</code>), allowing up to <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn></mrow><annotation encoding="application/x-tex">3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span> simultaneous micro-operations per clock cycle.</li>
+<li><strong><code>CD</code> (Condition, 2 bits):</strong> Selects status bit to test (<code>00</code> = <code>U</code> unconditional <code>1</code>, <code>01</code> = <code>I</code> indirect bit, <code>10</code> = <code>S</code> sign bit <code>AC(15)</code>, <code>11</code> = <code>Z</code> zero <code>AC == 0</code>).</li>
+<li><strong><code>BR</code> (Branch, 2 bits):</strong> Specifies how the next address in <code>CAR</code> is chosen.</li>
+<li><strong><code>AD</code> (Address, 7 bits):</strong> Target address in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>128</mn></mrow><annotation encoding="application/x-tex">128</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">128</span></span></span></span>-word Control Memory.</li>
+</ul>
+<hr>
+<h2 id="5-address-sequencing--microprogram-example">5. Address Sequencing &#x26; Microprogram Example</h2>
+<h3 id="51-address-sequencing">5.1 Address Sequencing</h3>
+<p>The <strong>Next-Address Generator (Sequencer)</strong> loads the <strong>Control Address Register (<code>CAR</code>)</strong> from one of four sources:</p>
+<ol>
+<li><strong>Incrementer:</strong> <code>CAR &#x3C;- CAR + 1</code> (sequential execution).</li>
+<li><strong>Branch (<code>AD</code> field):</strong> Conditional/unconditional jump (<code>CAR &#x3C;- AD</code> if condition <code>CD</code> is true, else <code>CAR + 1</code>).</li>
+<li><strong>Subroutine Call/Return (<code>SBR</code>):</strong> <code>BR = 01</code> pushes <code>CAR + 1</code> into the <strong>Subroutine Register (<code>SBR</code>)</strong> and jumps to <code>AD</code>; <code>BR = 10</code> returns (<code>CAR &#x3C;- SBR</code>).</li>
+<li><strong>Mapping Process (<code>BR = 11</code>):</strong> Converts a 4-bit machine instruction opcode <code>XXXX</code> into a 7-bit Control Memory starting address <strong><code>0 XXXX 00</code></strong> (allowing <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn></mrow><annotation encoding="application/x-tex">4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> microinstructions per opcode routine).</li>
+</ol>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Instruction Opcode ----> [ Mapping Logic ] ----+</span></span>
+<span class="line"><span>Control Memory (AD) ---------------------------+--> [ MUX ] --> [ CAR ] --> [ Control Memory ]</span></span>
+<span class="line"><span>Incrementer (CAR + 1) -------------------------+       ^</span></span>
+<span class="line"><span>Subroutine Reg (SBR) --------------------------+       |</span></span>
+<span class="line"><span>                                              [ Branch Logic (BR, CD, Flags) ]</span></span></code></pre>
+<h3 id="52-microprogram-example-fetch-routine">5.2 Microprogram Example: Fetch Routine</h3>
+<p>Located at Control Memory addresses <code>64, 65, 66</code> (<code>1000000</code><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow></mrow><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">_2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4511em;vertical-align:-0.15em;"></span><span class="mord"><span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>):</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="text"><code><span class="line"><span>        ORG 64</span></span>
+<span class="line"><span>FETCH:  PCTAR           U   JMP NEXT    / AR &#x3C;- PC</span></span>
+<span class="line"><span>        READ, INCPC     U   JMP NEXT    / DR &#x3C;- M[AR], PC &#x3C;- PC + 1</span></span>
+<span class="line"><span>        DRTAR           U   MAP         / AR &#x3C;- DR(0-11), CAR &#x3C;- Map(DR(11-14))</span></span></code></pre>
+<hr>
+<h2 id="6-design-of-microprogrammed-control-unit">6. Design of Microprogrammed Control Unit</h2>
+<p>The hardware of a microprogrammed control unit consists of:</p>
+<ol>
+<li><strong>Control Memory (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>128</mn><mo>×</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">128 \times 20</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">128</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span></span></span></span> ROM):</strong> Outputs the 20-bit microinstruction addressed by <code>CAR</code>.</li>
+<li><strong>Control Data Register (<code>CDR</code>)</strong> <em>(optional pipeline register)</em>: Holds the current microinstruction.</li>
+<li><strong>Three <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">3\times 8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span> Decoders:</strong> Decode <code>F1</code>, <code>F2</code>, and <code>F3</code> into individual control lines (<code>ADD</code>, <code>DRTAC</code>, <code>PCTAR</code>, <code>READ</code>, <code>WRITE</code>, etc.) connected to the CPU’s registers and ALU.</li>
+<li><strong>Branch Logic &#x26; <code>MUX1</code> / <code>MUX2</code>:</strong>
+<ul>
+<li><code>MUX1</code> selects the next <code>CAR</code> source (<code>CAR+1</code>, <code>AD</code>, <code>SBR</code>, or <code>Mapping</code>).</li>
+<li><code>MUX2</code> tests the selected condition (<code>1</code>, <code>I</code>, <code>S</code>, <code>Z</code>) to enable branching.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="7-important-rtu-exam-questions-unit-2">7. Important RTU Exam Questions (Unit 2)</h2>
+<ol>
+<li><strong>Explain the working of a Two-Pass Assembler with a flowchart.</strong></li>
+<li><strong>Write a Basic Computer assembly program to (a) subtract two numbers, (b) compute logical OR, and (c) sum an array of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span> numbers using <code>ISZ</code>.</strong></li>
+<li><strong>Explain subroutines (<code>BSA</code>, <code>BUN I</code>) and interrupt-driven I/O programming in Mano’s Basic Computer.</strong></li>
+<li><strong>Compare Hardwired Control Unit and Microprogrammed Control Unit.</strong></li>
+<li><strong>Draw and explain the Microprogram Sequencer (Address Sequencing) and the 20-bit Microinstruction format (<code>F1, F2, F3, CD, BR, AD</code>).</strong></li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-6/cao/unit-1-computer-data-representation/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 1: Computer Data Representation</span> </a> <a href="/notes/sem-6/cao/unit-3-central-processing-unit/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 3: Central Processing Unit</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-machine-language-assembly-language--assembler" class="toc-link depth-2" data-toc-slug="1-machine-language-assembly-language--assembler"> 1. Machine Language, Assembly Language &amp; Assembler </a> </li><li> <a href="#11-programming-levels" class="toc-link depth-3" data-toc-slug="11-programming-levels"> 1.1 Programming Levels </a> </li><li> <a href="#12-two-pass-assembler" class="toc-link depth-3" data-toc-slug="12-two-pass-assembler"> 1.2 Two-Pass Assembler </a> </li><li> <a href="#2-program-loops-arithmetic--logic-programming" class="toc-link depth-2" data-toc-slug="2-program-loops-arithmetic--logic-programming"> 2. Program Loops, Arithmetic &amp; Logic Programming </a> </li><li> <a href="#21-program-loops-using-isz" class="toc-link depth-3" data-toc-slug="21-program-loops-using-isz"> 2.1 Program Loops (Using ISZ) </a> </li><li> <a href="#22-programming-arithmetic--logic-operations" class="toc-link depth-3" data-toc-slug="22-programming-arithmetic--logic-operations"> 2.2 Programming Arithmetic &amp; Logic Operations </a> </li><li> <a href="#3-subroutines--io-programming" class="toc-link depth-2" data-toc-slug="3-subroutines--io-programming"> 3. Subroutines &amp; I/O Programming </a> </li><li> <a href="#31-subroutines-bsa--indirect-bun" class="toc-link depth-3" data-toc-slug="31-subroutines-bsa--indirect-bun"> 3.1 Subroutines (BSA &amp; Indirect BUN) </a> </li><li> <a href="#32-inputoutput-programming" class="toc-link depth-3" data-toc-slug="32-inputoutput-programming"> 3.2 Input–Output Programming </a> </li><li> <a href="#4-microprogrammed-control" class="toc-link depth-2" data-toc-slug="4-microprogrammed-control"> 4. Microprogrammed Control </a> </li><li> <a href="#41-microinstruction-format-20-bit-example" class="toc-link depth-3" data-toc-slug="41-microinstruction-format-20-bit-example"> 4.1 Microinstruction Format (20-bit Example) </a> </li><li> <a href="#5-address-sequencing--microprogram-example" class="toc-link depth-2" data-toc-slug="5-address-sequencing--microprogram-example"> 5. Address Sequencing &amp; Microprogram Example </a> </li><li> <a href="#51-address-sequencing" class="toc-link depth-3" data-toc-slug="51-address-sequencing"> 5.1 Address Sequencing </a> </li><li> <a href="#52-microprogram-example-fetch-routine" class="toc-link depth-3" data-toc-slug="52-microprogram-example-fetch-routine"> 5.2 Microprogram Example: Fetch Routine </a> </li><li> <a href="#6-design-of-microprogrammed-control-unit" class="toc-link depth-2" data-toc-slug="6-design-of-microprogrammed-control-unit"> 6. Design of Microprogrammed Control Unit </a> </li><li> <a href="#7-important-rtu-exam-questions-unit-2" class="toc-link depth-2" data-toc-slug="7-important-rtu-exam-questions-unit-2"> 7. Important RTU Exam Questions (Unit 2) </a> </li> </ul> </aside> </div> </main> <script>
     (function () {
       // Mobile unit drawer toggle
       const mobileToggle = document.getElementById('mobile-unit-toggle');

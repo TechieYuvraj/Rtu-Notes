@@ -1,5 +1,5 @@
 ---
-title: "Unit 2: Surveying & Levelling"
+title: "Unit 2: Surveying"
 subject: "BCE"
 semester: 1
 year: 1

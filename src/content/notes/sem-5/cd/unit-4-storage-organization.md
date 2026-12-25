@@ -1,5 +1,5 @@
 ---
-title: "Unit 4: Storage Organization & Symbol Tables"
+title: "Unit 4: Storage Organization"
 subject: "CD"
 semester: 5
 year: 3
