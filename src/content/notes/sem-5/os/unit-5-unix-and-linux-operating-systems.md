@@ -1,5 +1,5 @@
 ---
-title: "Unit 5: UNIX, Linux, Real-Time & Mobile Operating Systems"
+title: "Unit 5: UNIX and Linux Operating Systems as Case Studies"
 subject: "OS"
 semester: 5
 year: 3

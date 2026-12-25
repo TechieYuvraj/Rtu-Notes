@@ -1,5 +1,5 @@
 ---
-title: "Unit 1: Processor Management"
+title: "Unit 1: Introduction and History of Operating Systems & Processor Management"
 subject: "OS"
 semester: 5
 year: 3
