@@ -1,5 +1,5 @@
 ---
-title: "Unit 5: Problem Classes P, NP, NP-Hard & NP-Complete"
+title: "Unit 5: Problem Classes NP, NP-Hard And NP-Complete"
 subject: "AOA"
 semester: 5
 year: 3

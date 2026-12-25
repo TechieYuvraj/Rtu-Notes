@@ -1,5 +1,5 @@
 ---
-title: "Unit 1: Introduction, Phases of Compiler & Lexical Analysis"
+title: "Unit 1: Introduction"
 subject: "CD"
 semester: 5
 year: 3

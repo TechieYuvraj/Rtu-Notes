@@ -1,5 +1,5 @@
 ---
-title: "Unit 4: Assignment Problems & Randomized Algorithms"
+title: "Unit 4: Assignment Problems and Randomized Algorithms"
 subject: "AOA"
 semester: 5
 year: 3

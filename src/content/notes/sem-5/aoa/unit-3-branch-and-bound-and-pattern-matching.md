@@ -1,5 +1,5 @@
 ---
-title: "Unit 3: Branch and Bound & Pattern Matching Algorithms"
+title: "Unit 3: Branch And Bound and Pattern Matching Algorithms"
 subject: "AOA"
 semester: 5
 year: 3
