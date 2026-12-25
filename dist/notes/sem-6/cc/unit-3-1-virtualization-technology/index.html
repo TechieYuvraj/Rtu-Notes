@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 3.1: Virtualization Technology - Cloud Computing | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-6/cc/unit-3-1-virtualization-technology/"><meta name="description" content="Comprehensive RTU notes for Unit 3.1: Virtualization Technology (Cloud Computing)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 3.1: Virtualization Technology - Cloud Computing | RTU Notes"><meta property="og:description" content="Comprehensive RTU notes for Unit 3.1: Virtualization Technology (Cloud Computing)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-6/cc/unit-3-1-virtualization-technology/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Unit 3.1: Virtualization Technology - Cloud Computing | RTU Notes</title><link rel="canonical" href="https://rtunotes.in/notes/sem-6/cc/unit-3-1-virtualization-technology/"><meta name="description" content="Complete RTU B.Tech (6IT5-12) Cloud Computing Unit 3.1 notes: Definition &#38; Benefits of Virtualization, Implementation Levels (ISA, HAL, OS, Library, App), Mechanisms (Full, Para, Hardware-Assisted), and Hypervisors (VMware, KVM, Xen)."><meta name="author" content="RTU Notes Team"><meta property="og:title" content="Unit 3.1: Virtualization Technology - Cloud Computing | RTU Notes"><meta property="og:description" content="Complete RTU B.Tech (6IT5-12) Cloud Computing Unit 3.1 notes: Definition &#38; Benefits of Virtualization, Implementation Levels (ISA, HAL, OS, Library, App), Mechanisms (Full, Para, Hardware-Assisted), and Hypervisors (VMware, KVM, Xen)."><meta property="og:image" content="https://rtunotes.in/assets/rtunotes.png"><meta property="og:url" content="https://rtunotes.in/notes/sem-6/cc/unit-3-1-virtualization-technology/"><meta property="og:type" content="article"><link rel="icon" href="/assets/rtunotes.png" type="image/x-icon"><link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5158112570154153" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/_unit_.DbX94k4-.css">
 <link rel="stylesheet" href="/_astro/_unit_.DkxXK6AH.css"></head> <body> <nav class="navbar"> <div class="container"> <a href="/" class="logo">RTU Notes</a> <ul class="nav-links" id="nav-links"> <li><a href="/notes/">Browse Notes</a></li> <li><a href="/#syllabus">Syllabus</a></li> <li> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform" target="_blank" rel="noopener noreferrer">
 Request / Contribute
 </a> </li> <li> <a href="https://yuvraj.rtunotes.in" target="_blank" rel="noopener noreferrer">
@@ -13,13 +13,164 @@ Contact Me
 &gt;
 </span><a class="breadcrumb-item" href="/notes/sem-6/cc/"> CC </a><span class="breadcrumb-sep" aria-hidden="true">
 &gt;
-</span><span class="breadcrumb-item active">Unit 3.1</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> CC Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">CC · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-6/cc/unit-1-introduction/" class="unit-nav-link "> Unit 1: Introduction </a> </li><li> <a href="/notes/sem-6/cc/unit-2-cloud-computing-architecture/" class="unit-nav-link "> Unit 2: Cloud Computing Architecture </a> </li><li> <a href="/notes/sem-6/cc/unit-3-1-virtualization-technology/" class="unit-nav-link active"> Unit 3.1: Virtualization Technology </a> </li><li> <a href="/notes/sem-6/cc/unit-3-2-virtualization-technology/" class="unit-nav-link "> Unit 3.2: Virtualization Technology </a> </li><li> <a href="/notes/sem-6/cc/unit-4-securing-the-cloud-alternate/" class="unit-nav-link "> Unit 4: Securing the Cloud (alternate) </a> </li><li> <a href="/notes/sem-6/cc/unit-4-securing-the-cloud/" class="unit-nav-link "> Unit 4: Securing the Cloud </a> </li><li> <a href="/notes/sem-6/cc/unit-5-cloud-platforms-in-industry/" class="unit-nav-link "> Unit 5: Cloud Platforms in Industry </a> </li><li> <a href="/notes/sem-6/cc/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">CC · Sem 6</span> <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span> </div> <h1>Unit 3.1: Virtualization Technology</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 1 min read</span> <span>Updated: 2026-12-21</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
+</span><span class="breadcrumb-item active">Unit 3.1</span> </nav> </div>  <main class="container"> <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button"> <span><i class="fas fa-list"></i> CC Units Menu</span> <i class="fas fa-chevron-right"></i> </button> <div class="gfg-shell"> <!-- Left Sidebar: Subject Units --> <aside class="gfg-sidebar-left" id="gfg-left-sidebar" aria-label="Subject units"> <div class="sidebar-title">CC · Units</div> <ul class="unit-nav-list"> <li> <a href="/notes/sem-6/cc/unit-1-introduction/" class="unit-nav-link "> Unit 1: Introduction </a> </li><li> <a href="/notes/sem-6/cc/unit-2-cloud-computing-architecture/" class="unit-nav-link "> Unit 2: Cloud Computing Architecture </a> </li><li> <a href="/notes/sem-6/cc/unit-3-1-virtualization-technology/" class="unit-nav-link active"> Unit 3.1: Virtualization Technology </a> </li><li> <a href="/notes/sem-6/cc/unit-3-2-virtualization-technology/" class="unit-nav-link "> Unit 3.2: Virtualization Technology </a> </li><li> <a href="/notes/sem-6/cc/unit-4-securing-the-cloud-alternate/" class="unit-nav-link "> Unit 4: Securing the Cloud (alternate) </a> </li><li> <a href="/notes/sem-6/cc/unit-4-securing-the-cloud/" class="unit-nav-link "> Unit 4: Securing the Cloud </a> </li><li> <a href="/notes/sem-6/cc/unit-5-cloud-platforms-in-industry/" class="unit-nav-link "> Unit 5: Cloud Platforms in Industry </a> </li><li> <a href="/notes/sem-6/cc/solved-pyqs/" class="unit-nav-link "> Solved PYQs </a> </li> </ul> </aside> <!-- Center Column: GfG-Style Article --> <article class="gfg-article-card" data-pagefind-body> <header class="article-header"> <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;"> <span class="subject-card-code">CC · Sem 6</span> <span class="badge-published">Complete Notes</span> </div> <h1>Unit 3.1: Virtualization Technology</h1> <div class="article-meta-bar"> <div class="article-meta-items"> <span><i class="fas fa-clock"></i> 5 min read</span> <span>Updated: 2026-12-26</span> </div> <div class="article-actions"> <button type="button" class="btn-sm" id="download-pdf-btn" title="Save or print this unit as PDF"> <i class="fas fa-print"></i> Download PDF
 </button> <a href="https://docs.google.com/forms/d/e/1FAIpQLScYcvcNuQ6L2e2zpklMp61QYEjDpIHfApVYtGJNgnVY3m0-NA/viewform?usp=pp_url&entry.1219573920=Report+%2F+Update+Notes&entry.1941603091=Cloud+Computing&entry.1753262571=Unit+3.1%3A+Virtualization+Technology&entry.616813986=3rd+Year+%28Semester+6%29" target="_blank" rel="noopener noreferrer" class="btn-sm"> <i class="fas fa-flag"></i> Improve / Report
-</a> </div> </div>  </header> <div class="prose" id="article-prose">  <h2 id="overview">Overview</h2>
-<p>Detailed GeeksforGeeks-style notes for <strong>Unit 3.1: Virtualization Technology</strong> in <strong>Cloud Computing</strong> are being prepared and organized topic-by-topic.</p>
+</a> </div> </div> <div class="topics-chips" aria-label="Topics covered in this unit"> <span class="topic-chip">Definition, Understanding &amp; Benefits of Virtualization</span><span class="topic-chip">Implementation Levels of Virtualization</span><span class="topic-chip">Virtualization Mechanisms (Full, Para &amp; Hardware-Assisted)</span><span class="topic-chip">Hypervisors: Type 1 vs. Type 2 (VMware, KVM, Xen)</span> </div> </header> <div class="prose" id="article-prose">  <h1 id="unit-31-virtualization-fundamentals-levels--hypervisors">Unit 3.1: Virtualization Fundamentals, Levels &#x26; Hypervisors</h1>
 <blockquote>
-<p><strong>Want to contribute or request this unit first?</strong> Use the <strong>Request / Contribute</strong> link in the top bar or footer to let us know!</p>
-</blockquote>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-6/cc/unit-2-cloud-computing-architecture/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 2: Cloud Computing Architecture</span> </a> <a href="/notes/sem-6/cc/unit-3-2-virtualization-technology/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 3.2: Virtualization Technology</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#overview" class="toc-link depth-2" data-toc-slug="overview"> Overview </a> </li> </ul> </aside> </div> </main> <script>
+<p><strong>RTU Syllabus (<code>6IT5-12: Cloud Computing</code> - SN 4, Part 1):</strong><br>
+<em>Virtualization Technology: Definition, Understanding and Benefits of Virtualization. Implementation Level of Virtualization, Virtualization Structure/Tools and Mechanisms, Hypervisor VMware, KVM, Xen.</em></p>
+</blockquote>
+<hr>
+<h2 id="1-definition--benefits-of-virtualization">1. Definition &#x26; Benefits of Virtualization</h2>
+<p><strong>Virtualization</strong> is the creation of a virtual (rather than actual) version of computing resources—such as servers, storage devices, networks, or operating systems—by abstracting physical hardware using a software layer called a <strong>Virtual Machine Monitor (VMM)</strong> or <strong>Hypervisor</strong>.</p>
+<h3 id="key-benefits-of-virtualization">Key Benefits of Virtualization</h3>
+<ol>
+<li><strong>Server Consolidation &#x26; Higher Utilization:</strong> Run multiple isolated VMs on a single physical host (boosting CPU utilization from ~10–15% to 70–80%).</li>
+<li><strong>Isolation &#x26; Security:</strong> Faults, crashes, or malware inside one VM do not affect other VMs on the same host.</li>
+<li><strong>Hardware Independence &#x26; Portability:</strong> VMs are encapsulated as files/images and can be moved or cloned across heterogeneous servers.</li>
+<li><strong>Rapid Provisioning &#x26; Elasticity:</strong> Spin up or tear down environments in seconds (foundation of IaaS).</li>
+<li><strong>Energy &#x26; Cost Savings:</strong> Fewer physical servers reduce power, cooling, and data-center footprint.</li>
+</ol>
+<hr>
+<h2 id="2-implementation-levels-of-virtualization">2. Implementation Levels of Virtualization</h2>
+<p>Virtualization can be implemented at <strong>five distinct layers</strong> of the computing stack:</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Level</th>
+<th align="left">Description</th>
+<th align="left">Pros</th>
+<th align="left">Cons</th>
+<th align="left">Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>1. Instruction Set Architecture (ISA)</strong></td>
+<td align="left">Emulates an entire CPU ISA in software (code interpretation / dynamic binary translation).</td>
+<td align="left">Runs OSs compiled for <em>different</em> CPUs (e.g., ARM on x86).</td>
+<td align="left">Very high performance overhead.</td>
+<td align="left">QEMU (user/emulation), Bochs</td>
+</tr>
+<tr>
+<td align="left"><strong>2. Hardware Abstraction Layer (HAL)</strong></td>
+<td align="left">Hypervisor sits directly on hardware, multiplexing CPU, RAM, and I/O across VMs.</td>
+<td align="left">High isolation, runs unmodified OSs at near-native speed.</td>
+<td align="left">Higher overhead than containers.</td>
+<td align="left">VMware ESXi, Xen, KVM</td>
+</tr>
+<tr>
+<td align="left"><strong>3. Operating System Level</strong></td>
+<td align="left">Single host OS kernel creates isolated user-space instances (<strong>Containers</strong>).</td>
+<td align="left">Lightweight, fast startup, near-zero overhead.</td>
+<td align="left">All containers must share the <strong>same host OS kernel</strong>.</td>
+<td align="left">Docker, LXC, OpenVZ</td>
+</tr>
+<tr>
+<td align="left"><strong>4. Library (User-Space API)</strong></td>
+<td align="left">Intercepts OS/API calls via stub libraries without modifying the OS.</td>
+<td align="left">Easy application-specific compatibility.</td>
+<td align="left">Limited to API-level support.</td>
+<td align="left">Wine, vCUDA</td>
+</tr>
+<tr>
+<td align="left"><strong>5. Application Level</strong></td>
+<td align="left">Virtual machine runs an individual application as a process.</td>
+<td align="left">Platform-independent (“Write once, run anywhere”).</td>
+<td align="left">Limited to that language/runtime.</td>
+<td align="left">JVM, .NET CLR</td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+<h2 id="3-virtualization-mechanisms-full-para--hardware-assisted">3. Virtualization Mechanisms (Full, Para &#x26; Hardware-Assisted)</h2>
+<h3 id="31-full-virtualization-binary-translation">3.1 Full Virtualization (Binary Translation)</h3>
+<ul>
+<li>Guest OS runs <strong>completely unmodified</strong> and is unaware it is virtualized.</li>
+<li>Non-virtualizable privileged x86 instructions are dynamically intercepted and rewritten (<strong>Binary Translation</strong>) by the VMM, while safe user instructions execute directly on the CPU.</li>
+<li><em>Example:</em> Early VMware Workstation/ESX.</li>
+</ul>
+<h3 id="32-paravirtualization-os-assisted">3.2 Paravirtualization (OS-Assisted)</h3>
+<ul>
+<li>The <strong>Guest OS kernel is modified</strong> to replace non-virtualizable privileged instructions with explicit <strong>hypercalls</strong> (analogous to system calls) directly into the hypervisor.</li>
+<li><strong>Pros:</strong> Avoids expensive binary translation overhead.</li>
+<li><strong>Cons:</strong> Cannot run unmodified proprietary OSs (e.g., older Windows).</li>
+<li><em>Example:</em> Classic <strong>Xen</strong> paravirtualization.</li>
+</ul>
+<h3 id="33-hardware-assisted-virtualization">3.3 Hardware-Assisted Virtualization</h3>
+<ul>
+<li>Modern CPUs (<strong>Intel VT-x</strong> and <strong>AMD-V</strong>) introduce a new hardware privilege mode (<strong>VMX Root</strong> for hypervisor, <strong>VMX Non-Root</strong> for guest OS).</li>
+<li>Privileged guest instructions automatically trigger a fast hardware <strong>VM Exit</strong> to the hypervisor without binary translation or guest OS modification.</li>
+<li><em>Examples:</em> <strong>KVM</strong>, modern <strong>VMware ESXi</strong>, <strong>Xen HVM</strong>.</li>
+</ul>
+<hr>
+<h2 id="4-hypervisors-type-1-vs-type-2--case-studies">4. Hypervisors: Type 1 vs. Type 2 &#x26; Case Studies</h2>
+<p>A <strong>Hypervisor (VMM)</strong> schedules VMs and arbitrates access to physical hardware:</p>
+<ul>
+<li><strong>Type 1 (Bare-Metal) Hypervisor:</strong> Runs directly on physical hardware (e.g., <strong>VMware ESXi</strong>, <strong>Xen</strong>, <strong>Microsoft Hyper-V</strong>, <strong>KVM</strong>). High performance and enterprise-grade isolation.</li>
+<li><strong>Type 2 (Hosted) Hypervisor:</strong> Runs as an application on top of a host OS (e.g., <strong>VMware Workstation</strong>, <strong>VirtualBox</strong>). Easier for desktops/testing, slightly higher overhead.</li>
+</ul>
+<h3 id="41-vmware-esxi--vsphere">4.1 VMware (ESXi / vSphere)</h3>
+<ul>
+<li><strong>Type 1</strong> bare-metal hypervisor using its own lightweight <strong>VMkernel</strong>.</li>
+<li>Supports Full Virtualization, Hardware-Assisted (VT-x/AMD-V), <strong>vMotion</strong> (live migration), <strong>DRS</strong> (Distributed Resource Scheduler), and memory ballooning/TPS.</li>
+</ul>
+<h3 id="42-kvm-kernel-based-virtual-machine">4.2 KVM (Kernel-based Virtual Machine)</h3>
+<ul>
+<li>Integrated directly into the <strong>Linux kernel</strong> (<code>kvm.ko</code>), turning Linux itself into a Type 1 hypervisor.</li>
+<li>Each VM runs as a standard Linux process scheduled by the Linux scheduler, using <strong>QEMU</strong> for device emulation and <strong>Intel VT-x / AMD-V</strong> for CPU execution. Widely used in OpenStack and Google Cloud.</li>
+</ul>
+<h3 id="43-xen">4.3 Xen</h3>
+<ul>
+<li>Open-source <strong>Type 1</strong> microkernel hypervisor.</li>
+<li>Uses a privileged control domain (<strong>Dom0</strong>) for management and physical device drivers, while unprivileged guest VMs run in <strong>DomU</strong>.</li>
+<li>Pioneered <strong>Paravirtualization</strong> and also supports Hardware-Assisted (HVM) guests.</li>
+</ul>
+<h3 id="44-comparison-vmware-esxi-vs-kvm-vs-xen">4.4 Comparison: VMware ESXi vs. KVM vs. Xen</h3>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll sideways to see more"><table>
+<thead>
+<tr>
+<th align="left">Feature</th>
+<th align="left">VMware ESXi</th>
+<th align="left">KVM</th>
+<th align="left">Xen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Type</strong></td>
+<td align="left">Type 1 (Proprietary VMkernel)</td>
+<td align="left">Type 1 (Linux Kernel Module)</td>
+<td align="left">Type 1 (Microkernel + Dom0)</td>
+</tr>
+<tr>
+<td align="left"><strong>Modes</strong></td>
+<td align="left">Full + Hardware-Assisted</td>
+<td align="left">Hardware-Assisted (VT-x/AMD-V)</td>
+<td align="left">Paravirtualized + HVM</td>
+</tr>
+<tr>
+<td align="left"><strong>I/O Architecture</strong></td>
+<td align="left">VMkernel native drivers</td>
+<td align="left">QEMU / <code>virtio</code></td>
+<td align="left">Split-driver (<code>Dom0</code> backend)</td>
+</tr>
+<tr>
+<td align="left"><strong>Ecosystem</strong></td>
+<td align="left">vSphere, vCenter (Enterprise)</td>
+<td align="left">OpenStack, Linux/Cloud</td>
+<td align="left">Classic AWS EC2, Citrix</td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+<h2 id="5-rtu-exam-practice-questions">5. RTU Exam Practice Questions</h2>
+<ol>
+<li><strong>Short Answer:</strong> Define Virtualization and list five major benefits in Cloud Computing.</li>
+<li><strong>Long Answer:</strong> Explain the <strong>five implementation levels of virtualization</strong> with examples, advantages, and disadvantages.</li>
+<li><strong>Long Answer:</strong> Compare <strong>Full Virtualization</strong>, <strong>Paravirtualization</strong>, and <strong>Hardware-Assisted Virtualization</strong>.</li>
+<li><strong>Medium Answer:</strong> Differentiate between <strong>Type 1</strong> and <strong>Type 2</strong> hypervisors. Compare <strong>VMware ESXi</strong>, <strong>KVM</strong>, and <strong>Xen</strong>.</li>
+</ol>  </div> <nav class="unit-pager" aria-label="Unit pagination"> <a href="/notes/sem-6/cc/unit-2-cloud-computing-architecture/" class="pager-card prev"> <span class="pager-label"><i class="fas fa-arrow-left"></i> Previous Unit</span> <span class="pager-title">Unit 2: Cloud Computing Architecture</span> </a> <a href="/notes/sem-6/cc/unit-3-2-virtualization-technology/" class="pager-card next"> <span class="pager-label">Next Unit <i class="fas fa-arrow-right"></i></span> <span class="pager-title">Unit 3.2: Virtualization Technology</span> </a> </nav> </article> <!-- Right Sidebar: On This Page TOC --> <aside class="gfg-sidebar-right" aria-label="Table of contents"> <div class="sidebar-title">On This Page</div> <ul class="toc-list" id="toc-list"> <li> <a href="#1-definition--benefits-of-virtualization" class="toc-link depth-2" data-toc-slug="1-definition--benefits-of-virtualization"> 1. Definition &amp; Benefits of Virtualization </a> </li><li> <a href="#key-benefits-of-virtualization" class="toc-link depth-3" data-toc-slug="key-benefits-of-virtualization"> Key Benefits of Virtualization </a> </li><li> <a href="#2-implementation-levels-of-virtualization" class="toc-link depth-2" data-toc-slug="2-implementation-levels-of-virtualization"> 2. Implementation Levels of Virtualization </a> </li><li> <a href="#3-virtualization-mechanisms-full-para--hardware-assisted" class="toc-link depth-2" data-toc-slug="3-virtualization-mechanisms-full-para--hardware-assisted"> 3. Virtualization Mechanisms (Full, Para &amp; Hardware-Assisted) </a> </li><li> <a href="#31-full-virtualization-binary-translation" class="toc-link depth-3" data-toc-slug="31-full-virtualization-binary-translation"> 3.1 Full Virtualization (Binary Translation) </a> </li><li> <a href="#32-paravirtualization-os-assisted" class="toc-link depth-3" data-toc-slug="32-paravirtualization-os-assisted"> 3.2 Paravirtualization (OS-Assisted) </a> </li><li> <a href="#33-hardware-assisted-virtualization" class="toc-link depth-3" data-toc-slug="33-hardware-assisted-virtualization"> 3.3 Hardware-Assisted Virtualization </a> </li><li> <a href="#4-hypervisors-type-1-vs-type-2--case-studies" class="toc-link depth-2" data-toc-slug="4-hypervisors-type-1-vs-type-2--case-studies"> 4. Hypervisors: Type 1 vs. Type 2 &amp; Case Studies </a> </li><li> <a href="#41-vmware-esxi--vsphere" class="toc-link depth-3" data-toc-slug="41-vmware-esxi--vsphere"> 4.1 VMware (ESXi / vSphere) </a> </li><li> <a href="#42-kvm-kernel-based-virtual-machine" class="toc-link depth-3" data-toc-slug="42-kvm-kernel-based-virtual-machine"> 4.2 KVM (Kernel-based Virtual Machine) </a> </li><li> <a href="#43-xen" class="toc-link depth-3" data-toc-slug="43-xen"> 4.3 Xen </a> </li><li> <a href="#44-comparison-vmware-esxi-vs-kvm-vs-xen" class="toc-link depth-3" data-toc-slug="44-comparison-vmware-esxi-vs-kvm-vs-xen"> 4.4 Comparison: VMware ESXi vs. KVM vs. Xen </a> </li><li> <a href="#5-rtu-exam-practice-questions" class="toc-link depth-2" data-toc-slug="5-rtu-exam-practice-questions"> 5. RTU Exam Practice Questions </a> </li> </ul> </aside> </div> </main> <script>
     (function () {
       // Mobile unit drawer toggle
       const mobileToggle = document.getElementById('mobile-unit-toggle');
