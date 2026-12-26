@@ -59,7 +59,8 @@ Suppose a 5-symbol source has probabilities: $a_1: 0.4,\; a_2: 0.2,\; a_3: 0.2,\
 
 - Merge $a_4(0.1)$ and $a_5(0.1) \to (0.2)$.
 - Merge $a_3(0.2)$ and $(0.2) \to (0.4)$.
-- Merge $a_2(0.2)$ and $a_1(0.4)$? No—sort remaining $[0.4, 0.4, 0.2]$: merge $a_2(0.2)$ and $(0.4)$? Wait: the two smallest of $\{a_1(0.4), a_2(0.2), (a_3,a_4,a_5)(0.4)\}$ are $a_2(0.2)$ and one $0.4 \to 0.6$, then merge $0.6$ and $0.4 \to 1.0$.
+- Merge $a_2(0.2)$ and the $(0.4)$ group $\to (0.6)$.
+- Merge $(0.6)$ and $a_1(0.4) \to (1.0)$ — the root.
 
 | Symbol | Probability $p_i$ | Huffman Code | Length $l_i$ |
 | :---: | :---: | :---: | :---: |

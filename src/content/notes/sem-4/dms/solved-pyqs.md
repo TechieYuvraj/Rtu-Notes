@@ -119,24 +119,20 @@ Let $T$ = set of persons who drink tea, $C$ = set of persons who drink coffee, a
 ---
 
 #### Q.3 Prove that $(p \Rightarrow q) \lor r \equiv (p \lor r) \Rightarrow (q \lor r)$.
-**Proof (Algebraic / Equivalence Laws):**
-$$\begin{aligned}
-\text{LHS} &= (p \Rightarrow q) \lor r \\
-&\equiv (\neg p \lor q) \lor r && \text{(Implication law)} \\
-&\equiv (\neg p \lor q) \lor (r \lor \neg r \text{? No, idempotence: } r \equiv r \lor r) \\
-&\equiv \neg p \lor \neg r \lor q \lor r && \text{Wait: use } (p \lor r) \Rightarrow (q \lor r)
-\end{aligned}$$
-Let's simplify the RHS directly:
-$$\begin{aligned}
+**Proof (Algebraic / Equivalence Laws):** Simplify the RHS until it reduces to the LHS.
+
+$$
+\begin{aligned}
 \text{RHS} &= (p \lor r) \Rightarrow (q \lor r) \\
 &\equiv \neg(p \lor r) \lor (q \lor r) && \text{(Implication law)} \\
 &\equiv (\neg p \land \neg r) \lor q \lor r && \text{(De Morgan's law)} \\
-&\equiv ((\neg p \land \neg r) \lor r) \lor q && \text{(Associativity & Commutativity)} \\
+&\equiv ((\neg p \land \neg r) \lor r) \lor q && \text{(Associativity \& Commutativity)} \\
 &\equiv ((\neg p \lor r) \land (\neg r \lor r)) \lor q && \text{(Distributivity)} \\
 &\equiv ((\neg p \lor r) \land \mathbf{T}) \lor q && \text{(Negation law)} \\
 &\equiv \neg p \lor r \lor q \equiv (\neg p \lor q) \lor r \\
 &\equiv (p \Rightarrow q) \lor r = \text{LHS} \quad \blacksquare
-\end{aligned}$$
+\end{aligned}
+$$
 
 ---
 
@@ -210,13 +206,15 @@ Let $P(n)$ be the statement: $1^2 + 2^2 + \dots + n^2 = \frac{n(n+1)(2n+1)}{6}$ 
 
 3. **Inductive Step ($n = k+1$):**  
    Add $(k+1)^2$ to both sides:
-   $$\begin{aligned}
+   $$
+   \begin{aligned}
    1^2 + 2^2 + \dots + k^2 + (k+1)^2 &= \frac{k(k+1)(2k+1)}{6} + (k+1)^2 \\
    &= \frac{(k+1)\left[k(2k+1) + 6(k+1)\right]}{6} \\
    &= \frac{(k+1)(2k^2 + 7k + 6)}{6} \\
    &= \frac{(k+1)(k+2)(2k+3)}{6} \\
    &= \frac{(k+1)((k+1)+1)(2(k+1)+1)}{6}
-   \end{aligned}$$
+   \end{aligned}
+   $$
    Thus $P(k+1)$ is true. By mathematical induction, $P(n)$ holds for all $n \ge 1$. $\blacksquare$
 
 ---
@@ -480,7 +478,7 @@ Since every other vertex ($v_2, v_3, v_4$) has a direct edge to $v_1$, there is 
 ### Part C — Descriptive / Analytical / Problem Solving Questions (`3 × 10 = 30 Marks`)
 
 #### Q.1 Let $R$ be a relation on $\mathbb{N} = \{1, 2, 3, \dots\}$ such that $a\, R\, b \iff a = b^k$ for some $k \in \{0, 1, 2, 3, \dots\}$ (or positive integer $k \ge 1$). Show that $R$ is a partial ordering relation on $\mathbb{N}$.
-*(Note: For $R$ to be antisymmetric on $\mathbb{N}$, $k$ is taken as a positive integer $k \ge 1$, because $1 = b^0$ for all $b$ would violate antisymmetry with $(1,2)\in R$ and $(2,1)\notin R$, wait: if $a=b^k$ with $k \in \{1, 2, 3, \dots\}$:)*
+*(Note: $k$ is restricted to a positive integer $k \ge 1$; allowing $k = 0$ would make $1 = b^0$ related to every $b$, which breaks antisymmetry.)*
 
 **Proof (with $k \in \{1, 2, 3, \dots\}$):**
 1. **Reflexive:** For any $a \in \mathbb{N}$, take $k = 1$: $a = a^1 \implies (a, a) \in R$.
@@ -500,14 +498,17 @@ Since $R$ is reflexive, antisymmetric, and transitive, $R$ is a **partial orderi
 **Solution:**
 
 **(a) Disjunctive Normal Form (DNF):**
-$$\begin{aligned}
+
+$$
+\begin{aligned}
 &P \to ((P \to Q) \land \neg(\neg P \lor \neg P)) \\
 &\equiv \neg P \lor ((\neg P \lor Q) \land \neg(\neg P)) && \text{(Idempotence: } \neg P \lor \neg P \equiv \neg P\text{)} \\
 &\equiv \neg P \lor ((\neg P \lor Q) \land P) && \text{(Double negation)} \\
 &\equiv \neg P \lor ((\neg P \land P) \lor (Q \land P)) && \text{(Distributivity)} \\
 &\equiv \neg P \lor (\mathbf{F} \lor (P \land Q)) && \text{(Complement law)} \\
 &\equiv \mathbf{\neg P \lor (P \land Q)} && \text{(DNF: sum of products)}
-\end{aligned}$$
+\end{aligned}
+$$
 
 **(b) Tautology Proof:**
 Since $P \to Q \equiv \neg P \lor Q$ by the Implication Law, $(P \to Q) \leftrightarrow (\neg P \lor Q)$ is a biconditional of two logically equivalent propositions, which is always **True**:
@@ -602,11 +603,13 @@ If $n$ items (pigeons) are placed into $m$ containers (pigeonholes) with $n > m$
 
 #### Q.4 Obtain the DNF of the proposition $(p \to q) \land (\neg p \land q)$.
 **Answer:**  
-$$\begin{aligned}
+$$
+\begin{aligned}
 (p \to q) \land (\neg p \land q) &\equiv (\neg p \lor q) \land (\neg p \land q) \\
 &\equiv (\neg p \land \neg p \land q) \lor (q \land \neg p \land q) \\
 &\equiv (\neg p \land q) \lor (\neg p \land q) \equiv \mathbf{\neg p \land q}
-\end{aligned}$$
+\end{aligned}
+$$
 
 ---
 

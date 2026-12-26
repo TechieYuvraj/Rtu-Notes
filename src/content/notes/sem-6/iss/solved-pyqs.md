@@ -147,10 +147,12 @@ Apply Euclidean division:
 3. $5 = 2 \times 2 + 1 \implies 1 = 5 - 2(2)$
 
 Back-substitute to express $1$ in terms of $187$ and $7$:
-$$\begin{aligned}
+$$
+\begin{aligned}
 1 &= 5 - 2(7 - 1 \cdot 5) = 3(5) - 2(7) \\
   &= 3(187 - 26 \cdot 7) - 2(7) = 3(187) - 80(7)
-\end{aligned}$$
+\end{aligned}
+$$
 Taking modulo $187$:
 $$-80 \times 7 \equiv 1 \pmod{187} \implies (-80 + 187) = \mathbf{107}$$
 *(Check: $7 \times 107 = 749 = 4 \times 187 + 1 \equiv 1 \pmod{187}$.)*

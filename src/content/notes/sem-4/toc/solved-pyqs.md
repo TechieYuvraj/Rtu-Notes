@@ -225,17 +225,20 @@ Given NFA: $Q = \{A, B, C\}$, $\Sigma = \{a, b\}$, Start $= A$, Final $= \{C\}$:
 **Solution:**
 
 1. **Leftmost Derivation (LMD):**
-   $$\begin{aligned}
+   $$
+   \begin{aligned}
    S &\Rightarrow bA \Rightarrow baS \Rightarrow baaB \Rightarrow baaaBB \Rightarrow baaabB \\
      &\Rightarrow baaabbS \Rightarrow baaabbaB \Rightarrow baaabbabS \Rightarrow baaabbabbA \Rightarrow \mathbf{baaabbabba}
-   \end{aligned}$$
+   \end{aligned}
+   $$
 
 2. **Rightmost Derivation (RMD):**
-   $$\begin{aligned}
+   $$
+   \begin{aligned}
    S &\Rightarrow bA \Rightarrow baS \Rightarrow baaB \Rightarrow baaaBB \Rightarrow baaaBbS \\
      &\Rightarrow baaaBbaB \Rightarrow baaaBbabS \Rightarrow baaaBbabbA \Rightarrow baaaBbabba \Rightarrow \mathbf{baaabbabba}
-   \end{aligned}$$
-   *(Wait: in the last step, expand the remaining $B \to b$: $baaaBB \to baaaBbS \dots \to baaab\text{babba}$ — expanding the rightmost $B$ first gives $baaaB \to baaa(bS) \dots \to baaab\dots$, i.e., $S \Rightarrow bA \Rightarrow baS \Rightarrow baaB \Rightarrow baaaBB \Rightarrow baaaBbS \Rightarrow baaaBbaB \Rightarrow baaaBbabS \Rightarrow baaaBbabbA \Rightarrow baaaBbabba \Rightarrow \mathbf{baaabbabba}$.)*
+   \end{aligned}
+   $$
 
 3. **Parse Tree (Structure):**
    `S` $\to$ `(b, A)` $\to$ `A(a, S)` $\to$ `S(a, B)` $\to$ `B(a, B1, B2)` where `B1 -> b` and `B2 -> (b, S(a, B(b, S(b, A(a)))))`.
