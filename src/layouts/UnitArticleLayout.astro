@@ -38,6 +38,7 @@ const {
   title,
   description,
   subject,
+  unitNumber,
   topics,
   status,
   updatedAt,
@@ -50,6 +51,8 @@ const {
   canonicalPath,
 } = Astro.props;
 
+// Solved-PYQ pages (unit 99) use a simplified header: no topic chips.
+const isPyq = unitNumber === 99;
 const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
 const reportUrl = getFeedbackFormUrl({
   action: 'Report / Update Notes',
@@ -69,7 +72,7 @@ const subjectHubHref = `/notes/sem-${subject.semester}/${subject.slug}/`;
 >
   <main class="container">
     <button class="mobile-unit-toggle" id="mobile-unit-toggle" type="button">
-      <span><i class="fas fa-list"></i> {subject.id} Units Menu</span>
+      <span><i class="fas fa-list"></i> {subject.id} Menu</span>
       <i class="fas fa-chevron-right"></i>
     </button>
 
@@ -91,14 +94,16 @@ const subjectHubHref = `/notes/sem-${subject.semester}/${subject.slug}/`;
       <!-- Center Column: GfG-Style Article -->
       <article class="gfg-article-card" data-pagefind-body>
         <header class="article-header">
-          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;">
-            <span class="subject-card-code">{subject.id} · Sem {subject.semester}</span>
-            {status === 'published' ? (
-              <span class="badge-published">Complete Notes</span>
-            ) : (
-              <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span>
-            )}
-          </div>
+          {!isPyq && (
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;">
+              <span class="subject-card-code">{subject.id} · Sem {subject.semester}</span>
+              {status === 'published' ? (
+                <span class="badge-published">Complete Notes</span>
+              ) : (
+                <span class="badge-coming-soon"><i class="fas fa-clock"></i> Outline / In Progress</span>
+              )}
+            </div>
+          )}
 
           <h1>{title}</h1>
 
@@ -117,7 +122,7 @@ const subjectHubHref = `/notes/sem-${subject.semester}/${subject.slug}/`;
             </div>
           </div>
 
-          {topics.length > 0 && (
+          {!isPyq && topics.length > 0 && (
             <div class="topics-chips" aria-label="Topics covered in this unit">
               {topics.map((topic) => (
                 <span class="topic-chip">{topic}</span>
