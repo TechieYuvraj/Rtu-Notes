@@ -426,7 +426,7 @@ Assigns processes to processors **at compile/load time** before execution begins
 - **Role in CORBA:** An **IDL Compiler** compiles the `.idl` file into language-specific **Client Stubs** (proxies) and **Server Skeletons**, automatically generating marshaling/unmarshaling code for IIOP transport.
 
 *Example IDL:*
-```idl
+```text
 module BankApp {
     interface Account {
         readonly attribute double balance;
