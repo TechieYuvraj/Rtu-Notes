@@ -741,6 +741,82 @@ a.category-card:hover {
   background: rgba(255, 255, 255, 0.25);
 }
 
+/* ==========================================
+   Solved PYQ — Question / Answer blocks
+   ========================================== */
+.qa-item {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  margin: 1.25rem 0;
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.qa-question {
+  background: var(--primary-light);
+  padding: 0.85rem 1.1rem;
+  font-weight: 700;
+  color: #2d1b69;
+  line-height: 1.5;
+  font-size: 0.95rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.qa-question > strong {
+  font-weight: 700;
+}
+
+/* Emphasised question number (Q.1, Q.2, ...) */
+.qa-num {
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.qa-answer {
+  padding: 0.9rem 1.1rem 1rem;
+  font-size: 0.95rem;
+}
+
+.qa-answer > :first-of-type {
+  margin-top: 0;
+}
+
+.qa-answer > :last-child {
+  margin-bottom: 0;
+}
+
+/* Keep answer equations left-aligned (override KaTeX's centered display) */
+.qa-answer .katex-display {
+  margin: 0.7rem 0;
+  text-align: left;
+}
+
+/* Standalone answer equation lifted onto its own left-aligned, scrollable line */
+.qa-answer .pyq-eq,
+.prose .pyq-eq {
+  margin: 0.7rem 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  text-align: left;
+}
+
+.qa-answer .pyq-eq .katex,
+.prose .pyq-eq .katex {
+  font-size: 1.15em;
+}
+
+.qa-answer ul,
+.qa-answer ol {
+  margin: 0.5rem 0 0.5rem 1.25rem;
+}
+
+.qa-answer li {
+  margin-bottom: 0.3rem;
+}
+
 /* Prev / Next Unit Navigation */
 .unit-pager {
   display: grid;
@@ -998,6 +1074,25 @@ a.category-card:hover {
   /* Display math scrolls horizontally on its own line */
   .prose .katex-display {
     font-size: 0.95rem;
+  }
+
+  /* On phones, drop the big outer article card on PYQ pages so the Q&A cards
+     aren't boxed inside a second card — gives the content the full width. */
+  .gfg-article-card:has(.qa-item) {
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  /* Q&A blocks: a touch tighter and smaller on small phones */
+  .qa-question {
+    padding: 0.7rem 0.85rem;
+    font-size: 0.9rem;
+  }
+  .qa-answer {
+    padding: 0.75rem 0.85rem 0.85rem;
+    font-size: 0.9rem;
   }
 
   .logo {
