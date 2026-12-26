@@ -237,7 +237,7 @@ $\min w = 6y_1 + 4y_2$ s.t. $3y_1 + 3y_2 \ge 1$, $2y_1 + y_2 \ge 3$, $y_1 \ge 0$
 - $\lim_{n\to\infty} \binom{n}{x} \left(\frac{\lambda}{n}\right)^x \left(1 - \frac{\lambda}{n}\right)^{n-x} = \frac{\lambda^x}{x!} e^{-\lambda}$. Mean $= \lambda$, Variance $= \lambda$.
 
 **Q.2 Joint PMF $P_{XY}(x_i, y_j) = \lambda x_i^2 y_j$ ($i=1,2;\ j=1,2,3$):**
-- Wait: assuming $x_i = i$ ($1, 2$) and $y_j = j$ ($1, 2, 3$): $\sum \lambda i^2 j = \lambda (1 + 4)(1 + 2 + 3) = 30\lambda = 1 \implies \mathbf{\lambda = \frac{1}{30}}$.
+- Assuming $x_i = i$ ($1, 2$) and $y_j = j$ ($1, 2, 3$): $\sum \lambda x_i^2 y_j = \lambda (1 + 4)(1 + 2 + 3) = 30\lambda = 1 \implies \mathbf{\lambda = \frac{1}{30}}$.
 - Marginal PMFs: $P_X(1) = \frac{6}{30} = \frac{1}{5}$, $P_X(2) = \frac{24}{30} = \frac{4}{5}$; $P_Y(1) = \frac{5}{30} = \frac{1}{6}$, $P_Y(2) = \frac{10}{30} = \frac{1}{3}$, $P_Y(3) = \frac{15}{30} = \frac{1}{2}$.
 
 **Q.3 LPP (Hens): Old hen Rs. 2 (3 eggs/wk), Young hen Rs. 5 (5 eggs/wk), egg 30 paise, feed Re. 1/hen/wk; budget Rs. 80, max 20 hens.**
@@ -273,7 +273,7 @@ $\min w = 6y_1 + 4y_2$ s.t. $3y_1 + 3y_2 \ge 1$, $2y_1 + y_2 \ge 3$, $y_1 \ge 0$
 - (iv) $P(1.5 < X < 4.5 \mid X > 2) = \frac{P(X=3) + P(X=4)}{P(X \ge 3)} = \frac{0.5}{0.7} = \mathbf{\frac{5}{7}}$.
 
 **Q.3 Minimize $f = x_1^2 + x_2^2 + x_3^2$ s.t. $2x_1 + x_2 - 5 \le 0$, $x_1 + x_2 - 2 \le 0$? (Note: $1-x_1 \le 0 \implies x_1 \ge 1$, $2-x_2 \le 0 \implies x_2 \ge 2$, $-x_3 \le 0 \implies x_3 \ge 0$):**
-- Wait: $x_1 \ge 1, x_2 \ge 2 \implies x_1 + x_2 \ge 3$, which cannot satisfy $x_1 + x_2 - 2 \le 0$ simultaneously! (Infeasible constraint set as printed.)
+- Note: $x_1 \ge 1, x_2 \ge 2 \implies x_1 + x_2 \ge 3$, which cannot satisfy $x_1 + x_2 - 2 \le 0$ simultaneously, so the constraint set as printed is infeasible.
 
 **Q.4 Engineering applications & classification of optimization.** *(See 2025–26 Part C Q.3 & Jan 2025 Part C Q.3.)*
 

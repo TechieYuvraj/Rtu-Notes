@@ -307,7 +307,7 @@ $P^{(k)}[i][j] = P^{(k-1)}[i][j] \lor (P^{(k-1)}[i][k] \land P^{(k-1)}[k][j])$.
 **Q.5 Priority Queue:** Implemented via unsorted/sorted arrays, linked lists, or **Binary Heap** ($O(\log n)$ insert/extract). *Applications:* CPU scheduling, Dijkstra's algorithm, Huffman coding.
 
 **Q.6 Convert `A+(B*C-(D/E^F)*G)*H` to postfix:**
-$$\mathbf{ABC*DEF\text{\^}/G*-H*+}$$
+$$\mathbf{ABC*DEF\textasciicircum/G*-H*+}$$
 
 **Q.7 Singly vs Circular Linked List:** In SLL, last node's `next` is `NULL`; in CLL, last node points back to `head`. *Advantages:* Round-robin traversal from any node; *Disadvantage:* Risk of infinite loop if termination condition (`ptr != head`) is mishandled.
 

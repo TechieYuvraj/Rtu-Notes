@@ -43,7 +43,7 @@ $$\sum_{i=1}^{M} D^{-l_i} \le 1$$
 Given symbols $\{x_1, x_2, x_3, x_4, x_5\}$ with probabilities $P = \{0.4, 0.2, 0.2, 0.1, 0.1\}$:
 1. Merge $x_4 (0.1)$ and $x_5 (0.1) \to N_1 (0.2)$.
 2. Remaining: $x_1(0.4), x_2(0.2), x_3(0.2), N_1(0.2)$. Merge $x_3(0.2)$ and $N_1(0.2) \to N_2(0.4)$.
-3. Remaining: $x_1(0.4), N_2(0.4), x_2(0.2)$. Merge $N_2(0.4)$ and $x_2(0.2) \to N_3(0.6)$? Wait — merge the two smallest ($0.4$ and $0.2$): $x_2(0.2)$ and $N_2(0.4)$ (or $x_1$ and $x_2$ if tied). Merging $x_2(0.2)$ and $N_2(0.4) \to N_3(0.6)$.
+3. Remaining: $x_1(0.4), N_2(0.4), x_2(0.2)$. Merge the two smallest, $x_2(0.2)$ and $N_2(0.4) \to N_3(0.6)$.
 4. Merge $x_1(0.4)$ and $N_3(0.6) \to \text{Root}(1.0)$.
 
 | Symbol | $P(x_i)$ | Huffman Code | Length $l_i$ |

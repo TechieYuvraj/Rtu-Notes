@@ -100,10 +100,12 @@ Multiplying two $n \times n$ matrices $C = A \cdot B$ by partitioning into $(n/2
   $$P_1 = A_{11}(B_{12} - B_{22}), \quad P_2 = (A_{11} + A_{12})B_{22}, \quad P_3 = (A_{21} + A_{22})B_{11}$$
   $$P_4 = A_{22}(B_{21} - B_{11}), \quad P_5 = (A_{11} + A_{22})(B_{11} + B_{22})$$
   $$P_6 = (A_{12} - A_{22})(B_{21} + B_{22}), \quad P_7 = (A_{11} - A_{21})(B_{11} + B_{12})$$
-  $$\begin{aligned}
+  $$
+  \begin{aligned}
   C_{11} &= P_5 + P_4 - P_2 + P_6, & C_{12} &= P_1 + P_2 \\
   C_{21} &= P_3 + P_4, & C_{22} &= P_5 + P_1 - P_3 - P_7
-  \end{aligned}$$
+  \end{aligned}
+  $$
 - **Complexity** (Master Theorem Case 1 with $a = 7, b = 2$):
   $$T(n) = 7T(n/2) + \Theta(n^2) \implies \mathbf{\Theta(n^{\log_2 7})} \approx \mathbf{\Theta(n^{2.81})}$$
 

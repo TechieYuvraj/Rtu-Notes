@@ -977,7 +977,7 @@ Compute the function point productivity, documentation, and cost per function po
 - Effort $= 36.9\text{ PM}$
 - Technical documents $= 265\text{ pages}$
 - User documents $= 122\text{ pages}$
-- Cost $= \$7744/\text{month}$
+- Cost = \$7744/month
 - Various processing factors ($\Sigma F_i$): $4, 1, 0, 3, 3, 5, 4, 4, 3, 3, 2, 2, 4, 5$.
 
 **Solution:**
