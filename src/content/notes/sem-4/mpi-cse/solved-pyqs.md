@@ -180,7 +180,7 @@ The 8085 has an **8-bit Flag Register** containing **5 active status flags**:
 
 #### Q.7 Write a program to subtract two 8-bit numbers.
 **Answer:**
-```assembly
+```asm
 ; Subtract two 8-bit numbers (45H - 23H) and store result at 2500H
         MVI A, 45H      ; Load minuend into Accumulator
         MVI B, 23H      ; Load subtrahend into register B
@@ -197,7 +197,7 @@ The 8085 has an **8-bit Flag Register** containing **5 active status flags**:
 **Answer:**  
 Since adding seven 8-bit numbers can exceed `FFH` (8 bits), we maintain a **16-bit sum** (`A` = lower byte, `B` = carry/upper byte) stored at `C200H` (LSB) and `C201H` (MSB):
 
-```assembly
+```asm
         LXI H, C020H    ; HL points to start of 7 numbers (C020H - C026H)
         MVI C, 07H      ; Counter C = 7
         MVI A, 00H      ; Clear Accumulator (LSB of sum)
@@ -268,7 +268,7 @@ The **Intel 8251A USART (Universal Synchronous/Asynchronous Receiver/Transmitter
 
 #### Q.22 Write a program to place a list of 6 data from location `C400H` onwards to `C700H` onwards.
 **Answer:**
-```assembly
+```asm
         LXI H, C400H    ; HL = source block starting address (C400H)
         LXI D, C700H    ; DE = destination block starting address (C700H)
         MVI C, 06H      ; Counter C = 6 bytes
@@ -391,7 +391,7 @@ On the falling edge of `ALE`, the latch captures $A_0$–$A_7$ and holds it stab
 #### Q.3 Calculate the total delay produced by using an 8-bit register.
 **Answer:**  
 Consider a standard 8-bit register delay loop in 8085 (assuming $f_{\text{clk}} = 3\text{ MHz}$, so $1\text{ T-state} = 0.333\;\mu\text{s}$) with maximum count $N = 255$ (`FFH`):
-```assembly
+```asm
         MVI B, FFH      ; 7 T-states (executed once)
 LOOP:   DCR B           ; 4 T-states (executed N times)
         JNZ LOOP        ; 10 T-states (N-1 times) / 7 T-states (last iteration)
@@ -440,7 +440,7 @@ The **8254 Programmable Interval Timer (PIT)** has an 8-bit **Control Word Regis
 
 #### Q.7 Write an assembly language program to add two 8-bit numbers.
 **Answer:**
-```assembly
+```asm
 ; Add two 8-bit numbers at 2000H and 2001H, store sum at 2002H
         LXI H, 2000H    ; HL points to first number
         MOV A, M        ; A = first number
@@ -531,7 +531,7 @@ RD'     ‾‾‾‾‾‾‾\__________/‾‾‾‾‾‾‾  (Active Low in T
 #### Q.5 Write an assembly language program to find the square of a number.
 **Answer:**  
 Using repeated addition ($N^2 = N + N + \dots + N$, $N$ times) for an 8-bit number at `2000H`, storing the 16-bit square at `2001H` (LSB) and `2002H` (MSB):
-```assembly
+```asm
         LDA 2000H       ; Load number N into A
         CPI 00H         ; Check if N == 0
         JZ ZERO
@@ -600,7 +600,7 @@ STORE:  STA 2001H       ; Store LSB of N^2
 
 #### Q.6 Write a program to add `7BH` and `6AH` using `ADI` instruction.
 **Answer:**
-```assembly
+```asm
         MVI A, 7BH      ; Load 7BH into Accumulator
         ADI 6AH         ; A = 7BH + 6AH = E5H (CY = 0)
         HLT             ; Stop
@@ -681,7 +681,7 @@ The **Stack** is a LIFO (Last-In, First-Out) area in RAM pointed to by `SP`, use
 
 #### Q.6 Write a program to do addition of two 8-bit numbers whose 16-bit result is stored at memory location `5080H`.
 **Answer:**
-```assembly
+```asm
 ; Numbers at 5000H and 5001H; 16-bit sum stored at 5080H (LSB) & 5081H (MSB)
         LXI H, 5000H    ; HL points to first number
         MOV A, M        ; A = first 8-bit number
