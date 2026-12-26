@@ -1034,24 +1034,29 @@ a.category-card:hover {
   }
   .article-actions {
     width: 100%;
+    flex-wrap: nowrap;
   }
   .article-actions .btn-sm {
-    flex: 1 1 auto;
+    flex: 1 1 0;
+    min-width: 0;
     justify-content: center;
     min-height: 42px;
-    font-size: 0.88rem;
+    padding: 0.45rem 0.5rem;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+    white-space: nowrap;
   }
 
   /* Prose typography scaled for narrow screens */
   .prose {
-    font-size: 1rem;
+    font-size: 0.9rem;
     line-height: 1.7;
   }
   .prose h2 {
-    font-size: 1.3rem;
+    font-size: 1.25rem;
   }
   .prose h3 {
-    font-size: 1.12rem;
+    font-size: 1.08rem;
   }
   .prose ul,
   .prose ol {
@@ -1076,9 +1081,10 @@ a.category-card:hover {
     font-size: 0.95rem;
   }
 
-  /* On phones, drop the big outer article card on PYQ pages so the Q&A cards
-     aren't boxed inside a second card — gives the content the full width. */
-  .gfg-article-card:has(.qa-item) {
+  /* On phones, drop the big outer article card on all unit pages so content
+     uses the full width and isn't boxed in (also removes the card-in-card on
+     PYQ pages). Scoped to .gfg-shell so other pages' cards are unaffected. */
+  .gfg-shell .gfg-article-card {
     padding: 0;
     border: none;
     box-shadow: none;
